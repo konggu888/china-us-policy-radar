@@ -6,17 +6,17 @@
       "event_count": 0
     },
     "us": {
-      "event_count": 4
+      "event_count": 5
     },
     "global": {
-      "event_count": 11
+      "event_count": 10
     },
     "finance": {
       "market": [
         {
           "symbol": "CNY=X",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "time": "2026-11-28",
           "name": "USD/CNY"
         },
@@ -133,7 +133,7 @@
     {
       "id": "public",
       "name": "民众体感",
-      "signal": "公开讨论代理信号：就业/收入 8、住房 0、物价 7、消费 18",
+      "signal": "公开讨论代理信号：就业/收入 1、住房 0、物价 2、消费 14",
       "evidence": "social_signals",
       "caveat": "仅代表公开讨论发现，不代表总体民意或民调"
     },
@@ -166,13 +166,13 @@
     {
       "id": "international",
       "name": "国际反馈",
-      "signal": "中国/美国/全球重点事件 0/4/11",
+      "signal": "中国/美国/全球重点事件 0/5/10",
       "evidence": "news/policy_radar"
     },
     {
       "id": "governance",
       "name": "治理与人事网络",
-      "signal": "近90日公开报道中检出 13 条反腐/审查相关信号；人物履历、任职地点与机构关系仅在有来源时记录",
+      "signal": "近90日公开报道中检出 0 条反腐/审查相关信号；人物履历、任职地点与机构关系仅在有来源时记录",
       "evidence": "news",
       "caveat": "系统只记录公开、可核验履历，不据此推断政治派系归属或个人动机"
     },
@@ -198,22 +198,22 @@
   ],
   "events": [
     {
-      "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
+      "title": "President Trump Was Right: America Controls the Strait of Hormuz",
       "region": "us",
       "category": "国防",
       "risk": "极高",
       "source": "White House",
       "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-was-right-america-controls-the-strait-of-hormuz/",
-      "time": "2026-11-28 13:30 UTC"
+      "time": "2026-11-28 21:14 UTC"
     },
     {
-      "title": "财政部在经济诺曼底登陆日发起针对伊朗政权的史无前例的行动",
+      "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
       "region": "us",
       "category": "金融",
       "risk": "极高",
       "source": "US Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0613/",
-      "time": "2026-11-28 13:30 UTC"
+      "time": "2026-11-28 21:14 UTC"
     },
     {
       "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
@@ -225,7 +225,7 @@
       "time": "26-10-27  09:00"
     },
     {
-      "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+      "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
       "region": "us",
       "category": "能源 / 资源",
       "risk": "高",
@@ -241,15 +241,6 @@
       "source": "IAEA",
       "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
       "time": "26-09-25  14:02"
-    },
-    {
-      "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-      "region": "global",
-      "category": "中美博弈",
-      "risk": "高",
-      "source": "UN News",
-      "url": "https://news.un.org/en/story/2026/09/1168386",
-      "time": "2026-11-28 13:30 UTC"
     },
     {
       "title": "Supporting Children's Health Using Nuclear Techniques",
@@ -324,135 +315,26 @@
       "time": "26-09-11  17:52"
     },
     {
-      "title": "伊朗进入阿联酋银行是“经济弃儿”行动的目标",
+      "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
       "region": "us",
       "category": "金融",
       "risk": "高",
       "source": "US Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0617/",
-      "time": "2026-11-28 13:30 UTC"
+      "time": "2026-11-28 21:14 UTC"
+    },
+    {
+      "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+      "region": "us",
+      "category": "国家安全",
+      "risk": "高",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0611/",
+      "time": "2026-11-28 21:14 UTC"
     }
   ],
   "governance": {
-    "anti_corruption_signals": [
-      {
-        "title": "新墨西哥州起诉爱泼斯坦律师和会计师，指控他们隐瞒他的性犯罪行为",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/cqx287g8714lo?at_medium=RSS&at_campaign=rss",
-        "time": "Wed, 21 Oct 2026 22:20:22 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "肯尼迪家族起诉封锁特朗普的拱门，称这会给肯尼迪的坟墓投下阴影",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dvpmzp2p4o?at_medium=RSS&at_campaign=rss",
-        "time": "Wed, 11 Nov 2026 03:44:06 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "CNN、MS NOW 和 Politico 对特朗普的白宫禁令提起诉讼",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/cm0e32rwvrryo?at_medium=RSS&at_campaign=rss",
-        "time": "Tue, 22 Sep 2026 00:16:06 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "特朗普在最新的法律挑战中就加拿大关税提起诉讼",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/cqrkyj13m588o?at_medium=RSS&at_campaign=rss",
-        "time": "Tue, 20 Oct 2026 19:30:05 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "价值 450 万美元的加拿大豪华车盗窃团伙逮捕 12 名尼日利亚人",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1wr1535ko?at_medium=RSS&at_campaign=rss",
-        "time": "Tue, 17 Nov 2026 08:11:20 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "在中国被监禁的美国学者的妻子要求特朗普在习近平会议上提高逮捕力度",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/c9j3d2rr6g24o?at_medium=RSS&at_campaign=rss",
-        "time": "Thu, 17 Sep 2026 17:08:00 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "佛罗里达州发生枪击事件，造成包括儿童在内的 12 人受伤，警方逮捕了一名青少年",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/ckpdg8vnv171o?at_medium=RSS&at_campaign=rss",
-        "time": "Mon, 26 Oct 2026 15:45:30 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "猫王音乐版权所有者起诉 Anthropic 侵犯版权",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/c6rmyl0kxyxjo?at_medium=RSS&at_campaign=rss",
-        "time": "Mon, 26 Oct 2026 14:37:12 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "美国海军陆战队员因在日本谋杀和抢劫妇女而被起诉",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/c3vgxjex1z9wo?at_medium=RSS&at_campaign=rss",
-        "time": "Mon, 26 Oct 2026 14:13:18 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "西雅图机场运营商对 ICE 逮捕两名乘客感到“愤怒”",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy479wz91no?at_medium=RSS&at_campaign=rss",
-        "time": "Mon, 23 Nov 2026 12:50:57 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "OpenAI 因拥抱面部攻击被加州起诉",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4xv2mxglo?at_medium=RSS&at_campaign=rss",
-        "time": "Mon, 16 Nov 2026 23:12:24 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "为什么国际逮捕令未能阻止内塔尼亚胡的美国之行",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/videos/ckq633lm11jeo?at_medium=RSS&at_campaign=rss",
-        "time": "Fri, 25 Sep 2026 18:41:13 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      },
-      {
-        "title": "特朗普政府提起诉讼，要求阻止对即将举行的阿拉斯加选举的认证",
-        "source": "BBC US",
-        "url": "https://www.bbc.co.uk/news/articles/c678pv4krx37o?at_medium=RSS&at_campaign=rss",
-        "time": "Fri, 23 Oct 2026 18:49:14 GMT",
-        "region": "us",
-        "person_or_entity": "待核实",
-        "role_or_place": "待核实"
-      }
-    ],
+    "anti_corruption_signals": [],
     "method": "documented public career/role links only; no faction attribution without explicit sourced evidence",
     "regional_watch": [],
     "disruption_review": "对被查人员曾任职地区、行业与项目，仅检查是否存在公开可核验的政策/项目/人事变化；不把时间上的先后关系自动解释为因果关系"
@@ -579,7 +461,7 @@
     "unknown": "尚无足够公开证据验证的部分"
   },
   "social": {
-    "updated": "2026-11-28T14:08:31.478078+00:00",
+    "updated": "2026-11-28T22:21:51.306446+00:00",
     "method": "public discussion discovery proxy via indexed public RSS; not representative survey data",
     "items": [
       {
@@ -604,18 +486,11 @@
         "time": "Mon, 02 Feb 2026 08:00:00 GMT"
       },
       {
-        "title": "2026年诺贝尔经济学奖授予霍尔与伍德福德，表彰宏观经济稳定微观基础贡献 - 虎嗅网",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MWGQ4RlVQakNGc3hWbjVWTUFESlRDYm5Yd2h1YkpHSldJOGp5Z1JuUzFnUjRfX1ZWUGVnWnh5d0FhQjRaRk9mbjVDZFJCQk0tSUtNbA?oc=5",
+        "title": "提振消费可能是北京的一张空头支票 - 纽约时报中文网",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuOTBVNnpFTjB2MjhoZjlVSzNmZjNQNU5rQzgtbDZEZVFhOWk2RUdtZFp0RzJ6WkJXeVA3UXBnYVA5NjQ2SWlNcmdkSTJVSjZVZ2g5OHdqd1dzdF9IOExSR1JOeUk4UEt4dWVsYjJKQmtpMExoeHZEWjU1S2I?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Mon, 12 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "从假期消费看内需潜力（每周经济评论） - 人民网观点",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12blpOVmtta3EyWnJvTUg0eWhCOVQybUVWMWg2UENKTThodEZHaGgyMnYzVEo1T2ZaalEyRVYtMnZaeGEwbFJSTmN4X0wxNC1uM0diVWhuZjh4bUtPOE5JNVNqQXJ2elQ4UVlybVB1ZWs?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Mon, 11 May 2026 07:00:00 GMT"
+        "time": "Mon, 16 Mar 2026 07:00:00 GMT"
       },
       {
         "title": "国家统计局新闻发言人就2025年8月份国民经济运行情况答记者问 - 国家统计局",
@@ -625,74 +500,11 @@
         "time": "Mon, 15 Sep 2025 07:00:00 GMT"
       },
       {
-        "title": "21评论丨2026年美国经济冷热分化仍将扩大- 21经济网 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmgxYkJQVVZxOUI5ZmtSZDhYMzBqYjF3Z3FPeXdaX2plbTRHR0Z5QWg2ZUVYdVl0bTYzaDBhcVZfUWNfWS1TVk5PeGZNNTlBXzFVNkNValpHUDJLLVRYWWZVcTlkUld4ZEgtZTRKS28xLXZaczNkR3hCUjFIYWstdnhkYzA4UQ?oc=5",
+        "title": "最高层经济工作会议前，网上两则批评中国经济状况的论述被屏蔽 - 美国之音",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2UzcU5MNVVSMEVJTm5nZFZ1ejJaZ3AzbW1mYk9wTWcyVWZUdDJGV0NpSU9WMktUMjluUTg3cm9vZkRjbU1pR0RVTF9HaHNlYTNLX0ZXRFRBTzdDbDdCcUxCdnl1NU5td0tZOGtwS1hvVjJ6ZVhYOS1KQnlaUUlhSGx4U0ZIclo3UFRCSlc1YVM5MDZGYmJRYlVzQXRJMDFCNHhBa0R4RzBNbU5XdTNxc2Y5clFBOGpiT0drQ3FqclR5NE9s0gHHAUFVX3lxTE4wcXd5OWpuakVuOWc4XzA3QkZUSjZkU3dSMjFCOUpQcVhiRjM1SUNBakF4YkRla0ZKbXVsZ1M3eDVaQklfeHF5YUc4ejEtZHlpdFFsNTl4RGlPemlKY0VCY0pGdGlWei1zRmFEUXFyQ3Z0SGNfVXJRRmFmS0hpd2YtenNxOWVMVWVlVWs1RE1UU1hCQUVSMjRHcE9RY1JlTXRhMzhHU3lIN19Idmh4VlplNk9GNUNKYmdCbXBSb2ZYbnVxRnpJOEE?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Sat, 07 Feb 2026 08:00:00 GMT"
-      },
-      {
-        "title": "大摩邢自强：提消费、稳楼市、强社保……2026中国经济要走得远，关键还在“投资于人” | Alpha峰会 - 华尔街见闻",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xdDUyOHFlOEx1ZF8tVTV3R0dJbGRmWFh5MTRDTDVWQnhZbC1KM21TTkpYTGhzQUhEel9MSDNjVVNsWEJQb0dEU1RPY3hRWk1sTmUw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Fri, 19 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "投资低迷加剧，中国经济进入更保守时代 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5emZjWklvZHJhVTJ5dTVWTm45RjRRM3NJRnBmRnJGOTd2dG5RSXpfVkZYejNjX1pDQldlN0c3UTVDNGF4aXZiRkdFQlo5YnNjRTZ2ZTFqSU1WREE5bFdIOW04UWdIaW44elpXaFRfX0JSSzZy?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Mon, 15 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "易富贤：美中第二轮关税战的本质和前景展望 - 美国之音",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWklrR3Zkb0pWTzBRZWkyRlJBT2RIcnQ1eWlxMkNqUFhrWElLeE9LdElPa3pBWGhxN0JZZ1JMRUZ0VnpqVTRnR0VTSl9KeDdubHNqM1hfaXFkazZTLW1tdDhTQnFhcXpvaVpHYVJTYzlQT09kSy1neFhhb3FvaHNsYVc3VVE1SzFpcExsadIBjwFBVV95cUxPQ01Xbi0zWDVNRGJuN1NSSkljc1JQamRlNmg4YS1RSEE1WFY0VGU1Y21KVlN6MWlCbG5fYzVVeUt3Um9OZS0tZG5jOC1OR2d0enhlMlNDTEs4UlRyeVlaLWp6ZkNhb1JYWW5fOTJMMFYzS1ZNZkhESkd1TzZCVTNlcW1GSkVMbTBwcGZXVWNuSQ?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Wed, 29 Jan 2025 08:00:00 GMT"
-      },
-      {
-        "title": "2026年诺贝尔经济学奖启示：宏观稳定，根在微观 - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tREpucTZFdTVlbEhrYXFUZTFmd3NGV1dzTU5zMHF1TmlNc0tXbFQ2UW1FOW5FOXR5TG83WFdzOUN4YVdEVGVkR1hrcVJpSjc0ZzUtOW1NN3FmQ1Z1cFJ0OEZn?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Tue, 13 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "德语媒体：中国经济疲软的根源在哪？ - DW.com",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY2lJS0E5LVNQSzdJaHM4SGFIRmZ3RTBySmRFamlEZFdFSTJsNkdnN0pzUlpzRC04UW5hYXVleXA1aGhralM3Y1BRVzdkUXZVa0d4QlF4YjhDZG5KdnJ2NGVkRUZfajhPMG11Q2RCdXpSejFSSklDQnJPUVdIVlQzeTREQTRMdXhmWUx1cXdGcVhDRndUMVdGVlVrTWpWZkZubm5lcVA0a282S3ZtRTZFTVZmaVJvODZXZ0I1NTI2VlZGeWV3Q1MzWXRXMGh5QmFxbjczbzZWOURsU1QxenRwazNfcS1PVkpqel9rQjFIRmZTWXBnaVpyTl80SE7SAfwBQVVfeXFMTlVFM0ZmVUhrUUxTTnd0cklwd29tM0tseGxEcUl0MUNKVlVldGFNRDJ2enpzTFpsNkVlWmQ3YjREb081MjVrOVY2Vm54cjJlMjBBVFVfMXdnbjFfZ19Cdm1RNGRfVUFqMnBZRF8yTzloZzN4Y2VOOFBIYUFMZ0FMNGhRM0M3SXJ0emJFODd4cTBEQ1d1eWZoSnB1QkFOc00ybS1LcnhMeFpVYXdNeGh5YkhzQ3h4SlhlV2hDQ3ljbkhDampheGZFb3BXdzBxX1BZdnd4ZkNCcFloWHUyV0I4OXdvRFk5U2tSb1Fib3k1X1UxNXl0am04VW1wNWo3?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Sat, 08 Mar 2025 08:00:00 GMT"
-      },
-      {
-        "title": "“过紧日子”成中国全民现状降薪、裁员、通缩三重夹击– 普通话主页 - Radio Free Asia",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXJDUW10OXJjSzBtblkxaUZKX1ZwWEZvUTZYTWR0b1kzQk9qcm12RnlpcUdIVEN1b0lYem84cDhaRVc4b2NJVXJaMlo4MHU0dEVja0hKcUtCaEc1NXo2Slppa21IWXdsM1lkM29yWkFWTEVTMUFqbXFtcVlDTGtZemtfN0NOYjZMTGhTOXVRZFNkMFk4N3VUdVFKTXF5Mmgy?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Tue, 17 Jun 2025 07:00:00 GMT"
-      },
-      {
-        "title": "十五五规划：中国三大经济战略主线明晰，从对标美国转向抢占科技高地？ - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzYmVnbW9TbUwzMnFpUEtRN0RreU1aRS03WWNHOVVNZkpSbmVXSkhPWUZ4QWJ2cG10Ykd4Q0N4TDFwb3UtbldYRzBwU05NbE55eXdibUVCeVN0cWxSNmpseUdTQkV2UdIBa0FVX3lxTE9XVWJNVXpqSWVLUnl2SlJ3SFpEYnR1RHgyTC0xanJyVnNpU1UxcnpNbjdxV3pSOVJDdjVTQThBY0RKSy1LVkp4SzR0QUJQcHMtR01PWHRBWC1TWlJ3NmpSRkdVcWlNY25CbDRF?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Thu, 06 Nov 2025 08:00:00 GMT"
-      },
-      {
-        "title": "解读中国政府工作报告：5%增长目标意味着什么 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FY1ZDRWJNSThOWDd2aXFiajgwblBSanJ6UElIREJvNV9Uc3lMeG9fNVlsNFZnYTd6U2FIYkFPb3NYSXU3bTh4bG5GdkxuSm1EaVR3dEg1UVo4aGtXa2Q5TDhrOHVHTWNjT0l6M05zTk1LQjlK?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Thu, 06 Mar 2025 08:00:00 GMT"
-      },
-      {
-        "title": "国事光析：钱发给谁？这就是政治！ - 美国之音",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkRjU3ZEYXBvWm5pcURmQzZjeHdZckJCb2E0Qk1nU00tOXlmQXBSWjdNN1VHeUdLZ3dnNi1pbkFVWVRWeDR5TkJQa2dVa2RsTjVOYmUyOTJoeGFpUWE3TTVVT1BvOUptd1dTRUF1ZWcxbjdMZkJUWDFQZVNZemJoa0VLQkRESk40YmRrUXFIdVhJY1F4cmhoNEtCMHdDZEpDRWI4Zi0xd0JJZ9IBrAFBVV95cUxNcW5jam5ESE9FV2xmcHhsdzAxMTVTY3N1eEhFNFlwRFpmLWRhWTE2NXZqcjZZOWhSbnMxNnNOWlEwUUhPOXlUSE9jTG1YenA5M3pINVM4MkJXVlN2aHNKdHlNbWdKYlFtempfaGJQb3dNTTB4aTBSZWJ2blo4MWIya3FDTEJPZEF6Rlp6aWFERnA4Ymw0VnlXcmdkWkVrUWdjME5DWklYUkJIMG5B?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Mon, 27 Jan 2025 08:00:00 GMT"
+        "time": "Sat, 07 Dec 2024 08:00:00 GMT"
       },
       {
         "title": "德语媒体：中国迟迟不愿向消费主导型经济转型 - DW.com",
@@ -702,32 +514,46 @@
         "time": "Mon, 06 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "高市早苗为何再提台湾问题？北京如何以经济战反制日本 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kT0ZVb0NQZElVaVdlbTlGU0t1eDBJWGJQTjY4c2F3MWFEaER3ZGdGLXVvaGRpamt6UklwdEVCS2hjUWtOTUl1SXZ4cXBjTXJzVTNFdHZJRUhxRzdYeHByVHFpY0xxZw?oc=5",
+        "title": "十五五规划：中国三大经济战略主线明晰，从对标美国转向抢占科技高地？ - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzYmVnbW9TbUwzMnFpUEtRN0RreU1aRS03WWNHOVVNZkpSbmVXSkhPWUZ4QWJ2cG10Ykd4Q0N4TDFwb3UtbldYRzBwU05NbE55eXdibUVCeVN0cWxSNmpseUdTQkV2UdIBa0FVX3lxTE9XVWJNVXpqSWVLUnl2SlJ3SFpEYnR1RHgyTC0xanJyVnNpU1UxcnpNbjdxV3pSOVJDdjVTQThBY0RKSy1LVkp4SzR0QUJQcHMtR01PWHRBWC1TWlJ3NmpSRkdVcWlNY25CbDRF?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Fri, 30 Jan 2026 08:00:00 GMT"
+        "time": "Thu, 06 Nov 2025 08:00:00 GMT"
       },
       {
-        "title": "特朗普首场国会演说: 中国议题着墨不多，关税政策成焦点 - 美国之音",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnNjdUNHenJCdUNjV0FKZVlWY3FtZlpUdDVkMDF2MFhQUTZhTU44VVBELTVSYnlWQzRJYkhURnhiUEJ6cTBlUHBLMXpoWmE2WnlVRFM3S0plcktTa0tFZTBTQ1pidFB2TDFvMXREdXcyMTZmY0lUWjViZjZCMjhnZVljT3pNaFRxaHRndGtEYkZOa0MwQWc1b21PX2Q3Z3pEVzFTZ19B0gGoAUFVX3lxTE4taDJyVklsOHpLOW9VTEFiT1RwLU9qWlNkTmExSW9oeEFPcnhrcHc1OUNvMmRueHBrSnFTWWoyYk1rWjBVcm8wQjk4QlMyaXBGSWlFMVFwUi05clNRSDlKSVd4VlJia3lFWDVlVTRGNEhKczVtcnpoeUVkUjNLZFBMc0U4OWU5VFh1S3FQZjd2ZVJtVy1tXzJ2R3R5QXZWR0RNTTBKd3JVRA?oc=5",
+        "title": "投资低迷加剧，中国经济进入更保守时代 - 纽约时报中文网",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5emZjWklvZHJhVTJ5dTVWTm45RjRRM3NJRnBmRnJGOTd2dG5RSXpfVkZYejNjX1pDQldlN0c3UTVDNGF4aXZiRkdFQlo5YnNjRTZ2ZTFqSU1WREE5bFdIOW04UWdIaW44elpXaFRfX0JSSzZy?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Mon, 15 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "解读中国政府工作报告：5%增长目标意味着什么 - 纽约时报中文网",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FY1ZDRWJNSThOWDd2aXFiajgwblBSanJ6UElIREJvNV9Uc3lMeG9fNVlsNFZnYTd6U2FIYkFPb3NYSXU3bTh4bG5GdkxuSm1EaVR3dEg1UVo4aGtXa2Q5TDhrOHVHTWNjT0l6M05zTk1LQjlK?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
         "time": "Thu, 06 Mar 2025 08:00:00 GMT"
       },
       {
-        "title": "中日外交风波：“台湾有事，就是日本有事” 高市早苗发言为何触碰北京敏感神经 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UdF9OVDNqNEdwakI3SzZ1YTVVUndEcjlNRHhUOEhEbldJampXcElDb3hlSmJDMTB4YUNjRzBOclB0XzU0dzJPY3EzcVEtMUJvME9hb1NpS3o4NFJ4ejFja0w5RHhVd9IBa0FVX3lxTE9kUDB0TF81SU5ELVFvMk5kdVBtUVZFMjdiRWdJMXAxczFDU0hxX2VZV2UtSF90NzNDVEFPT3ZvS01WUXdoNENLcTBhMFF3NUc5ci1HZERNX0JBUGRzSWFyLXJNcmNhOVZJbWlZ?oc=5",
+        "title": "中国两会2025看点：经济增长维持5%、发债刺激国内消费、推动人工智能 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NdG15WWdkcGNvSmZWQUhya3VySFh6MlRUY3RWNDhwSDA3ZEExay1jOFdJZFJMUmxTR2xNOGFiYndpVWg1eDhnZlBNRVhtelNNT0g1aFRoQnBHVmxrZjRpbWpxYTV4UdIBa0FVX3lxTE1uRkVQX2p5Qjd5QTAxbjQzeVR4WVhtMExOOEZKNnhxMUZLVGI0V0F4SHM4UXZ4dGxta2hzd0t2V2tqNzVCMUdpb0xUR0M4Um5KUlpoRG5JZDRJSXFoLWt0d0g1V3Y4am5zYmFN?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Fri, 14 Nov 2025 08:00:00 GMT"
+        "time": "Wed, 05 Mar 2025 08:00:00 GMT"
       },
       {
-        "title": "蒲黄榆说：以进促稳？官僚衰退下的中国经济危机 - 美国之音",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlWWjczZDR2Yjl6RHRBVGl1cUtLX3ZMRmJrbGMzWWJYUlNSYlJ0RmdPa0pTUm51VVlWWkpsNW0tMFI0U1R1enJsNEpldUp5bEN6VllOOE8xN1hJZ2dsQzkxNUsyVzRza1M2Mk9nQjNJa21sYzE1SWtxSGRWMDQzbzZ4SkE4RGNVS0lfRjFfUlI1S0RhLTFNdkJ4Q0FRRlVXTjc3T3pzMU5mQm_SAa4BQVVfeXFMTWViQjRzQmtEYVV1NG9qWjNqZ2FPeE1CMk0wY3N3S1NwdVh5amZMTDlla3o4MXhQX2FLM1dpZkU5cGZOVFNVaVpLV3MxRWc0eUQ1djBLTkVmcXE5SUZLTllndlBGcjB5ajNWRnhUNjI3eVptTU84UE9oSGpjX3pXMnBSQmMzakxEZ3ZYUWRhV0dBSWRJNENpSDEyZ3pFdjV0VVd0aGxaTm1KTTVYUWVn?oc=5",
+        "title": "中美瑞典贸易谈判：美方劝中国在“十五五”规划中向消费型经济再平衡 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04STZNck1Pb24yLVBZWU9uVHEzTXZia0xWX1MyM2dQeDYtcTk5ZjFDUkN3U3BnQ3BVQVR4cmNCVG9rems0LUZpb3pTZkhQRzk3Z0lwM3R4Q1R4UGh0UXVtNlVFTk0tQdIBa0FVX3lxTE1KUmhDNU53YkJCVDRsbWt4dDBiemhJS1hUMEZpZ3Exa2FHY1BLak9ZUExONFl2TkVjaWJUWVpPbERZb2lQQ2sxck9zbVdQeThqZkJwRXVvQWV6eDZ1dW1CNXJ0UWNzLXEwUW1Z?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Tue, 17 Dec 2024 08:00:00 GMT"
+        "time": "Fri, 01 Aug 2025 07:00:00 GMT"
+      },
+      {
+        "title": "恐惧、焦虑与羞耻：那些深陷借贷泥潭的中国人 - 纽约时报中文网",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kYTdFdGc1eWNHNzJpSm5GeDZSbTM0Sk1MLW5NOGxiOHVaSmNGVTA2alFrbUtxWnZscFVwUzdfU1ZHeExOcTdHQk5BaWxHZmpyZFQ4RWpjQUZCWFlBQTdacWtEMUJIaUo4SXZsekV3?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Wed, 06 Aug 2025 07:00:00 GMT"
       },
       {
         "title": "中国经济：中央经济工作会前刺激信号频出，两位经济学家被禁言 - BBC",
@@ -737,55 +563,6 @@
         "time": "Wed, 11 Dec 2024 08:00:00 GMT"
       },
       {
-        "title": "“外强中干”的祖国让中国人感到绝望 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtM09DbEdxMDZjazI4WlNHUC1LOWhJVVZOMVluNHZ3Z3FhV1NzUjVuM1ZoWDNxWjZ3dllORC1RSUFyZy1pYng4NnlZYkFBOFh1Umc2UjJWcFZ0dlhPN2dJam9DOHNITzBVLXBzVU4zZHdkRUpuaXRSMTNaNnRBSHc?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Fri, 14 Nov 2025 08:00:00 GMT"
-      },
-      {
-        "title": "对华关税影响“延迟”显现，美国经济准备好了吗？ - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DaUp3YnRSLVBoRTY2N240ZlBjLWVrMUZZMmd0clNabkhoWDBQamZiMzFPdzlqVm1xaFpwY2l0RHNjeDdQcWRCbnRMR3FUZmhabWZtTzN6cnIxcXNTdUxLUHQ0cUtXbFF0Sl9Mc2V3?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Tue, 06 May 2025 07:00:00 GMT"
-      },
-      {
-        "title": "小红书被罚：社交媒体热搜榜成为“清朗”对象 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ma21pNGxoY1VGc3ZUVFN2RmZVS3JHLUZUYm1PVnRvN1lHY2lhd3ZvLS1VSXJ4Vk15dFVtZzZhYmNJZ3ZkRnlxaWEzUlI5SWxxUl8xTk4wZlF0ckhveFZHTXNGZENaZ9IBa0FVX3lxTFBmOV83RnZYa2xGLVNESTJ0YUg3aVlwVlppUGpsaVBSdk9oUFNPSWE3S2ItVzBhczlSOVJISWVoVzFjWjNmLXJ2S2FHWFEtTzNZdEJBUjZUYVpqaVEteUdMak5XQ0dJLXIyVnlz?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Fri, 12 Sep 2025 07:00:00 GMT"
-      },
-      {
-        "title": "客座评论：从线性发展到通货紧缩的怪圈 - DW.com",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbEtLOWRKWjJ4SEdMV21ZMnY5ODdNSnozdDEyRWx1LUgtejdUbFJJX3paTmtrd290Z0MxOGRqOUtqWmpsWmZvWmhvWnI5Tm1PQUVzSkdYV3RweXhVNGF4ZlN5NVN6WGVhdTM3OE1KVEtnc2c3MGlUUXNGajZGV21QTEN3M1FBRmxBY2dtajQ4b1RFeUtVUHIyNi1aNEZpc0FzTHRsSWk4VXo0dVhIZEl3TVZ1cENnRzJPdjF2ZVd3MUxUQUVjWHJheE9fOFowUllhYWdOTlRobmtVWkdvbF83NF9fOXluWGVfaEZ5ZDFzMDE5anpOUlcxMU1WT1JVVExnbTQtN1doT2h0WWdyUkJsdGN6aV_SAZQCQVVfeXFMTk14cFN5WVNaaE0wS1JPUzN5aDFLN012YnVGTEJ3ZFRsN2JJX1gweGRYY2RnRDRkLWFSUFJtakV1czlpR0pza3RDalpTYWtFWjNRNS1RcVZINkNCSW92dGxMY1EwcmtfbGZPSXJWX3RpRjBvSTdJSTlkNC1NX2NRY21ZNGkzUndLMzh3VlgyOEpxYTIyNW5TbV92azVqN2dkbVVxWkFyX2VndFhxVUxicTZURmZBWTZmOUNZRnpJWG5zSlBBU3BPNWluOFFwaWdZYzNwa2pTUThOVlF0NmVNX1puQkw2TjgwZ3N1ZWw1WExfSWpBa01nZUxQeEVmRXJEX2d2bTFjZE1ROTNqa0c2ZWZBWFc4?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Sun, 22 Dec 2024 08:00:00 GMT"
-      },
-      {
-        "title": "中美开启贸易谈判，对比七年前的三大不同：地点、人选、经济压力 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZeE85WTdkaWo3RW5UMk5oQkNvd2VrTWxCakNDbFRxR28yaHhKamJjOERYYWo3MnRHcmlsRmgwZzR3aUdDYzQzckpqUm9rU0JFMjAtWERDWF9qeXZ6UzloQXZvX0wzUdIBa0FVX3lxTE1HZ2lmRnBpVEVrZlotOG9WUkVkYjZ4VlJHTDdUQnFWcEcxbUFVcDBDUEFrNjc2eS1OdGhqc01Ca2ZaN2NNVGkzOF9KMG1fSFlCNUxQTUJremxnZmdTRXdHYkF0ZjBqQ3dNaExB?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Wed, 07 May 2025 07:00:00 GMT"
-      },
-      {
-        "title": "中美关税对峙暴露特朗普“弱点” - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OVU1WeUJhWkhaSXdKOVhHS0FhSGxZZ2NkZEdSRWZoY1JJX2hLTkxKNzdXTGd0WGJqeFA3T21aX0RVdGQ5bDVnYVhFd3Z6YTkxdkNqYUNiYkVYTnhvVEhLMTFDX1ZZVWZsblhmeGFzYXBFcEYwZ1E?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Mon, 14 Apr 2025 07:00:00 GMT"
-      },
-      {
-        "title": "中共四中全会：创纪录开除14名中共高官党籍，军队中央委员只出不进留下诸多疑问 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12TnVZNjdQWUxoTHg3U0dvTGtOMVBDdXlROXd2d2RHRnU0cjN4NHpEaWphdGkzVjlEM3JKUHFPd2FFZGdvSVpOSXNNWlh5ekNwclpuME80djQxZWJGSGF2V2Y0aXltZ9IBa0FVX3lxTE1UUXFuWXZQM0RJejdETy1NSTI4QlFiZXJYWG5NNUpIRDhzX2ZLU0xqaTVWcmVRTzk0MG1oaHhITXlJdE8xWHRpREhDRnNMZG5mNnVwVmFxRHRaOFFVSnpxaGRXVVd3ZnlHMjJJ?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Thu, 23 Oct 2025 07:00:00 GMT"
-      },
-      {
         "title": "中国暂停公布青年失业率 - 纽约时报中文网",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtbzh5SlREcVJBbllHQTFNVUtXR0p4ZkhGSFdWd0J4RThTZFFEOFhXVWVKRXZxRktuVVNTWkZuUEQ5LTF3NjhTem81T0NPYTRRVE9Ob1c2bzc2OU9uQnJDb3cyME5KbWNtclFUMXgyYUpDcHBr?oc=5",
         "source": "Google News discussion proxy",
@@ -793,88 +570,18 @@
         "time": "Tue, 15 Aug 2023 07:00:00 GMT"
       },
       {
-        "title": "中国为何没有批评特朗普的“大而美”法案 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zVVVYSGdkRzRNRXF6WkFZUF9DMG40THpRV2NGQWU0U2U0VnBjTmhoQmNxTUlsU1FtLTctbjNVQjRVdnJOTGNpbGJaWmJUUU9wRWY3UDRmdWs3clpPXzZIVnBHTWlabXhnWnBtMQ?oc=5",
+        "title": "中国上半年GDP增长5.3%：关税压力下显“韧性” 但下半年需求端或“断崖式下跌” - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XNnJPR1VIQWVhYU5KUEplYUlMQ250VHJCZm1WczNBd2QxMXNnWlJHejZ2ejJsb2tHVVp5ZEhBdzVCN1ZURXBYeHQ1Z290Vm9hUk1VSEYxY1RGY2Y5UVhwRXdOYWstd9IBa0FVX3lxTE95R1o1WG9UM3hId1dHZWNQRzNRNmxoVHpZYkpad0ZvRzk0WlVjUm8zRXR2YlpKZkpabDNfUy10Q2haWFdGVWxuX0tvUDRYcjAxTENYbUpvazF4eC01Z0Z3LXBKbDlwbFdMZ0pZ?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Mon, 07 Jul 2025 07:00:00 GMT"
+        "time": "Tue, 15 Jul 2025 07:00:00 GMT"
       },
       {
-        "title": "要青年树立正确就业观 人民日报引众嘲 - DW.com",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMW4wbWNKZ3lpRF9hZE9zN0pnLXBlV25ST2N5VU5yLV9yWndsWEJyTmZCaUJiNTZyclkzeE9FVVhkeTdTdHZnc29yUjNtRFVMUl9CaTc1a2NaU3NuWGZoSzhnOUhCVUw3NS1BeUg1MjdweDUtYXFTd2E4WXlyemJfODhrVVhtN3V5dDJFZGt6SElaNzhyVFJTTXdMbVB3dThlVjNoRVFmemExV1Yzd09TMnB2b3p2WXI5MURKNEdBdnp2MGE5S3U5bG9ZVzN3WDV3MURtQXhOZldBcldGNk0zYVdTVmxkdjhKYndwZkZwOVZGT1FQOTVILVh4WjNKaEJCLS1FY2tleFFPc2l0OVZrSF9BY3hrQdIBlgJBVV95cUxQTG9OTkkzUXVuN281eTN4VDY4N0pNZlUzbTRyaVFXU2d6QWNuRXBNZWNybnl6V1JzcEZNUFBySjkxRk9XYVRVTVpFTjE4enpxUEdBNURCMHNEVV9ZUDZmZTFUaXFOZ0pqaDRVWnhoc3hHajNtOFctcU93NUxsalB5ZFNGXzk1Qk1iQzAtZGxzUFVhV2pFUGs0SmxCd1EtSm53SGNNNzdNVXVQYTU5cmRjV0E3YmkzOFRxQlFsdHkzZm5CNlRMUVJwRkZ1WmpTUnN2a3VUWmZEbTJrWldqcmpFZlBVNEFFQXJZeGdGYVdkQkhOTG9xTFgyWHNSVDFlc2tJLUhZc2RJTzRKUmhCa0pYWlpONEhjdw?oc=5",
+        "title": "中国民众如何看待“9·3阅兵”：中国排面、忆苦思甜、调侃邻国 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lU0JDVzBWYmx1YVc5cDQtc1NPbnpfS3NscHF3QlRxdHpYV3huTlRrellNczNpaU1kRFhDRHhsc1ZxWXdPNTVZSmE1Q1BHUDQ2TWlrY1B6dndBYjktYlZrWUtVZmpVZ9IBa0FVX3lxTFA0T1lpTkphYVpfUm5YbGRyOG1NT0RtbTJZMjlLM0VBZF9nVE5zNjV3Y3hLU295VXpMcnBSTTZuQ3JlSWlKb2gwekwyTUxBSi03VmFkaUozeS1jRFcwRm9OTXd5UURDeDhMank0?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Wed, 12 Jul 2023 07:00:00 GMT"
-      },
-      {
-        "title": "禁止躺平：中国多地设立“蜗牛奖”羞辱不作为干部 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBMTIyb21HeUI4NFEyX0xVeEppMkpkb1E5M0xXdkJWMnFRUjhhT2dXMjVYUUtFX3pmeUlGSXVtdmFfUVMzQTNLM3p0VVFYYy1kb3hNT1VldDdrX2E1Z0tBU2gtMF8xSFlGSGJzUmZ5VkZvVG9YblQ5c05iSQ?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Thu, 20 Feb 2025 08:00:00 GMT"
-      },
-      {
-        "title": "特朗普掌控美国经济：全方位推进议程，未来荣衰有待检验 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51VGU1Q1o4MkRzRGp1UzJiMi1VOTdFaGRwbGtBZVdzVTh2bDc3LWN4TnQzZHlQNndHbXVENUQ1cDVPQ2t2bG1uMFdOdU9UdTZDNldSN21WUE1kUlBnQjk4UGFmSHFobXNBSUVnaFR1TDg?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Thu, 10 Jul 2025 07:00:00 GMT"
-      },
-      {
-        "title": "中央纪委国家监委驻司法部纪检监察组 - 中华人民共和国司法部",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRmo5ZFUzMTNJdXJocG9Xc3ZXVnA2TlpraHFuYnZpRVlhUFFaV2s2YTAxa1pPMDliSHNXQk1KdVUzUGNIVXJUdWFhOUNETzVqZ2htSzMxSTlkRm5KcElQeFdaazVEaTdWUW9RMTNfXzl1UzlHd3dpMmxjVElaQUxIQm5aLTBqekk?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Sun, 23 Apr 2023 07:00:00 GMT"
-      },
-      {
-        "title": "中国4月百城二手房仍未止跌分析：关税贸易战将加剧房市恶化– 普通话主页 - Radio Free Asia",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFQzQ1R2aFZMUkRxVVdXcWdWeUFHbXEtcGN4WGpXNFVZMmRvazJpTDVneXdBSEJGbTh3b3BpMnM4QlMtT1JCRUFrQ1FyZ0VRR0N2SkpYQVp6cU1icF9OcllVckFHUGxqLVFsUkcwejFqa2FjNFNNdThvMmxTRi00Z3RQMldqQUViZnV1SWRUSmJzSWdzWXUxMUhTWQ?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Fri, 02 May 2025 07:00:00 GMT"
-      },
-      {
-        "title": "专访张杰：2025年中国金融系统面临的内外风险 - 美国之音",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sV09hb25KYUp5SEpNcHBKWWtnaGZSVUFSNm1ucmg0NlI1WF8tR2tTNENUWWQ2b2tKNUlDLUhuSTIyVFdPa01XRW1VaGNrdHh1NHpr0gFWQVVfeXFMTy1IaU9wZkNLdElsdFlSLXozYWZNVm1mYTdaRDFXZjA1aXhqb0VxUUNyNXNsV24yUWptM0M1RUVVNmxBMXpKMkVXTkRRSmZYYkc5ekpqV0E?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Sat, 15 Feb 2025 08:00:00 GMT"
-      },
-      {
-        "title": "特朗普正在赢得贸易战，这对美国经济意味着什么 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91clctb0lIWDdFbWxaTVMxeEMwMy03Y0x5SGVMbXZfUHN5STl0NWJCXzkzSThCaWNidHZBWDFrVDhjc0JMX0NpTHUydjhHSzY4Vmdfc19pbktMTEF5MU1ZRzhXZ0c4M3NJWDB0RHRDUUI?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Wed, 30 Jul 2025 07:00:00 GMT"
-      },
-      {
-        "title": "英国反移民浪潮再起？ 华人意见为何分歧 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53WTl6bEIwYmtFZUQtTnh5T0Z3QXFxeEt5TEs1OHpfVjZST1NRaW1NWFhTZ3Bwei1zNUQ4VnZXbk1qNVE2cXJPdTZpczZzMjVkY0V2Q05USGxLaUpSVDNuNHNCRW95d9IBa0FVX3lxTE4zMXQtLUZ6bFEtck9wZTNaTmhjUmRWS25WcUNvZmMyNlB5SkxwbkdyRlVtc0ZLQU02cDlFc2pnTjNmMklselBvcG9pUnV0QkZMdXJNZk1XRzFPalkwQ19mcFNnM2FnUDV0SVlj?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Fri, 03 Oct 2025 07:00:00 GMT"
-      },
-      {
-        "title": "卖水，在中国为何是一门致富的好生意 - RFI",
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSDlHbHNPN0s2cVliM0dwbDVlZ291R011cG40a2xpb1Rsb0JibnJNdEtMRFVHdmNxRlg2eHFkbWttdXpEQkVDRGZ5Zi1xenRKR1c2enROMmNFT01xRW9uWXZpRGhsekZTOWgtaUp3ODRUcENYUG9rckdsMzBRa3UzS0RRclhKb1ZwTHRRZ05GSnNCejZJbVZuMUdESUhHQ2dxUW5pdXIxcmszd0NVdV95bjE4LUhKN1dlVjljVUlfNWVsLWFfYlE4cmdsbWdCTXB6MlhlQlF3SXpGT1R2RUZBeUgwdzdUOG9hcy12cjdaYl9rSzM5dVFXQkVvTGdVRkJxLTZuQ21lRXduakVvbVJaenItY0U0dGpIbHRyNjlGdw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Sun, 15 Mar 2026 07:00:00 GMT"
-      },
-      {
-        "title": "中国奢侈品消费预计2026年将下降4% - RFI",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMHc2TXowZDdSZVNBX2I1aDRMRU1HSXVRUGtNeXNESFFKN3lRUVN3ekY4ejQ2QzZyN0I4NEFQX0V5RDNRaTZmd0dPT0tzS01TRnVuc0lRb1RMelJjYmNwNFEtTjk2ekhKTTFDSmFOOFFZeWxzX0t3ejh6NVBPTjQxSm1kYTVTSGFrckhEcW5CUXFtcno0RVAzM1R1cWY1XzVYLXNjX0VpMDdaNkpJSTJvZjR0c0tLSzN0TmMxU1JjaGdoRmlIQlNpTTN5LU5WZTA0OW9KY1BQSGRyT2RvU1pNSTlkZGNnYklHV2RXWkNjMXE3UjUyWWh5ZktHM3VMX3k3Unc?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Wed, 28 Jan 2026 08:00:00 GMT"
-      },
-      {
-        "title": "为什么要保卫新疆棉花？｜系列评论之一 - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnNlNSNFZ2NFRQcHk5aHpfd05LZ281eDRKckQ4NGR6dndLTlpqV05Ca3o1RVVhMzhNZmVOSi1GODZodU1PWkw1TGtVajFmZGNNa3lEUDJpblpaLWNXZHMtZw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Fri, 26 Mar 2021 07:00:00 GMT"
+        "time": "Wed, 03 Sep 2025 07:00:00 GMT"
       },
       {
         "title": "US Consumer Confidence - The Conference Board",
@@ -884,25 +591,11 @@
         "time": "Tue, 24 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "US consumer confidence jumps to highest level in nearly two years - The Korea Times",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTgyN3g1NlFqZE5WUXhDODdoc1gtb0hZZHRKRlNLZE5GYmRNQVlRc2s5cW1fU21kU195Nk92TzlGNEtXbDZzTkgySUgxdVJHdlRUdkNVU056VGlUa2lDRVZnTUd5OHdNdmxUTjk5QzJ3R1lKQlNGcExrOHJVYnpPUjlJMUJuZm5IV0lyVFdGaXg2V2xUd19HSnZSY3l0NjhIOHBsekVrN2NQcWhtNVHSAbMBQVVfeXFMUHNsbUQwQ1lFY2cyMjRqZW5CMF9wTEVfWFQtRnhCVHJ3MGROOUdUQkJVR0h1OWxIUmhRZDhIbDJ2cHFCWjdUNTh3RTVjSnkweC1Ic3BCdC1JX3FWN0E2QVRFUWI3UkZScUdQMkEwaTZxTHQ4NGsycGFrZmR0cnBVaTFoTnczZlhZcEpTbl80dW1CUDE0VDBpakRiOGhpUUtHWUVoQnpsaGx3R3NjU2dQRThPaHM?oc=5",
+        "title": "US consumer confidence jumps to highest level in nearly two years - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlNZMXlsT1hncHloZ0owYU5ZTlZmbFVsTlFtSFRNdGNhTVFia0RMVGVEeE4wbHVYalhxWkl1WkdJNzRGajN4cVN2N2N6YU1Kc3N0dWo3RGVRQXBpel9sSUNFNDVRMDYyeHhHczQ0RkVNbnF5d3pBMTAzTVQ3WjZ1cVFvSWZEcnpSSWR1cDl5MElSNm54ek9UbER6ZE51Q1BTT28tR25Ya3A?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Tue, 24 Nov 2026 17:40:00 GMT"
-      },
-      {
-        "title": "What’s happening this week in economics? - Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 10 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "US consumer confidence improves in February; cloud over labor market remains - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm1NYTB3djNmTi04WkdOS0FWS3VMV2tuNU5BSTdqOXhEWkFtMDk1cnpLeExSMDN1bFJHc2ZoVHIxVmhmMldiZUZwRWYwME5VQTBseTU4UWx2TWNUNVVCTzdNM052MkhwMGVTdTBUTXFDdmdvM0hWSTFLTjNBang0OHc5VmV1WkhkdWdhTEpn?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 24 Feb 2026 08:00:00 GMT"
+        "time": "Tue, 24 Nov 2026 17:25:47 GMT"
       },
       {
         "title": "Trump’s Numbers, July 2026 Update - FactCheck.org",
@@ -912,39 +605,25 @@
         "time": "Tue, 28 Jul 2026 07:00:00 GMT"
       },
       {
-        "title": "Opinion | The April jobs report looks good -- but there's rot underneath - MS NOW",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNUltZ0xBZFRxNjJkekc3ZFRoRWIwTVVVZC1DU0pjRjNZa25ieDViNGNKdVhkdllRUDBQQUE0WVNwZnRrMV85MkZmSXJqVmI1WmprcDNTUXNfYzg?oc=5",
+        "title": "U.S. Hiring Slumps, a Worrying Sign for the Economy - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1COG5QdEZTcXNmcTNybFJiVWVoNHJlS0Rrd1dsM282THhNNnVCVHhnVXNncm90UHRRNENoQjQtRm9KNWZvaTZlRFA0dFRoRWstRXdYeU8tV1BRMFk5RVEwTmxua2t0S1ptT1dRdzR3MXpxQ0k5OHFZ?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Fri, 03 Apr 2026 07:00:00 GMT"
+        "time": "Fri, 07 Aug 2026 07:00:00 GMT"
       },
       {
-        "title": "Trump Says ‘I Love the Inflation’ as Rate Reaches Three-Year High - Time Magazine",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZll6U0ZpSm9NU0lPVEtrSVExbWg0NkxlSllianZhMFJxel9XMU5id3hXU0pmY0plaTU4UFdYUDNUYmtqNGF4RVprM3lmZzNFWDllbWJaWmxGMW1HRzVOd2JSNF9nSng1NW56ekhsYmw5amZQWXQxVTJQX1ZYVDFabWF3UG1sNzl1UnE3M2xCdUI?oc=5",
+        "title": "People Say the Economy Is Horrible, So Why Are They Spending at Record Levels? - Investopedia",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFJaNnFFRWZqcHZNdzF0WHFLRVdsRjk4YW1UMXFmUXRMVVJVZUR3Um1VMXBOR0dPaEJZZG9kZXRSTDQwb2V2ZVhOUDdfckc3VHZvSEJuSWhKa3VVaWxPN3ZVa3dYNnRGckcyMkE4REhYNnNNZUZQcmFab0o4YVZGQl9MWkVNNUd5bTFHdFhlVm1wMmlmaDZ1QXhTWGllN1prbUtVOHRaTlFwZldwVHNEcEZDUk5iYndaSWNnSWxQX0pERTlnRmNiR0lFRGxoQQ?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Thu, 11 Jun 2026 07:00:00 GMT"
+        "time": "Thu, 07 May 2026 07:00:00 GMT"
       },
       {
-        "title": "Trump Adviser Dismisses ‘Silly’ Economic Polls, Points to Cheaper Burger - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjRUbHZDZTNmaUhlVUtONW8tT1MtVGZqTFN6czEzQ0I3dmpRdXNMZG14TEhGaURfN1MzQ1hUd1U1VC1GTXkzYU4tbjhUeUczUlh0ZXVTdUZTNDZKZW5UUG1BRnd0UGtoUFFvcDJ1VE8ydXFOUFVjamVRcGxTeF9WTWlBem0yOWF1T2R6YkNsR2pOZmxrNDVvS1RLTFRud01DTUE?oc=5",
+        "title": "Trump's portrayal of 'golden age' is out of sync with how Americans see economy - PBS",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGJTQnVxZVc3NW9wVUZtdmRQRTUyeF9lLVhjMmsxRXJYNkl6RUd3SVhjNFlJTjhlWjg3emk4UHNDOUJMekNEanY0Z05CdW9SbGFaa1ljRU5LUndBeDFJNGtfRHRHMDBLb2ViamM4aHR6VS1SRDVaQjM0X2ZyR1JfekZETGRzSlluanBabVI2VEtBNXlVUFRNdExCT0tRNTk2M0NVaGpuMmtkc1ZDVXJiTTVHamjSAboBQVVfeXFMT3dzTk5YdmFiSXlUR2JXMTNSMTJPTnlhM1Utdl9GYzRkV2tCZzNIYXllN1RiajY3REFXaVNvX2R0SjRRN0I3Ql9SRmRZb0NKLTFmR3AzRkJyVEtNcG5NaGhnNGFzckxOS2NzN1VqVllVYllMRW12RWVMb09VM3RrSjE0aW5jYUwtb0VhNkxBR2VnMzFaOTI3ZWs0Z1Y4VmpWVlh1NjJNRmk5UnJONEFheko0M2VGNTh3bEFR?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Mon, 21 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "I wrote that Boomers were choking America’s economy. Their responses to me were revealing - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdllLX2pCZS1pOVZtdG0zdE12SktFS2poeEp2QzdZZTljRVdWNGRaMnRpZ21FZkluSU01WDRyX29NOWFtN1dUZkVvU1RydU9jVm8yVDAwNGs2VEtFWjM5NTliaEhBQ3JMS0s1MzV2TmNOdHUtUmRndHJLSXAzUHVNMHdrNnlmaWl0ZXllLWlpR3UzWHJXTVZJN0dn?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Sun, 31 May 2026 07:00:00 GMT"
-      },
-      {
-        "title": "U.S. Employers Cut Jobs in Sign of a Shakier Economy - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NRFoxLUJQbk8yeUUxT1ZBZ20yWGsxd2RLRDRDZ00zOWxDMU10amsyTjJUSnpkWTFrZjV1cTRTRFJINlZrVXZzcWNQSXNVbTRFZ3JWQVhteG85aUI3bVM5RlYtUmp6RUlXSVZOZW9Zb3VwbUdUSmlR?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Fri, 06 Mar 2026 08:00:00 GMT"
+        "time": "Wed, 25 Feb 2026 08:00:00 GMT"
       },
       {
         "title": "Michigan Consumer Sentiment October 2026: Preview - Admirals",
@@ -954,11 +633,25 @@
         "time": "Fri, 09 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "Fed Chair's Plan Could Reshape Interest Rates This Year - Investopedia",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2FTcy1WRXRLWTlWN0NqazNZVFhmNDlOdXYwZmhfQ1hzdlFLbGNJand0TEdBUHBzaEd1ekFoa0pWSENqY1ptWk1oN09tQlNVV0I5SlllYkRYRm92clFrNzFnMjdSZTdwdGl0RENFTUNhVmt2NlJiVkhYRFRvWEdRaXd6bzZGa21sMHhsemd6WlRQel9NR0ZqMUdVRUQ?oc=5",
+        "title": "US consumer confidence improves in February; cloud over labor market remains - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm1NYTB3djNmTi04WkdOS0FWS3VMV2tuNU5BSTdqOXhEWkFtMDk1cnpLeExSMDN1bFJHc2ZoVHIxVmhmMldiZUZwRWYwME5VQTBseTU4UWx2TWNUNVVCTzdNM052MkhwMGVTdTBUTXFDdmdvM0hWSTFLTjNBang0OHc5VmV1WkhkdWdhTEpn?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Mon, 29 Jun 2026 07:00:00 GMT"
+        "time": "Tue, 24 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Navigating Uncertainty: Inflation, Labor Markets, and the Stance of Monetary Policy - Philadelphia Federal Reserve Bank",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSk52V3A5Y0FhS05YQ3Vlemw1Ym1ITWw4ZXdnZnlWMGI2M3VmTzRXWmhXOTBIekQ4M3daY2puWV8zNzJTLW9JRVd2aGdjeWNpYkJWbEE3em5PM3lUY0VHV1RnNDMtUTlTUzNIMkRUeXNmdVlJclZGMk5uckZiTTU5dml5YWRNOEJZUVlvTndsYmtObzdfY0JXRkxGS3NMVUtlcmc?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 19 May 2026 07:00:00 GMT"
+      },
+      {
+        "title": "What’s happening this week in economics? - Deloitte",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 10 Nov 2026 08:00:00 GMT"
       },
       {
         "title": "Inflation worries weigh on US consumer confidence in May - Reuters",
@@ -968,81 +661,18 @@
         "time": "Tue, 26 May 2026 07:00:00 GMT"
       },
       {
-        "title": "Consumer confidence slips as Americans grow wary of high costs and labor market - PBS",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcHY5cXU0ekVJVklsT1RZRmVMejBsWHlvTC1ZOURPTFJlZktfZUxCUldHOGtLQnpleF9kTlBDX19lTEpZcDVaWFlRMUgyZEg5aVRwM0V4c3pJTmJLZHlMY0NHTGRtN3pzZFRmQjJrRDlUdzFWdmliNWVZSGJFcTlTLTJTeC1GOVlDeHlTU0IwTzZ1c1l2aVBKZURqMUktLUVUUVlwX0ZvYmxTamZpM240TlYxQ29QUnfSAbwBQVVfeXFMTUh1dnYyZ3MzaDJud0tZeHVZYmlrTnB0MlNzaVJTQkp6eU1mR1NoT0lqdlp5RGU5Q1dadEdkUU0zdm1CRExOYVBMZXcydVE4aXVMdmJpZUlMSG8yZWRhUDMtX3VhZU9nX0VFc2x5V2lJdG1ONklkeTBqbFNDUExNN3N3a1RVSkVJQmJWRHV1b3IzU1Y4OE5PM19aeU5EVkFiUTNDR2dFLU5md1R3VWk5eXZsRldTdENXSFFydEc?oc=5",
+        "title": "Conference Board: Consumer Confidence Spikes Post-Election - NerdWallet",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjQxbHNVZ1h4V1hHalVHX2NKajBrRE1zUkc2dHBMbFU2M1RMOVJ1Q2NDQVVBOXp5c3gzczBrTkVQSzdqX2hZbTd5UVhqZ0ltYmJWOHJLUlhZT21WTWFkblpVdWoxYW1xS2Q2MG1HZ2JKT0lERGF6STB6LXBnd3pCSE1FX25QZ0JOVDVWaDhlUFV5N2pwSXF6cA?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Tue, 25 Nov 2025 08:00:00 GMT"
+        "time": "Tue, 24 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "The American consumer is souring: What to watch this week - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYlktTFB6VFVvTGpPZ3YwMkJiZWVaZ19odE9jV2ZJODJ4WlNrc1ZNY3Z5dlhpdWQwR1JBei05Y0FLRmlrYlRPWE13SkNUeWRreHQyc0FsSnJ6a05jaENLUVZBWVhpdjJOZk9yTExDVzNBeDFQMm5NOU5iamppOUs2N1ZaSmJ2THlEcm9walZydEtnbF9adW96MDJvSWJlVzB6aWdrWkY0eXJXZjBuYXlYTDBOZw?oc=5",
+        "title": "The paradox between the macroeconomy and household sentiment - Brookings",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlJRFFCMl9rVE9NVDl5T0RfZ3VfcVZqLWpENy1oX1RKV05vdl9IWmJKY0d6TlplTW01dDFRM3B0X3ZHVVlCSzZ4b0prVHRuajRZRDU3Vlp5cFN1ZkpVR1VmZGk1YzMwMHZhQTBaUDhrTjRsRGdORXJzZ1dBdGZHVHlCU0E5UFZYOUZwZGVPQlluUWxjLTRIUllBMkY?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Mon, 05 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "‘This Is Something That Traditional Economics Isn’t Prepared to Deal With’ - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG53RWVLeElWcDVOektxODJQcktxNElPcEdEZWp1LUxhSTM2Zi1kckFrcE16Q05rbFFiSmNuNzUtZ3hWU3dXRlhYT0JpNnhlYlVPVVJFb2Z4R0lfZDNBQklZV3FjcUhMU2dfd0JxRmdqbU9kOGJJVVdaUHE4Mk5wV0habzRmZGQxakR6SWd3?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 23 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "After Trump used prime-time speech to deny economic reality, his aides reassured him he did great - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHAzU3Znckl6ZktTUDFidllZSEJuOWJsWklkLWRTYXQ3U3F4Y09xdlVuRk13ckljVS14Xy10VW8yNWtteXRiLUc3OUtVRnlfX0R1U29yYmEwWTNOQzBWTlMzdGlRNWRsZGp1dkkwbl9kejVpbURNQ0dKclJyVXNYRUhiZ2YxOXVlMVV5eXZONS1Dck5Xdjlhbg?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 18 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "Donald Trump Reacts to GDP Report as US Economy Grows Rapidly - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JWE5pRmlsQzdqblFuTldhSHcxU2lCM2tkRnMyUEQ1N2UwUmZTREE0SVdwODc4RHd2WjlBcVU2anlVSF9mSkFIWGs5NmQ1a1AweEdBalItNHlMMThadWdxdzhSZmhlWUsxeHc2a04wUmVUZzJHa3dqMTBfYw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 23 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "An update on US consumer sentiment: Holiday budgeting begins - McKinsey & Company",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTGxtYVB1U1hSTF9vOUIwM2V4MnFqLWUzRGxjOFpPMk1Na2J2NHBKNVpucjRBRlgyTk9MZ3QzRk1sdFpwekJHMXBTYVVnWlJpc2dxUmM0TzZPcmoyczREUXVsdDVUV013Z1N1VkRHSHYtY1ZnaHlvY2hLNFdQd2dyNUY1NlgwcG9yeS1vMURYWW9uMHNFanJjb0JGTFBZQUdwRVYw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 27 Aug 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Jobs and how consumers and businesses feel about the economy will be in focus this week - The Boston Globe",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMng1emg3VDFJZmV4SHdRbF9JSng1UWlHejl1djhrOWNxZnFDQllNYzhxaHJ3a3hzVkx2cldGX2tQLXlXclF1dGs3TV9hMGlQRHBJS2tucWl3di1zOW5SRUoyeVZqcnUtZUUwT0pmQUlRM1h2bW1iaUY0aEpZVUc0THhCdDJNTU0wUFVSX194NG8zS3hzRWFuLVliLWJoMElvWEphaXpwSzNoWHNZTlpTQlFR?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Sat, 28 Nov 2026 09:38:50 GMT"
-      },
-      {
-        "title": "Whiplash Economy - Stay-At-Home Macro",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jLUM4VkFzd1BFLUFrV0hlOU5JTF9nNzN5dTRZeHhUN1R0QTRoZ0p4c2d6NEFrVHlXS2lfRFlYR2lxd2pWMnliQXJnR0hKcDlsWTFRZ3U2QXd3R3JtalJyTTR5b1M1Zw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Fri, 17 Apr 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Consumer optimism slides to lowest since 2014 as fears escalate over rising prices and jobs - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUVWUUs1WlNQdnZ5RVFXRUpESVZqVDZZSkcxNmRSVTJtZ3ZVZEtPal90OFFhTjZISmJva3FvMTE0NmZVUHRMOEZ0OV93aWNiY3d5SHdBcE44cS1kMnJKOU5TdU9tNGZsU0oxVVRGU3ZzTGZLZ2FlNHVlck1ZQWwyTk9Xd09LWk53X3ROVGFrLWRnMWpGOXcyVGJQcVVmdnhhaEtIUklaWnVxZW0tUEZ3b1ZrVk43QdIBuwFBVV95cUxNRnVxRTM0U0JCVVIxd0xBTW4xb3F6MW4wYXI4ejhiSFdrX1AwblBFak5tNFBKY282Q2dsQmpGOFNfRENsaVhEdWlWMzFMS0hBcktjeDZWdnZTbloyWjNBQ3ZDemVtbVBVbGYtejZXQjlHUnlNeFFOWnlkc0NuNEljdENZWnQwdGZLX25GaF9uRWdmQnd2YWtUNThpb3hlRU40YnhhZzgybWxGSU5IWXdWM2s4SkdnNmd5TG0w?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 29 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "U.S. Hiring Slumps, a Worrying Sign for the Economy - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1COG5QdEZTcXNmcTNybFJiVWVoNHJlS0Rrd1dsM282THhNNnVCVHhnVXNncm90UHRRNENoQjQtRm9KNWZvaTZlRFA0dFRoRWstRXdYeU8tV1BRMFk5RVEwTmxua2t0S1ptT1dRdzR3MXpxQ0k5OHFZ?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 25 Aug 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Trump policy concerns send US consumer confidence plummeting to eight-month low - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXBjZ2JFOUgyeXg4MEp1blVRRFpuVG9FMjE0WGlLc1JMeDJ1ZTlFSS1QOHY2MngwZmE2ckEzVHBHZmJnVGhLVE1oSWQxWmlOSTRjNVF6cWZzUEpLTy05OWxrLUVQV3FRSkNjRWkxNV9WOFVlVDM1OXl2RkpoNlh1MG9SVWZ2VGZlU2dzVzNRdmtpa0thMXp1bFpKN2l2N0di?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 25 Feb 2025 08:00:00 GMT"
+        "time": "Thu, 24 Oct 2024 07:00:00 GMT"
       },
       {
         "title": "Global Economics Intelligence executive summary (October 2026) - McKinsey & Company",
@@ -1052,102 +682,46 @@
         "time": "Tue, 24 Nov 2026 00:00:00 GMT"
       },
       {
-        "title": "Who is Kevin Hassett? The rumored Fed pick says inflation is ‘way down,’ sees ‘political bias’ in data - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd19LSVE5VndrQmdwNjNpTTB2UVk5WUdNRUpEbmFtenp1dWJQOUpXY093SkM1ZXNFRXhQTHRfRUdFQ3dGdFBmeG9XcWY4WW1vNUxseDJ0WXRLQllod3lNSEYtTHMtZzFtLTlOODlMOHpPZDdhUFFnajhLZGtvTnpJUmtyUVFVTjBScHp5bnhQbEVpdkNnRXFXb1NTUjY3bTR6QmMzczkzYw?oc=5",
+        "title": "Recent Economic and Financial Developments - Federal Reserve (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03UGNRZnBGUnJOYWw5emJOWlN3Y0JxV0J1SEpwbW5kUXN1VGN5Q2tHZERoRnZRMjRyRERlbEhrWi1pZGxHWkowNHBrMVcyUE8xREVITGtaajRuTV81LTNrUEVzclNiTlJIUE5iV0lLaVpOdHZzMFE?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Mon, 01 Dec 2025 08:00:00 GMT"
+        "time": "Mon, 23 Jun 2025 19:52:27 GMT"
       },
       {
-        "title": "United States Economic Forecast Q2 2025 - Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTU9fWTJEMTExMzlqMUZPc2tTWU15UktCREhJdlFpTDRjLV80SzBxM0xrWk5iUTVzS1RZaEhZaG5Rc211NjZnRWRoY3NYQUZ6TUN0cEIxRzlYN01NNHdQMEIyUTFsZTVIMUVwQ1FYQldGUzJHalAtSjBuUmdkX093c25qVS1fQ1hvV2wyZ0I0T0duZw?oc=5",
+        "title": "I wrote that Boomers were choking America’s economy. Their responses to me were revealing - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdllLX2pCZS1pOVZtdG0zdE12SktFS2poeEp2QzdZZTljRVdWNGRaMnRpZ21FZkluSU01WDRyX29NOWFtN1dUZkVvU1RydU9jVm8yVDAwNGs2VEtFWjM5NTliaEhBQ3JMS0s1MzV2TmNOdHUtUmRndHJLSXAzUHVNMHdrNnlmaWl0ZXllLWlpR3UzWHJXTVZJN0dn?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Wed, 25 Jun 2025 07:00:00 GMT"
+        "time": "Sun, 31 May 2026 07:00:00 GMT"
       },
       {
-        "title": "Economic Worries Are Rising for Most Americans, But Big Stock Holders Stay Positive - Investopedia",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmVSb2U5NWRvMFh0dkQxZUZYVjRTMDg4ZUpFT3prdFZsbnZxSWMtR2FQWGtjNWlxU1dpeHl0bFhFTmtrVmlQUGNlZjBBM1NJa3JNbi1zU0tySERTY2MxNER6NmRtQlFXa2V1VmhMei1WZ1JuczdiX2ljSnI2MnJsTTNJbVo4OGYxd1Fxd3VWUkdZb1BoeXlJV2d3dGg5c0M2LXg1YWl6TXluSWZ4YmR3V0VSSlA5LVlOaTlUTA?oc=5",
+        "title": "Consumer confidence slips as Americans grow wary of high costs and labor market - PBS",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcHY5cXU0ekVJVklsT1RZRmVMejBsWHlvTC1ZOURPTFJlZktfZUxCUldHOGtLQnpleF9kTlBDX19lTEpZcDVaWFlRMUgyZEg5aVRwM0V4c3pJTmJLZHlMY0NHTGRtN3pzZFRmQjJrRDlUdzFWdmliNWVZSGJFcTlTLTJTeC1GOVlDeHlTU0IwTzZ1c1l2aVBKZURqMUktLUVUUVlwX0ZvYmxTamZpM240TlYxQ29QUnfSAbwBQVVfeXFMTUh1dnYyZ3MzaDJud0tZeHVZYmlrTnB0MlNzaVJTQkp6eU1mR1NoT0lqdlp5RGU5Q1dadEdkUU0zdm1CRExOYVBMZXcydVE4aXVMdmJpZUlMSG8yZWRhUDMtX3VhZU9nX0VFc2x5V2lJdG1ONklkeTBqbFNDUExNN3N3a1RVSkVJQmJWRHV1b3IzU1Y4OE5PM19aeU5EVkFiUTNDR2dFLU5md1R3VWk5eXZsRldTdENXSFFydEc?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Fri, 26 Sep 2025 07:00:00 GMT"
+        "time": "Tue, 25 Nov 2025 08:00:00 GMT"
       },
       {
-        "title": "US inflation may slow, but the affordability debate is likely to keep raging - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1BDSnctSXdiQlVFUm93b3FrN0diVDIxVWs4UTBhejhzbHZxV1FXU25LdjA1OTRkRDNhcGhrSElmLXdSM2Q5UE9KcUg1ZU9iYXYxck82eHhUd0E0eGJMWF84Z3NyajhZblJwaVF6ZmJrWEcwN25mM0cwQktWc1JvOU9PQXY5bDRvUS1Rb0liNmVyNHhRRDN3UlV4endyRGhOYWpLUE1KMmEtYzdON1E?oc=5",
+        "title": "AI investments keep US economic growth in gear, for now - Deloitte",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Fri, 12 Dec 2025 08:00:00 GMT"
+        "time": "Wed, 30 Sep 2026 07:00:00 GMT"
       },
       {
-        "title": "U.S. consumer confidence soars with elections in the rearview mirror and gas prices in retreat - Pittsburgh Post-Gazette",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazdnX0xkU0hieXRobnNNTmN1d3dFSE91QkdaYWZZTW1udkRLTkE4dDZOR09rdE1aME50M1pwWjJ1TTgtUXFoZmF0Rm95X3ZQeGpGbUJaNXdza2VUdHktcE5taHFxbHJTbEQ2Mk1FdTVLdkFReklETW4tNS1SZW5ZV1U1ZHlvc3JlUC05X1NaQzFzRGVGQmZtNVlSRFV1MUpYZU9yZXV5RXhTNHJCVUo0MVkyTQ?oc=5",
+        "title": "How Is the Economy Doing Right Now? - NerdWallet",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nRU1VZTZjeXA1TTdRU1g5d1Zha0RvU1phVU1LaGIwVmN6Wk5wTk5WRG5fTHMxZUZCZkdrb0oyVk1DU1VhM05Felp2WXNmbHktdzEwSTNYOTlTWmNtMmYyMjV6RkFTYUYwSVEtRWZn?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Tue, 24 Nov 2026 18:27:00 GMT"
+        "time": "Thu, 23 Oct 2025 20:13:22 GMT"
       },
       {
-        "title": "Home loans, gas, groceries: How the Iran war could upend Trump's touted economic gains - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlFyWXdHa3hJbERPRjIxdHBnMGplWm5rdmRDamJUYlBoUTE2YmN6UHJHM3JvU3pKNG9tMGFsb0xmVkMxeUoyUXBRYlJjR0dyREpJUXl2WXdyLXJUUlUwdXJXcnlNYU9IMVUzODc0Y2pHaUZfaHpnOXZ2UEw2ak1MNzRxakNuUFNiaXlTeXZCWjFWTGdvY1BoS1hFX0dlMU9DTGphdEk5amJ2cUtWMTFB?oc=5",
+        "title": "US consumer confidence near 12-1/2-year low amid labor market fears - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmRyUTNQbW1FZWNZblJOdF9HaXliVFpXZnhsa2l4X2hISWpxQ3FTeGpyN0M1MWRmNHUwNlVZWTRvaDBabUZ4NU9SSzNiTzdfclhQdUxQOXFWcW00YktzaDNjeUM1RC1yMXlEaVN5RFhIU0tYWkZhVThkTlY4MjRIUXI5dmZXX3YxZnRFS3lnak1uNkdOdjV6Ujd4NHM3SUZkd3YzZXdYbVg?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Fri, 06 Mar 2026 08:00:00 GMT"
-      },
-      {
-        "title": "The Affordability Squeeze - LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZ0xvS0h5NldMTFNwODJlNmUta0F2bjBsNURGRXFRZ294WFdZaE8wbEN3T2NTUmw2MGpQMFhVM1dORTlrLVRKd3hxM1ZUTGc5X0hOWFBvRkRJaURpRWZJbUdYaDRfNDBGbmJqR3JvLUJuRUtKeUt0dg?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 09 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "Conference Board survey: Gen Z and millennials are the only ones optimistic about the economy - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2xOT2h3c2txbDJuc2l5SnV2bTk3NUptVS1BVXhyQ2tUenQ2dVFlVWxaUlhLSXY5RTBuS1JaYXJQSmRwU25EUlVaQjQ2TEx1UVl3VE1SWHZSSjFrZUVuRnVyOE13STdsY0VZeFZqVzBjNnMtSjVWd2pYV25IRVhQQnp5Ym5sX243eHNEdWpMSjlJR1RfRnAzSUxDZGZwTkVrZkI4?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Wed, 25 Feb 2026 08:00:00 GMT"
-      },
-      {
-        "title": "US economy notches remarkable new record, sparking cheers: ‘Good job everyone’ - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGdzRjdVcjdaWDlnTUhlMThiNFNHTWVjd0gtM0JBUTV3MjhxY2VzVW9EaHBXcHoxZ3ZYazR0aWs0SHVRcUttQkNoWU5aVjluaTlURlNjYWdyUDhlQk1MZ1k5d3ZubXBkTlJLaEVIOGtHaXRBODluZWtwQnVLa2RPalRWNFlSTlc0ZVRDWEhrdHRWLTZldWU0MndVYkZVX0ZZVjJ0TEdlcXVVMzTSAbABQVVfeXFMTnd4ZVo4elNyUFlEVC16ZW5zbFd3aHZnZTZJVERlNnROQU0wcVpKNXRiXzAzZzNxRE9vM25JN00zc2s3VW1IOGlweE1VRGFPMG1ZZXM2RUVnYTF5bzBQVlZFdEtiSVlCVFQwQ1hwMDdzRG9iUXZENzJ1bFFNWnAwb21DSTVaM3hVeUh3aVJxdkRod0FYa2U4cTVYZnpWUDN1dzdiYm1ZVkx3a0x0eVdGRW4?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 17 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Inflation climbed in August as Trump's tariffs intensified - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUZOOTQtTVU4c0hDOFdoV2hvendDd2VQWjJhcndlZ2x2d1AzekduVWItUU55eW1aWkpVT2RZTE9oeVA1b2lXYnVTSXFWTjhfbkJfYlNjTDVKRVM2TUpRVVVINHNQSU1jMjBHdmNHcDZqNGZPeWxKbHNwTFJTTXRfRC1sQndyOFlJWjZUaEF1eFZ4RF9tYWhKSnhMYlhJbUF4MHB5d2NQSmtkQdIBrwFBVV95cUxQVUlHS1RQQW9LWnk2WHZwVnRYVGdQTnRJQ2xjUng3V2dFTEVFdWpLMXUwZXVCWkQwU2Y5LXNhbmYwYUozZGtydEhKNzZuUEMwRFpRZnc5X3BfUkJsdGFjY3VIUFVTcHU4RG14NjdTRHN5ajhOUXNBOUY3NVVHMC1LWkU0S0dMTHQ3cldacDMwZ05fUFZqU09lOW04UWNKWVg5WEdjOVE0T0E5V1ByS2JB?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 11 Sep 2025 07:00:00 GMT"
-      },
-      {
-        "title": "Fact checking Trump's recent claims about the economy - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcndiNkh3eWxiRWdvLWZtaW5oWUx1ZXlPdXRoajdSMXpxWV9yWDA0ampSTzZSSFZYc0tVX3g1NEoydGVMa1FlZzUyZHczX2JodW92SGZyZ1pXUHI4enZabjVndlhKU2piOUZNaUxBd25RODdLWVF6c1RnNjBTcXdOVVRYeWVVcHVldkE?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Sat, 27 Sep 2025 07:00:00 GMT"
-      },
-      {
-        "title": "Stock Market Under the Trump Administration: What is Driving Markets in 2026? - U.S. Bank",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Wed, 11 Dec 2024 22:47:39 GMT"
-      },
-      {
-        "title": "Poll: Trump's own voters begin blaming him for affordability crisis - Politico",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU44c3NYOFN1VldkOVduVWVLODhSU0pyZk9jTkpLOUh4SDJaMjlQTDg4NjdSMVVneVNkV1VGZWVvTi11Umd4a3c0U0N1SkljeFhmTXVhdXVNRUpCc0hiUlFNV1h3NXVfTFVOeTR4SlUtYndSLVFQbmJFSzFLMzdXcDBFWTR1YXpxQ0NIUk9BRkhtaXlrQUVnSlNYY01yYlk?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 04 Dec 2025 08:00:00 GMT"
-      },
-      {
-        "title": "Non Farm Payrolls (NFP): A Complete Guide for Traders for OANDA:XAUUSD by BrightRally_Research - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUx6ZWFidnZjRDBRVDFfQUpKNl9FZG1tLVFXT1JvTGl4SFFQc2dVS0VlRlkxZnVCX3MyRzVNejdudE44bkR1TlNVdlhNbDJJZFZncGpjNURzTHUxYm5PclNRcXB6Qk9jaUhxZE9OTVF5eHlicFVqNVFSRnNaeTdHVk5lLURxSDVTcUdHNlN2OVluVzdOZnI2aDZxTHdLam5fNXFR?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 02 Jul 2026 07:00:00 GMT"
+        "time": "Tue, 29 Sep 2026 07:00:00 GMT"
       },
       {
         "title": "Statement on Monetary Policy – August 2025 2. Economic Conditions - www.rba.gov.au",
@@ -1157,25 +731,11 @@
         "time": "Tue, 12 Aug 2025 07:46:38 GMT"
       },
       {
-        "title": "Economic and taxation policy: Impact on growth, jobs and prosperity - House of Lords Library",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSzhaWmxucWpIS0dJS1V0MWFmZTNvclNhRUE0czJXdEZFYlZBYTZfUjlOR3FjMmxEa0dtdjlLSTZGZi0zeXFLM1MzZTlkOFJmM3ZKbFBrSDAwZTgtUGJyTXZfQkZ2dS1iX0QzcDk4SWFmemRZU2FZY0RNaVJCc09icFFnUGtqSzNCaVMzY043QXY5RUFldlpZQTQ5dnJ5ZTJVZkNN?oc=5",
+        "title": "Trump’s Final Numbers - FactCheck.org",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xQk51ajJuV0VIZGs0dFJMbThKMnc1cXo0STFSS1VMXzVPSkVCV3JQUVIyR1lfZ0lTNHU1WTlLQi1kQVRSOEJQdXpxQnlkenRhRkxRQmpLR2xaaE5TRmFsWjJSUE9iZw?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Tue, 11 Nov 2025 08:00:00 GMT"
-      },
-      {
-        "title": "How do changing interest rates affect the stock market in 2026 - U.S. Bank",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVVJpa2pCR3B0TmxRZGlpSmRZaFctZ21ybGtrVUVBMFozZ0xiSGFRY0ZZdGNWaV80dnhHUTR2TTVoSnZEU190aGtMamY2MDAxT0hYYzRXcUl5OUEyOGRGYWlBbm54T3ppaEZWRWtyV01EOEJGcVRaM2xROWlCX2FxSFYxX1NXeUQwZmJLS3pqcGhCWjR5RVJrNlhmbUtRcy1EUGJLaFI4UTNkUHg4emNPUE95cTc0bnlDcklaaG5EcWhBeVU?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 17 Feb 2022 00:26:25 GMT"
-      },
-      {
-        "title": "Quarterly Economic Digest Q4 2025 – Insight - PwC",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmFteGUwZ3RRYnFwQnVpaWxmbTloRHhWSU1UTjB6WDNmd0pMbzl6VkJUdlhmMDNkQ2Y4bnlYd2trYlpBbHFHVFE5NkdXQmtsMXREaWFhUnJvTlk2cXRlQkNrWFZxNGR5RUNaLURRUmJLSDhuVGotcXloX3d3SG5nQXpmY2o5QXFfamN1TkdzczVkZlcxZW1XWjBZdmVIdw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Mon, 17 Nov 2025 08:00:00 GMT"
+        "time": "Fri, 08 Oct 2021 07:00:00 GMT"
       },
       {
         "title": "Michigan Consumer Sentiment Index (MCSI): Key Economic Indicator - Investopedia",
@@ -1183,13 +743,6 @@
         "source": "Google News discussion proxy",
         "region": "us",
         "time": "Sat, 25 Mar 2017 19:38:39 GMT"
-      },
-      {
-        "title": "Economic Factors Influencing Demand for Consumer Goods - Investopedia",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmplZks3bHpZa1hyN0p3eGhlX282aC1TaVR0MFlUclpOTkxtREU0QkVCdUNRMWRveGZMbGZnZFR4NllSN1JPM3NtcXZxLTBPV1JFV3dpU1h4Qm1iTFhuam9jVC02UFZ2RHF1YkFXMFNqZTBtMkktVFdrT1NydjRrVFQ1OU1INGlMbThzb1Iza0ljam5xbXVnMmtWMVp0d2ZTTDlaeWNKYm44M3Bt?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Sat, 25 Mar 2017 07:47:41 GMT"
       },
       {
         "title": "New Stanford Grants Tackle AI's Impact on Global Security and Geopolitics - Stanford HAI",
@@ -1255,13 +808,6 @@
         "time": "Mon, 02 Mar 2026 08:00:00 GMT"
       },
       {
-        "title": "US Supreme Court strikes down Trump’s tariffs: Early analysis from Chatham House experts - Chatham House",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRU9BOGd0Y1NwVDVTSEkxLUdfU1U0OFV2MlRlX3Z6Znd2U3RGcGZaNmkzTDVVeFlha3VXQm9fYTBqangzc2RBc3dnTUxndVM5ajVDZXBuT2tzMkdKMEJ2VHFVS1A3eEt5Q1J4aHllUWxpX2dqR1dwRlJRV0c3OWR3VUlpWGxOM0RfVl8xb01fNUpkc19tYTdKREhDcGVNSG1sWUowYWlKcmlEelBzbzlldkx6UmMwNThJRlE?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "global",
-        "time": "Fri, 20 Feb 2026 08:00:00 GMT"
-      },
-      {
         "title": "The post-US world is already taking shape – look at the massive EU-India trade deal | Ravinder Kaur - The Guardian",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbWd1a2tkOE93TWhDWnQ5aTBvRGFUQVA1MTkwT2hiUmZsUzFXaDFRYUREcUk1OUloLTZURVZVNGhobVZmTWl4Y0tBLXQyU2lZLUI4MkZqTDNlQ0lxdE9HaWVFaFB3NnVEZXdJYm1iQmg0Rk9qUDRuOHpWS3ZDeTVsLS11TldBZ2ZKLXQ2SFNJWHpNY3BHYkJLXzM1aVhfQm5pYnNTbU02UGV6RnF2blpvRnZ2U2pSdEZxck1ERkRrcHl5aWxVRkMzNGROQ0V5TUZr?oc=5",
         "source": "Google News discussion proxy",
@@ -1269,11 +815,11 @@
         "time": "Thu, 29 Jan 2026 08:00:00 GMT"
       },
       {
-        "title": "U.S.-China Relations for the 2030s: Toward a Realistic Scenario for Coexistence - Carnegie Endowment for International Peace",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXgtQm42RDIzUXh3Vnl5YlhBaXFOXzNldF9KVTBWYVpqSnlXTGh4cWRMZ253M1dYREdrVlNfNmgyTGJqRGpCYmFtT054U05FMGRtVFVXVUdFOHR5UGxqTGtkYmxBR1NIV0dpREpsdkZZcjdEX3VJVm8xcWRWQ2t2T25JMUFlSXR3cE4wRUh6bmpvYmVXcDM2cW9HU29BSWRNZ0NDM0ppU0dMYTVhclNjUUlWal8yZjJsUVVKZ0dBekQ?oc=5",
+        "title": "Geopolitics and Economic Statecraft in the European Union - Carnegie Endowment for International Peace",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPelBfb29iWHQ2ejNWam16NENPbkplaVEtaVZRUlNzdTRlUjR2OVJCV1JBUGstdXQyVzBfanBLODJNTFVCLTUxbEs2QUtCMzNsNmtpMkYtRjdQdWpVbHdZSkJJVDVURDhZbkVsNmNuVTBhTUNrbmtmUHFYQU1UZTdlWDdnbXQ0anJVYTlOaXNrbGdyRGJ3UDd2ZmRoWlNrYWlfY1lscWJmYw?oc=5",
         "source": "Google News discussion proxy",
         "region": "global",
-        "time": "Thu, 17 Oct 2024 07:00:00 GMT"
+        "time": "Tue, 19 Nov 2024 08:00:00 GMT"
       },
       {
         "title": "Public Opinion on Geopolitics and Trade - Cambridge University Press & Assessment",
@@ -1281,6 +827,20 @@
         "source": "Google News discussion proxy",
         "region": "global",
         "time": "Mon, 11 Apr 2022 02:23:26 GMT"
+      },
+      {
+        "title": "Japan’s Response to Trump 2.0: Sustaining U.S. Ties, Strengthening International Partnerships - CSIS | Center for Strategic and International Studies",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3B2RU84WlZtcXltSDZFZzE0OVlFRndXUl9UeFZsOF9UOEppMkl2d2xBQTBxZHpLQmQxTEp2UUJNN09sRFB1eC1YUGdhTS05ZENtQV9GbjZJVE5mbm1SN0tFRVdSbVpCcGo1YWd5a24zVkVVc25ZckpMLVV0eDAtZTdPcUJhWWhVVDNEd1ZZbVNuTjlGaFpnT1JBRVVvYWJLXzl3Z04teVdLdzlXUFJpMHdGSW8?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "global",
+        "time": "Mon, 06 Oct 2025 07:00:00 GMT"
+      },
+      {
+        "title": "US tariffs: What’s the impact on global trade and the economy? - J.P. Morgan",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3lSU0NkcmFUcXpYZlo4eHRfeWVpaUk0QzJTNXdyZV9kaVlyYW9jdmRCeVpKOTVDZzJrNDZxQVdaZFE5S1IyR3E3QVpkaTBiYWtfVjYtWklHUmdRcERTWS1DREJSeDg1SDQwUDFJZ09qQVl6UGYzamtycm9kcjh2MA?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "global",
+        "time": "Tue, 25 Mar 2025 15:31:23 GMT"
       },
       {
         "title": "How dangerous is the current China-Japan rift? - Brookings",
@@ -1304,13 +864,6 @@
         "time": "Thu, 02 Oct 2025 07:00:00 GMT"
       },
       {
-        "title": "Geopolitics and Economic Statecraft in the European Union - Carnegie Endowment for International Peace",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPelBfb29iWHQ2ejNWam16NENPbkplaVEtaVZRUlNzdTRlUjR2OVJCV1JBUGstdXQyVzBfanBLODJNTFVCLTUxbEs2QUtCMzNsNmtpMkYtRjdQdWpVbHdZSkJJVDVURDhZbkVsNmNuVTBhTUNrbmtmUHFYQU1UZTdlWDdnbXQ0anJVYTlOaXNrbGdyRGJ3UDd2ZmRoWlNrYWlfY1lscWJmYw?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "global",
-        "time": "Tue, 19 Nov 2024 08:00:00 GMT"
-      },
-      {
         "title": "At the Trump-Xi Summit, China Will Have the Upper Hand - Council on Foreign Relations",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON2FRS0xIUXZETUlXXzlndENaZF9kdlliWlQtVWFJRzdPUjJndE5Bd3ZZRFpUVHl1R2NCSjBQMG1tZ05EOS1GN0M0cW9Idk9zMU5xQWFlSkRBeFQxa25pdXV4RkhYRWJQbWFPckRjSUh6VzdWWkNyMTJDMk5CNzNkY3BURmo0ZlJFb0E?oc=5",
         "source": "Google News discussion proxy",
@@ -1332,20 +885,6 @@
         "time": "Wed, 04 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "US tariffs: What’s the impact on global trade and the economy? - J.P. Morgan",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3lSU0NkcmFUcXpYZlo4eHRfeWVpaUk0QzJTNXdyZV9kaVlyYW9jdmRCeVpKOTVDZzJrNDZxQVdaZFE5S1IyR3E3QVpkaTBiYWtfVjYtWklHUmdRcERTWS1DREJSeDg1SDQwUDFJZ09qQVl6UGYzamtycm9kcjh2MA?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "global",
-        "time": "Tue, 25 Mar 2025 15:31:23 GMT"
-      },
-      {
-        "title": "Japan’s Response to Trump 2.0: Sustaining U.S. Ties, Strengthening International Partnerships - CSIS | Center for Strategic and International Studies",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3B2RU84WlZtcXltSDZFZzE0OVlFRndXUl9UeFZsOF9UOEppMkl2d2xBQTBxZHpLQmQxTEp2UUJNN09sRFB1eC1YUGdhTS05ZENtQV9GbjZJVE5mbm1SN0tFRVdSbVpCcGo1YWd5a24zVkVVc25ZckpMLVV0eDAtZTdPcUJhWWhVVDNEd1ZZbVNuTjlGaFpnT1JBRVVvYWJLXzl3Z04teVdLdzlXUFJpMHdGSW8?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "global",
-        "time": "Mon, 06 Oct 2025 07:00:00 GMT"
-      },
-      {
         "title": "In quotes: How leaders at Davos 2025 view Trump's comeback - World Economic Forum",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS21LMHR4M3NnUHFwOFZoS21mMXBZUjJYYzJCZ05DTFBwSzVOQnB2djFVSWwxX1NkMlZiRjZkRVNWMHZmNHVYZUFZYldXbzd2TVh1b3JsNWthN09QM1dFWlcta1Z4THNhT01CdVVyaDA0aUR3NDE4NDYxaHk1THUwU2dqMzJxbEk1U3BiQkM4MFhvN054cUE?oc=5",
         "source": "Google News discussion proxy",
@@ -1358,6 +897,13 @@
         "source": "Google News discussion proxy",
         "region": "global",
         "time": "Sun, 07 Apr 2024 07:00:00 GMT"
+      },
+      {
+        "title": "US Supreme Court strikes down Trump’s tariffs: Early analysis from Chatham House experts - Chatham House",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRU9BOGd0Y1NwVDVTSEkxLUdfU1U0OFV2MlRlX3Z6Znd2U3RGcGZaNmkzTDVVeFlha3VXQm9fYTBqangzc2RBc3dnTUxndVM5ajVDZXBuT2tzMkdKMEJ2VHFVS1A3eEt5Q1J4aHllUWxpX2dqR1dwRlJRV0c3OWR3VUlpWGxOM0RfVl8xb01fNUpkc19tYTdKREhDcGVNSG1sWUowYWlKcmlEelBzbzlldkx6UmMwNThJRlE?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "global",
+        "time": "Fri, 20 Feb 2026 08:00:00 GMT"
       },
       {
         "title": "Legacy or Liability? Auditing U.S. Alliances to Compete with China - Carnegie Endowment for International Peace",
@@ -1382,7 +928,7 @@
       },
       {
         "title": "Alone in a Trumpian world: The EU and global public opinion after the US elections - European Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRW1LY1pLaklWTlhIdzNjVTcwdnowODk3YndrZk9xRGhZX2RJdVpwYm5kLUN1UmdZWTA5WUh6MTZWY295alRFYmxCOHBvUmNhNTJ4aHpHcURYVnRLdDZWNGd3VjhocHQtWTQzVC1fMnByTW5rbEpfLVU3MzE1bUl3eTFrR3FjVXotZ0RTV0tKMTIwWmVBR1FTTlhabk9RdG1iMFBjOGd4aEdhbUQtaUhJ0gG0AUFVX3lxTE9xeFVmVGtuUVlMT19KN01TQkp2UG9BajBwbXdDRXdZQVNFWVlJbEZ2cWRGRWtFekpzc0xIU1ZHVTZsZGNWcEVKQko1WmQxRXU5ZTgzaFNWb0NuMEx1azRVMFVmZTlGS19aTjNqUnJjWGZLUXVobG1yLUkzNWVaSUNxY3N6NjM5ZERzRFZzWXdNOUd4eXdBaTV6RnhXX09JUkNpNjVHOTYzMHBvb09wOFptLVp2NQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRW1LY1pLaklWTlhIdzNjVTcwdnowODk3YndrZk9xRGhZX2RJdVpwYm5kLUN1UmdZWTA5WUh6MTZWY295alRFYmxCOHBvUmNhNTJ4aHpHcURYVnRLdDZWNGd3VjhocHQtWTQzVC1fMnByTW5rbEpfLVU3MzE1bUl3eTFrR3FjVXotZ0RTV0tKMTIwWmVBR1FTTlhabk9RdG1iMFBjOGd4aEdhbUQtaUhJ?oc=5",
         "source": "Google News discussion proxy",
         "region": "global",
         "time": "Wed, 15 Jan 2025 08:00:00 GMT"
@@ -1417,25 +963,25 @@
       }
     ],
     "theme_counts": {
-      "就业/收入": 8,
+      "就业/收入": 1,
       "住房/房价": 0,
-      "物价/生活成本": 7,
-      "消费": 18,
-      "贸易/关税": 13,
-      "地缘安全": 8
+      "物价/生活成本": 2,
+      "消费": 14,
+      "贸易/关税": 6,
+      "地缘安全": 6
     },
     "health": {
       "china": {
         "status": "ok",
-        "count": 40
+        "count": 15
       },
       "us": {
         "status": "ok",
-        "count": 45
+        "count": 23
       },
       "global": {
         "status": "ok",
-        "count": 32
+        "count": 31
       }
     },
     "limitations": [
@@ -1449,14 +995,14 @@
   "data_health": {
     "news_count": 12000,
     "ai_available": true,
-    "dashboard_updated": "2026-11-28 14:08 UTC",
-    "policy_updated": "2026-11-28 14:08 UTC"
+    "dashboard_updated": "2026-11-28 22:21 UTC",
+    "policy_updated": "2026-11-28 22:21 UTC"
   },
-  "generated_at": "2026-11-28T19:08:15.851569+00:00",
+  "generated_at": "2026-11-28T22:21:51.531103+00:00",
   "engine": "scenario-engine-v3-layered",
   "pipeline": {
     "status": "LIVE_PIPELINE",
-    "updatedAt": "2026-11-28T19:08:15.851569+00:00",
+    "updatedAt": "2026-11-28T22:21:51.531103+00:00",
     "stages": [
       {
         "id": "radar",
@@ -1483,7 +1029,7 @@
         "id": "triggers",
         "name": "触发器",
         "status": "OK",
-        "count": 21,
+        "count": 19,
         "source": "scenario_snapshot"
       },
       {
@@ -1540,12 +1086,12 @@
   },
   "scenarioTasks": [],
   "schema_version": "2.0",
-  "generatedAt": "2026-11-28T19:08:15.851569+00:00",
+  "generatedAt": "2026-11-28T22:21:51.531103+00:00",
   "globalEvents": [
     {
       "id": "evt-1",
-      "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-      "summary": "特朗普总统是对的：美国控制霍尔木兹海峡",
+      "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+      "summary": "President Trump Was Right: America Controls the Strait of Hormuz",
       "category": "SECURITY",
       "importance": "CRITICAL",
       "actor": {
@@ -1559,8 +1105,8 @@
       "source": {
         "provider": "White House",
         "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-was-right-america-controls-the-strait-of-hormuz/",
-        "publishedAt": "2026-11-28 13:30 UTC",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1592,15 +1138,15 @@
         "us",
         "SECURITY"
       ],
-      "dedupeKey": "us",
+      "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
       "sourceIdentity": "white house",
       "canonicalIntelligence": {
-        "eventId": "evt-29ebbf5116d29b93",
+        "eventId": "evt-e19269fdd95ae5e7",
         "status": "SINGLE_SOURCE",
         "independentSourceCount": 1,
         "mentionCount": 1,
         "claimIds": [
-          "clm-1ab65e17430c1317"
+          "clm-0ccbd850c507a462"
         ],
         "spineMatched": true
       },
@@ -1615,6 +1161,77 @@
     },
     {
       "id": "evt-2",
+      "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+      "summary": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+      "category": "FINANCE",
+      "importance": "CRITICAL",
+      "actor": {
+        "type": "COUNTRY",
+        "country": "US",
+        "name": "us"
+      },
+      "affectedCountries": [
+        "US"
+      ],
+      "source": {
+        "provider": "US Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0613/",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "credibility": 0.95,
+        "tier": "PRIMARY",
+        "ageDays": null,
+        "freshness": "UNKNOWN",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroborationBonus": 0.0
+      },
+      "status": "CONFIRMED",
+      "triggerRole": "BACKGROUND",
+      "impact": {
+        "china": 0,
+        "us": 0,
+        "globalTrade": 0,
+        "logistics": 0,
+        "finance": 0,
+        "energy": 0,
+        "technology": 0
+      },
+      "channels": [
+        {
+          "id": "https://home.treasury.gov/news/press-releases/sb0613/-supply",
+          "name": "SUPPLY_CHAIN",
+          "intensity": 0.45,
+          "description": "供应链与产业传导"
+        }
+      ],
+      "tags": [
+        "us",
+        "FINANCE"
+      ],
+      "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+      "sourceIdentity": "us treasury",
+      "canonicalIntelligence": {
+        "eventId": "evt-1af02610faf9f05a",
+        "status": "SINGLE_SOURCE",
+        "independentSourceCount": 1,
+        "mentionCount": 1,
+        "claimIds": [
+          "clm-f9b7516ad0cb0aa6"
+        ],
+        "spineMatched": true
+      },
+      "corroboration": {
+        "independentSourceCount": 1,
+        "reportCount": 1,
+        "tierCount": 1,
+        "sources": [
+          "US Treasury"
+        ]
+      }
+    },
+    {
+      "id": "evt-3",
       "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
       "summary": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
       "category": "ENERGY",
@@ -1632,7 +1249,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
         "publishedAt": "26-10-27  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1684,9 +1301,9 @@
       }
     },
     {
-      "id": "evt-3",
-      "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
-      "summary": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+      "id": "evt-4",
+      "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
+      "summary": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
       "category": "ENERGY",
       "importance": "HIGH",
       "actor": {
@@ -1701,7 +1318,7 @@
         "provider": "US Energy",
         "url": "https://www.energy.gov/articles/energy-department-closes-19-billion-loan-restart-duane-arnold-nuclear-plant",
         "publishedAt": "20260908T1",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1733,7 +1350,7 @@
         "us",
         "ENERGY"
       ],
-      "dedupeKey": "190|us",
+      "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
       "sourceIdentity": "us energy",
       "canonicalIntelligence": {
         "eventId": null,
@@ -1753,7 +1370,7 @@
       }
     },
     {
-      "id": "evt-4",
+      "id": "evt-5",
       "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
       "summary": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
       "category": "FINANCE",
@@ -1771,7 +1388,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
         "publishedAt": "26-09-25  14:02",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1823,78 +1440,6 @@
       }
     },
     {
-      "id": "evt-5",
-      "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-      "summary": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-      "category": "GEOPOLITICS",
-      "importance": "HIGH",
-      "actor": {
-        "type": "REGION",
-        "country": "OTHER",
-        "name": "global"
-      },
-      "affectedCountries": [
-        "CN",
-        "US"
-      ],
-      "source": {
-        "provider": "UN News",
-        "url": "https://news.un.org/en/story/2026/09/1168386",
-        "publishedAt": "2026-11-28 13:30 UTC",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-        "credibility": 0.75,
-        "tier": "KNOWN_MEDIA",
-        "ageDays": null,
-        "freshness": "UNKNOWN",
-        "lifecycle": "UNVERIFIED_TIME",
-        "evidenceWeight": 0.75,
-        "corroborationBonus": 0.0
-      },
-      "status": "CONFIRMED",
-      "triggerRole": "CATALYST",
-      "impact": {
-        "china": 0,
-        "us": 0,
-        "globalTrade": 0,
-        "logistics": 0,
-        "finance": 0,
-        "energy": 0,
-        "technology": 0
-      },
-      "channels": [
-        {
-          "id": "https://news.un.org/en/story/2026/09/1168386-supply",
-          "name": "SUPPLY_CHAIN",
-          "intensity": 0.45,
-          "description": "供应链与产业传导"
-        }
-      ],
-      "tags": [
-        "global",
-        "GEOPOLITICS"
-      ],
-      "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-      "sourceIdentity": "un news",
-      "canonicalIntelligence": {
-        "eventId": "evt-2c6979b07ef53299",
-        "status": "SINGLE_SOURCE",
-        "independentSourceCount": 1,
-        "mentionCount": 1,
-        "claimIds": [
-          "clm-a5cb3394a668ebef"
-        ],
-        "spineMatched": true
-      },
-      "corroboration": {
-        "independentSourceCount": 1,
-        "reportCount": 1,
-        "tierCount": 1,
-        "sources": [
-          "UN News"
-        ]
-      }
-    },
-    {
       "id": "evt-6",
       "title": "Supporting Children's Health Using Nuclear Techniques",
       "summary": "Supporting Children's Health Using Nuclear Techniques",
@@ -1913,7 +1458,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/supporting-childrens-health-using-nuclear-techniques",
         "publishedAt": "26-11-23  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1983,7 +1528,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/how-nuclear-technology-is-helping-cities-become-more-sustainable",
         "publishedAt": "26-10-30  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2053,7 +1598,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/iaea-led-team-samples-alps-treated-water-at-fukushima-daiichi-nuclear-power-station-under-additional-measures",
         "publishedAt": "26-10-07  07:57",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2123,7 +1668,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/turkiye-protects-its-citrus-harvests-with-nuclear-science",
         "publishedAt": "26-09-25  08:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2193,7 +1738,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/adequate-uranium-resources-available-but-sustained-investment-essential-to-support-global-nuclear-capacity-growth",
         "publishedAt": "26-09-14  08:34",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2246,6 +1791,148 @@
     },
     {
       "id": "evt-11",
+      "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+      "summary": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+      "category": "FINANCE",
+      "importance": "HIGH",
+      "actor": {
+        "type": "COUNTRY",
+        "country": "US",
+        "name": "us"
+      },
+      "affectedCountries": [
+        "US"
+      ],
+      "source": {
+        "provider": "US Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0617/",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "credibility": 0.95,
+        "tier": "PRIMARY",
+        "ageDays": null,
+        "freshness": "UNKNOWN",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroborationBonus": 0.0
+      },
+      "status": "CONFIRMED",
+      "triggerRole": "BACKGROUND",
+      "impact": {
+        "china": 0,
+        "us": 0,
+        "globalTrade": 0,
+        "logistics": 0,
+        "finance": 0,
+        "energy": 0,
+        "technology": 0
+      },
+      "channels": [
+        {
+          "id": "https://home.treasury.gov/news/press-releases/sb0617/-supply",
+          "name": "SUPPLY_CHAIN",
+          "intensity": 0.45,
+          "description": "供应链与产业传导"
+        }
+      ],
+      "tags": [
+        "us",
+        "FINANCE"
+      ],
+      "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+      "sourceIdentity": "us treasury",
+      "canonicalIntelligence": {
+        "eventId": "evt-f521446fa40d52a7",
+        "status": "SINGLE_SOURCE",
+        "independentSourceCount": 1,
+        "mentionCount": 1,
+        "claimIds": [
+          "clm-bfeaf410d59dcf0f"
+        ],
+        "spineMatched": true
+      },
+      "corroboration": {
+        "independentSourceCount": 1,
+        "reportCount": 1,
+        "tierCount": 1,
+        "sources": [
+          "US Treasury"
+        ]
+      }
+    },
+    {
+      "id": "evt-12",
+      "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+      "summary": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+      "category": "国家安全",
+      "importance": "HIGH",
+      "actor": {
+        "type": "COUNTRY",
+        "country": "US",
+        "name": "us"
+      },
+      "affectedCountries": [
+        "US"
+      ],
+      "source": {
+        "provider": "US Treasury",
+        "url": "https://home.treasury.gov/news/press-releases/sb0611/",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "credibility": 0.95,
+        "tier": "PRIMARY",
+        "ageDays": null,
+        "freshness": "UNKNOWN",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroborationBonus": 0.0
+      },
+      "status": "CONFIRMED",
+      "triggerRole": "BACKGROUND",
+      "impact": {
+        "china": 0,
+        "us": 0,
+        "globalTrade": 0,
+        "logistics": 0,
+        "finance": 0,
+        "energy": 0,
+        "technology": 0
+      },
+      "channels": [
+        {
+          "id": "https://home.treasury.gov/news/press-releases/sb0611/-supply",
+          "name": "SUPPLY_CHAIN",
+          "intensity": 0.45,
+          "description": "供应链与产业传导"
+        }
+      ],
+      "tags": [
+        "us",
+        "国家安全"
+      ],
+      "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+      "sourceIdentity": "us treasury",
+      "canonicalIntelligence": {
+        "eventId": "evt-0866c2c95d476da8",
+        "status": "SINGLE_SOURCE",
+        "independentSourceCount": 1,
+        "mentionCount": 1,
+        "claimIds": [
+          "clm-88ef9b12044073ee"
+        ],
+        "spineMatched": true
+      },
+      "corroboration": {
+        "independentSourceCount": 1,
+        "reportCount": 1,
+        "tierCount": 1,
+        "sources": [
+          "US Treasury"
+        ]
+      }
+    },
+    {
+      "id": "evt-13",
       "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
       "summary": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
       "category": "国家安全",
@@ -2263,7 +1950,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-united-republic-of-tanzania-finds-commitment-to-strengthening-nuclear-security",
         "publishedAt": "26-11-18  08:34",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2315,7 +2002,7 @@
       }
     },
     {
-      "id": "evt-12",
+      "id": "evt-14",
       "title": "IAEA at COP31: Nuclear for Energy Security",
       "summary": "IAEA at COP31: Nuclear for Energy Security",
       "category": "国家安全",
@@ -2333,7 +2020,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/iaea-at-cop31-nuclear-for-energy-security",
         "publishedAt": "26-11-10  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2385,7 +2072,7 @@
       }
     },
     {
-      "id": "evt-13",
+      "id": "evt-15",
       "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
       "summary": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
       "category": "国家安全",
@@ -2403,7 +2090,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/nuclear-safeguards-in-a-changing-world-15th-symposium-on-international-safeguards-opens-in-vienna",
         "publishedAt": "26-11-09  16:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2436,6 +2123,76 @@
         "国家安全"
       ],
       "dedupeKey": "nuclearsafeguardsinachangingworld15thsymposiumoninternationalsafeguardsopensinvienna|global",
+      "sourceIdentity": "iaea",
+      "canonicalIntelligence": {
+        "eventId": null,
+        "status": "UNREGISTERED",
+        "independentSourceCount": 0,
+        "mentionCount": 0,
+        "claimIds": [],
+        "spineMatched": false
+      },
+      "corroboration": {
+        "independentSourceCount": 1,
+        "reportCount": 1,
+        "tierCount": 1,
+        "sources": [
+          "IAEA"
+        ]
+      }
+    },
+    {
+      "id": "evt-16",
+      "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+      "summary": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+      "category": "国家安全",
+      "importance": "HIGH",
+      "actor": {
+        "type": "REGION",
+        "country": "OTHER",
+        "name": "global"
+      },
+      "affectedCountries": [
+        "CN",
+        "US"
+      ],
+      "source": {
+        "provider": "IAEA",
+        "url": "http://www.iaea.org/news/photoessay/iaea-training-centre-builds-practical-skills-for-nuclear-security",
+        "publishedAt": "26-10-13  23:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "credibility": 0.75,
+        "tier": "KNOWN_MEDIA",
+        "ageDays": null,
+        "freshness": "UNKNOWN",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroborationBonus": 0.0
+      },
+      "status": "CONFIRMED",
+      "triggerRole": "CATALYST",
+      "impact": {
+        "china": 0,
+        "us": 0,
+        "globalTrade": 0,
+        "logistics": 0,
+        "finance": 0,
+        "energy": 0,
+        "technology": 0
+      },
+      "channels": [
+        {
+          "id": "http://www.iaea.org/news/photoessay/iaea-training-centre-builds-practical-skills-for-nuclear-security-supply",
+          "name": "SUPPLY_CHAIN",
+          "intensity": 0.45,
+          "description": "供应链与产业传导"
+        }
+      ],
+      "tags": [
+        "global",
+        "国家安全"
+      ],
+      "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
       "sourceIdentity": "iaea",
       "canonicalIntelligence": {
         "eventId": null,
@@ -3026,8 +2783,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-28",
@@ -3179,7 +2936,7 @@
         "activationState": "ELEVATED",
         "triggerScore": 1.0,
         "triggerEvidence": [
-          "确认事件数量=9.75"
+          "确认事件数量=12.6"
         ],
         "counterSignals": [
           "若出现明确豁免、延期或执行强度下降，应降低该路径权重"
@@ -4375,7 +4132,7 @@
         "dynamicResponseTree": {
           "version": "dynamic-response-v4",
           "rootScenarioId": "scenario-a",
-          "generatedAt": "2026-11-28T19:08:16.383472+00:00",
+          "generatedAt": "2026-11-28T22:21:51.842913+00:00",
           "rounds": [
             {
               "round": 1,
@@ -9485,7 +9242,7 @@
               ]
             }
           ],
-          "eventCount": 13,
+          "eventCount": 16,
           "previousTreeVersion": null,
           "stateModel": {
             "statuses": [
@@ -9511,22 +9268,6 @@
         "evidenceDrivers": [
           {
             "kind": "EVENT",
-            "id": "evt-5",
-            "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-            "source": "UN News",
-            "url": "https://news.un.org/en/story/2026/09/1168386",
-            "role": "CATALYST",
-            "category": "GEOPOLITICS",
-            "publishedAt": "2026-11-28 13:30 UTC",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-            "tier": "KNOWN_MEDIA",
-            "freshness": "UNKNOWN",
-            "credibility": 0.75,
-            "lifecycle": "UNVERIFIED_TIME",
-            "evidenceWeight": 0.75
-          },
-          {
-            "kind": "EVENT",
             "id": "evt-6",
             "title": "Supporting Children's Health Using Nuclear Techniques",
             "source": "IAEA",
@@ -9534,7 +9275,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -9544,8 +9285,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-28",
@@ -9697,7 +9438,7 @@
         "activationState": "ELEVATED",
         "triggerScore": 1.0,
         "triggerEvidence": [
-          "已有确认事件=9.75",
+          "已有确认事件=12.6",
           "需要额外的官方缓和/豁免证据"
         ],
         "counterSignals": [
@@ -10894,7 +10635,7 @@
         "dynamicResponseTree": {
           "version": "dynamic-response-v4",
           "rootScenarioId": "scenario-b",
-          "generatedAt": "2026-11-28T19:08:16.396596+00:00",
+          "generatedAt": "2026-11-28T22:21:51.853103+00:00",
           "rounds": [
             {
               "round": 1,
@@ -16004,7 +15745,7 @@
               ]
             }
           ],
-          "eventCount": 13,
+          "eventCount": 16,
           "previousTreeVersion": null,
           "stateModel": {
             "statuses": [
@@ -16030,30 +15771,14 @@
         "evidenceDrivers": [
           {
             "kind": "EVENT",
-            "id": "evt-2",
+            "id": "evt-3",
             "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
             "source": "IAEA",
             "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
             "role": "CATALYST",
             "category": "ENERGY",
             "publishedAt": "26-10-27  09:00",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-            "tier": "KNOWN_MEDIA",
-            "freshness": "UNKNOWN",
-            "credibility": 0.75,
-            "lifecycle": "UNVERIFIED_TIME",
-            "evidenceWeight": 0.75
-          },
-          {
-            "kind": "EVENT",
-            "id": "evt-4",
-            "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
-            "source": "IAEA",
-            "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
-            "role": "CATALYST",
-            "category": "FINANCE",
-            "publishedAt": "26-09-25  14:02",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -16063,13 +15788,13 @@
           {
             "kind": "EVENT",
             "id": "evt-5",
-            "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-            "source": "UN News",
-            "url": "https://news.un.org/en/story/2026/09/1168386",
+            "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
+            "source": "IAEA",
+            "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
             "role": "CATALYST",
-            "category": "GEOPOLITICS",
-            "publishedAt": "2026-11-28 13:30 UTC",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "category": "FINANCE",
+            "publishedAt": "26-09-25  14:02",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -16085,7 +15810,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -16095,8 +15820,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-28",
@@ -16249,7 +15974,7 @@
         "triggerScore": 1.0,
         "triggerEvidence": [
           "第三方事件=0",
-          "物流/能源/地缘信号=6.0"
+          "物流/能源/地缘信号=5.25"
         ],
         "counterSignals": [
           "若主要冲击完全停留在中美双边渠道，应降低该路径权重"
@@ -17445,7 +17170,7 @@
         "dynamicResponseTree": {
           "version": "dynamic-response-v4",
           "rootScenarioId": "scenario-c",
-          "generatedAt": "2026-11-28T19:08:16.409712+00:00",
+          "generatedAt": "2026-11-28T22:21:51.863145+00:00",
           "rounds": [
             {
               "round": 1,
@@ -22555,7 +22280,7 @@
               ]
             }
           ],
-          "eventCount": 13,
+          "eventCount": 16,
           "previousTreeVersion": null,
           "stateModel": {
             "statuses": [
@@ -22573,18 +22298,18 @@
         }
       }
     ],
-    "generatedAt": "2026-11-28T19:08:17.683286+00:00",
+    "generatedAt": "2026-11-28T22:21:52.701903+00:00",
     "modelVersion": "dynamic-scenario-v3-response-modes"
   },
   "scenarioSnapshot": {
-    "generatedAt": "2026-11-28T19:08:16.849549+00:00",
+    "generatedAt": "2026-11-28T22:21:52.144703+00:00",
     "evidenceRegistry": [
       {
-        "dedupeKey": "us",
-        "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "firstSeenAt": "2026-11-28 04:12 UTC",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 5,
+        "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
+        "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+        "firstSeenAt": "2026-11-28 21:14 UTC",
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 1,
         "sourceIds": [
           "white house"
         ],
@@ -22595,14 +22320,32 @@
         "tier": "KNOWN_MEDIA",
         "agingFactor": 1.0,
         "effectiveEvidenceWeight": 0.75,
-        "followupObserved": true
+        "followupObserved": false
+      },
+      {
+        "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+        "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "firstSeenAt": "2026-11-28 21:14 UTC",
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 1,
+        "sourceIds": [
+          "us treasury"
+        ],
+        "independentSourceCount": 1,
+        "lifecycle": "UNVERIFIED_TIME",
+        "freshness": "UNKNOWN",
+        "evidenceWeight": 0.95,
+        "tier": "PRIMARY",
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.95,
+        "followupObserved": false
       },
       {
         "dedupeKey": "iaeasgrossicallsforprogressindeployingnuclearpowerasministerialconferenceopens|global",
         "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "firstSeenAt": "26-10-27  09:00",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 270,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 271,
         "sourceIds": [
           "iaea"
         ],
@@ -22616,11 +22359,11 @@
         "followupObserved": true
       },
       {
-        "dedupeKey": "190|us",
-        "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+        "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
+        "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
         "firstSeenAt": "20260908T1",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 5,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 1,
         "sourceIds": [
           "us energy"
         ],
@@ -22631,34 +22374,16 @@
         "tier": "KNOWN_MEDIA",
         "agingFactor": 1.0,
         "effectiveEvidenceWeight": 0.75,
-        "followupObserved": true
+        "followupObserved": false
       },
       {
         "dedupeKey": "iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "firstSeenAt": "26-09-25  14:02",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 270,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 271,
         "sourceIds": [
           "iaea"
-        ],
-        "independentSourceCount": 1,
-        "lifecycle": "UNVERIFIED_TIME",
-        "freshness": "UNKNOWN",
-        "evidenceWeight": 0.75,
-        "tier": "KNOWN_MEDIA",
-        "agingFactor": 1.0,
-        "effectiveEvidenceWeight": 0.75,
-        "followupObserved": true
-      },
-      {
-        "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-        "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-        "firstSeenAt": "2026-11-27 04:04 UTC",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 12,
-        "sourceIds": [
-          "un news"
         ],
         "independentSourceCount": 1,
         "lifecycle": "UNVERIFIED_TIME",
@@ -22673,8 +22398,8 @@
         "dedupeKey": "supportingchildrenshealthusingnucleartechniques|global",
         "title": "Supporting Children's Health Using Nuclear Techniques",
         "firstSeenAt": "26-11-23  09:00",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 26,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 27,
         "sourceIds": [
           "iaea"
         ],
@@ -22691,8 +22416,8 @@
         "dedupeKey": "hownucleartechnologyishelpingcitiesbecomemoresustainable|global",
         "title": "How Nuclear Technology Is Helping Cities Become More Sustainable",
         "firstSeenAt": "26-10-30  09:00",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 24,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 25,
         "sourceIds": [
           "iaea"
         ],
@@ -22709,8 +22434,8 @@
         "dedupeKey": "iaealedteamsamplesalpstreatedwateratfukushimadaiichinuclearpowerstationunderadditionalmeasures|global",
         "title": "IAEA-led Team Samples ALPS-Treated Water at Fukushima Daiichi Nuclear Power Station under Additional Measures",
         "firstSeenAt": "26-10-07  07:57",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 7,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 8,
         "sourceIds": [
           "iaea"
         ],
@@ -22727,8 +22452,8 @@
         "dedupeKey": "trkiyeprotectsitscitrusharvestswithnuclearscience|global",
         "title": "Türkiye Protects its Citrus Harvests with Nuclear Science",
         "firstSeenAt": "26-09-25  08:00",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 19,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 20,
         "sourceIds": [
           "iaea"
         ],
@@ -22745,8 +22470,8 @@
         "dedupeKey": "adequateuraniumresourcesavailablebutsustainedinvestmentessentialtosupportglobalnuclearcapacitygrowth|global",
         "title": "Adequate uranium resources available, but sustained investment essential to support global nuclear capacity growth",
         "firstSeenAt": "26-09-14  08:34",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 17,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 18,
         "sourceIds": [
           "iaea"
         ],
@@ -22760,11 +22485,47 @@
         "followupObserved": true
       },
       {
+        "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+        "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "firstSeenAt": "2026-11-28 21:14 UTC",
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 1,
+        "sourceIds": [
+          "us treasury"
+        ],
+        "independentSourceCount": 1,
+        "lifecycle": "UNVERIFIED_TIME",
+        "freshness": "UNKNOWN",
+        "evidenceWeight": 0.95,
+        "tier": "PRIMARY",
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.95,
+        "followupObserved": false
+      },
+      {
+        "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+        "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+        "firstSeenAt": "2026-11-28 21:14 UTC",
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 1,
+        "sourceIds": [
+          "us treasury"
+        ],
+        "independentSourceCount": 1,
+        "lifecycle": "UNVERIFIED_TIME",
+        "freshness": "UNKNOWN",
+        "evidenceWeight": 0.95,
+        "tier": "PRIMARY",
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.95,
+        "followupObserved": false
+      },
+      {
         "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
         "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
         "firstSeenAt": "26-11-18  08:34",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 5,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 6,
         "sourceIds": [
           "iaea"
         ],
@@ -22781,8 +22542,8 @@
         "dedupeKey": "iaeaatcop31:nuclearforenergysecurity|global",
         "title": "IAEA at COP31: Nuclear for Energy Security",
         "firstSeenAt": "26-11-10  09:00",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 5,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 6,
         "sourceIds": [
           "iaea"
         ],
@@ -22799,8 +22560,8 @@
         "dedupeKey": "nuclearsafeguardsinachangingworld15thsymposiumoninternationalsafeguardsopensinvienna|global",
         "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
         "firstSeenAt": "26-11-09  16:00",
-        "lastSeenAt": "2026-11-28T19:08:16.849424+00:00",
-        "observationCount": 2,
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 3,
         "sourceIds": [
           "iaea"
         ],
@@ -22812,20 +22573,51 @@
         "agingFactor": 1.0,
         "effectiveEvidenceWeight": 0.75,
         "followupObserved": true
+      },
+      {
+        "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+        "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+        "firstSeenAt": "26-10-13  23:00",
+        "lastSeenAt": "2026-11-28T22:21:52.144597+00:00",
+        "observationCount": 1,
+        "sourceIds": [
+          "iaea"
+        ],
+        "independentSourceCount": 1,
+        "lifecycle": "UNVERIFIED_TIME",
+        "freshness": "UNKNOWN",
+        "evidenceWeight": 0.75,
+        "tier": "KNOWN_MEDIA",
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.75,
+        "followupObserved": false
       }
     ],
     "evidenceLifecycle": [
       {
-        "dedupeKey": "us",
-        "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "publishedAt": "2026-11-28 13:30 UTC",
+        "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
+        "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+        "publishedAt": "2026-11-28 21:14 UTC",
         "ageDays": null,
         "lifecycle": "UNVERIFIED_TIME",
         "baseEvidenceWeight": 0.75,
         "agingFactor": 1.0,
         "effectiveEvidenceWeight": 0.75,
         "independentSourceCount": 1,
-        "followupObserved": true,
+        "followupObserved": false,
+        "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
+      },
+      {
+        "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+        "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "ageDays": null,
+        "lifecycle": "UNVERIFIED_TIME",
+        "baseEvidenceWeight": 0.95,
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.95,
+        "independentSourceCount": 1,
+        "followupObserved": false,
         "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
       },
       {
@@ -22842,8 +22634,8 @@
         "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
       },
       {
-        "dedupeKey": "190|us",
-        "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+        "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
+        "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
         "publishedAt": "20260908T1",
         "ageDays": null,
         "lifecycle": "UNVERIFIED_TIME",
@@ -22851,26 +22643,13 @@
         "agingFactor": 1.0,
         "effectiveEvidenceWeight": 0.75,
         "independentSourceCount": 1,
-        "followupObserved": true,
+        "followupObserved": false,
         "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
       },
       {
         "dedupeKey": "iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "publishedAt": "26-09-25  14:02",
-        "ageDays": null,
-        "lifecycle": "UNVERIFIED_TIME",
-        "baseEvidenceWeight": 0.75,
-        "agingFactor": 1.0,
-        "effectiveEvidenceWeight": 0.75,
-        "independentSourceCount": 1,
-        "followupObserved": true,
-        "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
-      },
-      {
-        "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-        "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-        "publishedAt": "2026-11-28 13:30 UTC",
         "ageDays": null,
         "lifecycle": "UNVERIFIED_TIME",
         "baseEvidenceWeight": 0.75,
@@ -22946,6 +22725,32 @@
         "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
       },
       {
+        "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+        "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "ageDays": null,
+        "lifecycle": "UNVERIFIED_TIME",
+        "baseEvidenceWeight": 0.95,
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.95,
+        "independentSourceCount": 1,
+        "followupObserved": false,
+        "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
+      },
+      {
+        "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+        "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "ageDays": null,
+        "lifecycle": "UNVERIFIED_TIME",
+        "baseEvidenceWeight": 0.95,
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.95,
+        "independentSourceCount": 1,
+        "followupObserved": false,
+        "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
+      },
+      {
         "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
         "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
         "publishedAt": "26-11-18  08:34",
@@ -22983,23 +22788,36 @@
         "independentSourceCount": 1,
         "followupObserved": true,
         "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
+      },
+      {
+        "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+        "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+        "publishedAt": "26-10-13  23:00",
+        "ageDays": null,
+        "lifecycle": "UNVERIFIED_TIME",
+        "baseEvidenceWeight": 0.75,
+        "agingFactor": 1.0,
+        "effectiveEvidenceWeight": 0.75,
+        "independentSourceCount": 1,
+        "followupObserved": false,
+        "interpretation": "生命周期用于降低陈旧证据对监测权重的影响，不代表该事件为真/假或任何发生概率。"
       }
     ],
     "evidenceGraph": {
-      "generatedAt": "2026-11-28T19:08:16.849532+00:00",
+      "generatedAt": "2026-11-28T22:21:52.144690+00:00",
       "nodes": [
         {
-          "id": "event:us",
+          "id": "event:presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
           "kind": "EVENT",
-          "label": "特朗普总统是对的：美国控制霍尔木兹海峡",
+          "label": "President Trump Was Right: America Controls the Strait of Hormuz",
           "meta": {
-            "publishedAt": "2026-11-28 13:30 UTC",
+            "publishedAt": "2026-11-28 21:14 UTC",
             "provider": "White House",
             "tier": "KNOWN_MEDIA"
           }
         },
         {
-          "id": "lifecycle:us",
+          "id": "lifecycle:presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
           "kind": "LIFECYCLE",
           "label": "UNVERIFIED_TIME",
           "meta": {
@@ -23011,6 +22829,31 @@
           "id": "source:White House",
           "kind": "SOURCE",
           "label": "White House",
+          "meta": {}
+        },
+        {
+          "id": "event:treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+          "kind": "EVENT",
+          "label": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+          "meta": {
+            "publishedAt": "2026-11-28 21:14 UTC",
+            "provider": "US Treasury",
+            "tier": "PRIMARY"
+          }
+        },
+        {
+          "id": "lifecycle:treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+          "kind": "LIFECYCLE",
+          "label": "UNVERIFIED_TIME",
+          "meta": {
+            "agingFactor": 1.0,
+            "effectiveEvidenceWeight": 0.95
+          }
+        },
+        {
+          "id": "source:US Treasury",
+          "kind": "SOURCE",
+          "label": "US Treasury",
           "meta": {}
         },
         {
@@ -23039,9 +22882,9 @@
           "meta": {}
         },
         {
-          "id": "event:190|us",
+          "id": "event:energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
           "kind": "EVENT",
-          "label": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+          "label": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
           "meta": {
             "publishedAt": "20260908T1",
             "provider": "US Energy",
@@ -23049,7 +22892,7 @@
           }
         },
         {
-          "id": "lifecycle:190|us",
+          "id": "lifecycle:energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
           "kind": "LIFECYCLE",
           "label": "UNVERIFIED_TIME",
           "meta": {
@@ -23081,31 +22924,6 @@
             "agingFactor": 1.0,
             "effectiveEvidenceWeight": 0.75
           }
-        },
-        {
-          "id": "event:nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-          "kind": "EVENT",
-          "label": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-          "meta": {
-            "publishedAt": "2026-11-28 13:30 UTC",
-            "provider": "UN News",
-            "tier": "KNOWN_MEDIA"
-          }
-        },
-        {
-          "id": "lifecycle:nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-          "kind": "LIFECYCLE",
-          "label": "UNVERIFIED_TIME",
-          "meta": {
-            "agingFactor": 1.0,
-            "effectiveEvidenceWeight": 0.75
-          }
-        },
-        {
-          "id": "source:UN News",
-          "kind": "SOURCE",
-          "label": "UN News",
-          "meta": {}
         },
         {
           "id": "event:supportingchildrenshealthusingnucleartechniques|global",
@@ -23203,6 +23021,44 @@
           }
         },
         {
+          "id": "event:iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+          "kind": "EVENT",
+          "label": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+          "meta": {
+            "publishedAt": "2026-11-28 21:14 UTC",
+            "provider": "US Treasury",
+            "tier": "PRIMARY"
+          }
+        },
+        {
+          "id": "lifecycle:iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+          "kind": "LIFECYCLE",
+          "label": "UNVERIFIED_TIME",
+          "meta": {
+            "agingFactor": 1.0,
+            "effectiveEvidenceWeight": 0.95
+          }
+        },
+        {
+          "id": "event:treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+          "kind": "EVENT",
+          "label": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+          "meta": {
+            "publishedAt": "2026-11-28 21:14 UTC",
+            "provider": "US Treasury",
+            "tier": "PRIMARY"
+          }
+        },
+        {
+          "id": "lifecycle:treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+          "kind": "LIFECYCLE",
+          "label": "UNVERIFIED_TIME",
+          "meta": {
+            "agingFactor": 1.0,
+            "effectiveEvidenceWeight": 0.95
+          }
+        },
+        {
           "id": "event:iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
           "kind": "EVENT",
           "label": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
@@ -23260,6 +23116,25 @@
           }
         },
         {
+          "id": "event:iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+          "kind": "EVENT",
+          "label": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+          "meta": {
+            "publishedAt": "26-10-13  23:00",
+            "provider": "IAEA",
+            "tier": "KNOWN_MEDIA"
+          }
+        },
+        {
+          "id": "lifecycle:iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+          "kind": "LIFECYCLE",
+          "label": "UNVERIFIED_TIME",
+          "meta": {
+            "agingFactor": 1.0,
+            "effectiveEvidenceWeight": 0.75
+          }
+        },
+        {
           "id": "scenario:A",
           "kind": "SCENARIO",
           "label": "A",
@@ -23269,12 +23144,6 @@
           "id": "scenario:B",
           "kind": "SCENARIO",
           "label": "B",
-          "meta": {}
-        },
-        {
-          "id": "event:evt-5",
-          "kind": "EVENT",
-          "label": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
           "meta": {}
         },
         {
@@ -23290,13 +23159,13 @@
           "meta": {}
         },
         {
-          "id": "event:evt-2",
+          "id": "event:evt-3",
           "kind": "EVENT",
           "label": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
           "meta": {}
         },
         {
-          "id": "event:evt-4",
+          "id": "event:evt-5",
           "kind": "EVENT",
           "label": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
           "meta": {}
@@ -23304,13 +23173,23 @@
       ],
       "edges": [
         {
-          "from": "event:us",
-          "to": "lifecycle:us",
+          "from": "event:presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
+          "to": "lifecycle:presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
           "relation": "HAS_LIFECYCLE"
         },
         {
           "from": "source:White House",
-          "to": "event:us",
+          "to": "event:presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
+          "relation": "CORROBORATES"
+        },
+        {
+          "from": "event:treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+          "to": "lifecycle:treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+          "relation": "HAS_LIFECYCLE"
+        },
+        {
+          "from": "source:US Treasury",
+          "to": "event:treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
           "relation": "CORROBORATES"
         },
         {
@@ -23324,13 +23203,13 @@
           "relation": "CORROBORATES"
         },
         {
-          "from": "event:190|us",
-          "to": "lifecycle:190|us",
+          "from": "event:energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
+          "to": "lifecycle:energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
           "relation": "HAS_LIFECYCLE"
         },
         {
           "from": "source:US Energy",
-          "to": "event:190|us",
+          "to": "event:energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
           "relation": "CORROBORATES"
         },
         {
@@ -23341,16 +23220,6 @@
         {
           "from": "source:IAEA",
           "to": "event:iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
-          "relation": "CORROBORATES"
-        },
-        {
-          "from": "event:nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-          "to": "lifecycle:nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-          "relation": "HAS_LIFECYCLE"
-        },
-        {
-          "from": "source:UN News",
-          "to": "event:nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
           "relation": "CORROBORATES"
         },
         {
@@ -23404,6 +23273,26 @@
           "relation": "CORROBORATES"
         },
         {
+          "from": "event:iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+          "to": "lifecycle:iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+          "relation": "HAS_LIFECYCLE"
+        },
+        {
+          "from": "source:US Treasury",
+          "to": "event:iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+          "relation": "CORROBORATES"
+        },
+        {
+          "from": "event:treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+          "to": "lifecycle:treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+          "relation": "HAS_LIFECYCLE"
+        },
+        {
+          "from": "source:US Treasury",
+          "to": "event:treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+          "relation": "CORROBORATES"
+        },
+        {
           "from": "event:iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
           "to": "lifecycle:iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
           "relation": "HAS_LIFECYCLE"
@@ -23434,9 +23323,14 @@
           "relation": "CORROBORATES"
         },
         {
-          "from": "event:evt-5",
-          "to": "scenario:B",
-          "relation": "SUPPORTS_MONITORING"
+          "from": "event:iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+          "to": "lifecycle:iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+          "relation": "HAS_LIFECYCLE"
+        },
+        {
+          "from": "source:IAEA",
+          "to": "event:iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+          "relation": "CORROBORATES"
         },
         {
           "from": "event:evt-6",
@@ -23444,12 +23338,7 @@
           "relation": "SUPPORTS_MONITORING"
         },
         {
-          "from": "event:evt-2",
-          "to": "scenario:C",
-          "relation": "SUPPORTS_MONITORING"
-        },
-        {
-          "from": "event:evt-4",
+          "from": "event:evt-3",
           "to": "scenario:C",
           "relation": "SUPPORTS_MONITORING"
         },
@@ -23469,12 +23358,12 @@
     "eventEvidence": [
       {
         "id": "evt-1",
-        "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "publishedAt": "2026-11-28 13:30 UTC",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
-        "dedupeKey": "us",
+        "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
         "lifecycle": "UNVERIFIED_TIME",
         "evidenceWeight": 0.75,
         "corroboration": {
@@ -23488,9 +23377,28 @@
       },
       {
         "id": "evt-2",
+        "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "PRIMARY",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        }
+      },
+      {
+        "id": "evt-3",
         "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "publishedAt": "26-10-27  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeasgrossicallsforprogressindeployingnuclearpowerasministerialconferenceopens|global",
@@ -23506,13 +23414,13 @@
         }
       },
       {
-        "id": "evt-3",
-        "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+        "id": "evt-4",
+        "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
         "publishedAt": "20260908T1",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
-        "dedupeKey": "190|us",
+        "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
         "lifecycle": "UNVERIFIED_TIME",
         "evidenceWeight": 0.75,
         "corroboration": {
@@ -23525,10 +23433,10 @@
         }
       },
       {
-        "id": "evt-4",
+        "id": "evt-5",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "publishedAt": "26-09-25  14:02",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
@@ -23544,29 +23452,10 @@
         }
       },
       {
-        "id": "evt-5",
-        "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-        "publishedAt": "2026-11-28 13:30 UTC",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-        "tier": "KNOWN_MEDIA",
-        "freshness": "UNKNOWN",
-        "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-        "lifecycle": "UNVERIFIED_TIME",
-        "evidenceWeight": 0.75,
-        "corroboration": {
-          "independentSourceCount": 1,
-          "reportCount": 1,
-          "tierCount": 1,
-          "sources": [
-            "UN News"
-          ]
-        }
-      },
-      {
         "id": "evt-6",
         "title": "Supporting Children's Health Using Nuclear Techniques",
         "publishedAt": "26-11-23  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "supportingchildrenshealthusingnucleartechniques|global",
@@ -23585,7 +23474,7 @@
         "id": "evt-7",
         "title": "How Nuclear Technology Is Helping Cities Become More Sustainable",
         "publishedAt": "26-10-30  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "hownucleartechnologyishelpingcitiesbecomemoresustainable|global",
@@ -23604,7 +23493,7 @@
         "id": "evt-8",
         "title": "IAEA-led Team Samples ALPS-Treated Water at Fukushima Daiichi Nuclear Power Station under Additional Measures",
         "publishedAt": "26-10-07  07:57",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaealedteamsamplesalpstreatedwateratfukushimadaiichinuclearpowerstationunderadditionalmeasures|global",
@@ -23623,7 +23512,7 @@
         "id": "evt-9",
         "title": "Türkiye Protects its Citrus Harvests with Nuclear Science",
         "publishedAt": "26-09-25  08:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "trkiyeprotectsitscitrusharvestswithnuclearscience|global",
@@ -23642,7 +23531,7 @@
         "id": "evt-10",
         "title": "Adequate uranium resources available, but sustained investment essential to support global nuclear capacity growth",
         "publishedAt": "26-09-14  08:34",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "adequateuraniumresourcesavailablebutsustainedinvestmentessentialtosupportglobalnuclearcapacitygrowth|global",
@@ -23659,9 +23548,47 @@
       },
       {
         "id": "evt-11",
+        "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "PRIMARY",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        }
+      },
+      {
+        "id": "evt-12",
+        "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "PRIMARY",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        }
+      },
+      {
+        "id": "evt-13",
         "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
         "publishedAt": "26-11-18  08:34",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
@@ -23677,10 +23604,10 @@
         }
       },
       {
-        "id": "evt-12",
+        "id": "evt-14",
         "title": "IAEA at COP31: Nuclear for Energy Security",
         "publishedAt": "26-11-10  09:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeaatcop31:nuclearforenergysecurity|global",
@@ -23696,13 +23623,32 @@
         }
       },
       {
-        "id": "evt-13",
+        "id": "evt-15",
         "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
         "publishedAt": "26-11-09  16:00",
-        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "nuclearsafeguardsinachangingworld15thsymposiumoninternationalsafeguardsopensinvienna|global",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "IAEA"
+          ]
+        }
+      },
+      {
+        "id": "evt-16",
+        "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+        "publishedAt": "26-10-13  23:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
         "lifecycle": "UNVERIFIED_TIME",
         "evidenceWeight": 0.75,
         "corroboration": {
@@ -23722,7 +23668,7 @@
         "activationState": "ELEVATED",
         "triggerScore": 1.0,
         "triggerEvidence": [
-          "确认事件数量=9.75"
+          "确认事件数量=12.6"
         ],
         "counterSignals": [
           "若出现明确豁免、延期或执行强度下降，应降低该路径权重"
@@ -23731,8 +23677,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-28",
@@ -23786,29 +23732,13 @@
         "activationState": "ELEVATED",
         "triggerScore": 1.0,
         "triggerEvidence": [
-          "已有确认事件=9.75",
+          "已有确认事件=12.6",
           "需要额外的官方缓和/豁免证据"
         ],
         "counterSignals": [
           "若出现新增强制措施并持续执行，应降低该路径权重"
         ],
         "evidenceDrivers": [
-          {
-            "kind": "EVENT",
-            "id": "evt-5",
-            "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-            "source": "UN News",
-            "url": "https://news.un.org/en/story/2026/09/1168386",
-            "role": "CATALYST",
-            "category": "GEOPOLITICS",
-            "publishedAt": "2026-11-28 13:30 UTC",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-            "tier": "KNOWN_MEDIA",
-            "freshness": "UNKNOWN",
-            "credibility": 0.75,
-            "lifecycle": "UNVERIFIED_TIME",
-            "evidenceWeight": 0.75
-          },
           {
             "kind": "EVENT",
             "id": "evt-6",
@@ -23818,7 +23748,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23828,8 +23758,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-28",
@@ -23884,7 +23814,7 @@
         "triggerScore": 1.0,
         "triggerEvidence": [
           "第三方事件=0",
-          "物流/能源/地缘信号=6.0"
+          "物流/能源/地缘信号=5.25"
         ],
         "counterSignals": [
           "若主要冲击完全停留在中美双边渠道，应降低该路径权重"
@@ -23892,30 +23822,14 @@
         "evidenceDrivers": [
           {
             "kind": "EVENT",
-            "id": "evt-2",
+            "id": "evt-3",
             "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
             "source": "IAEA",
             "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
             "role": "CATALYST",
             "category": "ENERGY",
             "publishedAt": "26-10-27  09:00",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-            "tier": "KNOWN_MEDIA",
-            "freshness": "UNKNOWN",
-            "credibility": 0.75,
-            "lifecycle": "UNVERIFIED_TIME",
-            "evidenceWeight": 0.75
-          },
-          {
-            "kind": "EVENT",
-            "id": "evt-4",
-            "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
-            "source": "IAEA",
-            "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
-            "role": "CATALYST",
-            "category": "FINANCE",
-            "publishedAt": "26-09-25  14:02",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23925,13 +23839,13 @@
           {
             "kind": "EVENT",
             "id": "evt-5",
-            "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-            "source": "UN News",
-            "url": "https://news.un.org/en/story/2026/09/1168386",
+            "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
+            "source": "IAEA",
+            "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
             "role": "CATALYST",
-            "category": "GEOPOLITICS",
-            "publishedAt": "2026-11-28 13:30 UTC",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "category": "FINANCE",
+            "publishedAt": "26-09-25  14:02",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23947,7 +23861,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+            "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23957,8 +23871,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-28",
@@ -398960,13 +398874,13 @@
         }
       },
       {
-        "updatedAt": "2026-11-28T14:01:43.619136+00:00",
+        "updatedAt": "2026-11-28T22:16:13.221448+00:00",
         "china": {
           "source": "国家统计局",
           "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
           "releaseTitle": "10月份国民经济运行总体平稳、向新向优",
           "publishedAt": "2026-11-16",
-          "fetchedAt": "2026-11-28T13:55:23.092599+00:00",
+          "fetchedAt": "2026-11-28T22:09:55.619035+00:00",
           "values": {
             "industrial_yoy_pct": 4.8,
             "industrial_mom_pct": 0.21,
@@ -398984,12 +398898,12 @@
         },
         "chinaStructured": {
           "status": "MISSING",
-          "error": "Remote end closed connection without response",
+          "error": "HTTP Error 502: Bad Gateway",
           "records": []
         },
         "pbc": {
           "source": "中国人民银行",
-          "fetchedAt": "2026-11-28T13:49:44.349297+00:00",
+          "fetchedAt": "2026-11-28T21:43:30.169959+00:00",
           "records": [
             {
               "indicator": "M2_balance_trillion",
@@ -400507,7 +400421,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -411298,7 +411212,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -412677,7 +412591,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -414056,7 +413970,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -424840,7 +424754,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -426219,7 +426133,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -437010,7 +436924,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -447801,7 +447715,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -458592,7 +458506,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -459971,7 +459885,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -470762,7 +470676,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -476966,7 +476880,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-28T14:05:57.634164+00:00",
+          "updatedAt": "2026-11-28T22:20:29.551163+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -786483,13 +786397,13 @@
       {
         "date": "2026-11-28",
         "macro": {
-          "updatedAt": "2026-11-28T14:01:43.619136+00:00",
+          "updatedAt": "2026-11-28T22:16:13.221448+00:00",
           "china": {
             "source": "国家统计局",
             "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
             "releaseTitle": "10月份国民经济运行总体平稳、向新向优",
             "publishedAt": "2026-11-16",
-            "fetchedAt": "2026-11-28T13:55:23.092599+00:00",
+            "fetchedAt": "2026-11-28T22:09:55.619035+00:00",
             "values": {
               "industrial_yoy_pct": 4.8,
               "industrial_mom_pct": 0.21,
@@ -786507,12 +786421,12 @@
           },
           "chinaStructured": {
             "status": "MISSING",
-            "error": "Remote end closed connection without response",
+            "error": "HTTP Error 502: Bad Gateway",
             "records": []
           },
           "pbc": {
             "source": "中国人民银行",
-            "fetchedAt": "2026-11-28T13:49:44.349297+00:00",
+            "fetchedAt": "2026-11-28T21:43:30.169959+00:00",
             "records": [
               {
                 "indicator": "M2_balance_trillion",
@@ -787235,12 +787149,12 @@
           }
         },
         "market": {
-          "capturedAt": "2026-11-28T19:08:16.870181+00:00",
+          "capturedAt": "2026-11-28T22:21:52.161264+00:00",
           "markets": [
             {
               "name": "USD/CNY",
-              "value": 6.6541,
-              "change_pct": -0.15,
+              "value": 6.6449,
+              "change_pct": -0.29,
               "observedAt": "2026-11-28"
             },
             {
@@ -787301,9 +787215,9 @@
     "transmissionTimeline": [
       {
         "eventId": "evt-1",
-        "dedupeKey": "us",
-        "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "eventPublishedAt": "2026-11-28 13:30 UTC",
+        "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
+        "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+        "eventPublishedAt": "2026-11-28 21:14 UTC",
         "eventTimeKnown": false,
         "windows": [
           {
@@ -787352,6 +787266,57 @@
       },
       {
         "eventId": "evt-2",
+        "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+        "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "eventPublishedAt": "2026-11-28 21:14 UTC",
+        "eventTimeKnown": false,
+        "windows": [
+          {
+            "window": "T0",
+            "label": "事件当日",
+            "offsetDays": 0,
+            "metrics": [],
+            "capturedAt": null,
+            "status": "MISSING"
+          },
+          {
+            "window": "T1D",
+            "label": "T+1天",
+            "offsetDays": 1,
+            "metrics": [],
+            "capturedAt": null,
+            "status": "MISSING"
+          },
+          {
+            "window": "T3D",
+            "label": "T+3天",
+            "offsetDays": 3,
+            "metrics": [],
+            "capturedAt": null,
+            "status": "MISSING"
+          },
+          {
+            "window": "T7D",
+            "label": "T+7天",
+            "offsetDays": 7,
+            "metrics": [],
+            "capturedAt": null,
+            "status": "MISSING"
+          },
+          {
+            "window": "T30D",
+            "label": "T+30天",
+            "offsetDays": 30,
+            "metrics": [],
+            "capturedAt": null,
+            "status": "MISSING"
+          }
+        ],
+        "method": "相对事件时间窗只读取实际保存的市场快照；没有对应历史快照就保持缺失，不用当前数据回填 T+1/T+3/T+7/T+30。",
+        "causalStatus": "NOT_ESTABLISHED"
+      },
+      {
+        "eventId": "evt-3",
         "dedupeKey": "iaeasgrossicallsforprogressindeployingnuclearpowerasministerialconferenceopens|global",
         "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "eventPublishedAt": "26-10-27  09:00",
@@ -787402,9 +787367,9 @@
         "causalStatus": "NOT_ESTABLISHED"
       },
       {
-        "eventId": "evt-3",
-        "dedupeKey": "190|us",
-        "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+        "eventId": "evt-4",
+        "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
+        "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
         "eventPublishedAt": "20260908T1",
         "eventTimeKnown": false,
         "windows": [
@@ -787453,61 +787418,10 @@
         "causalStatus": "NOT_ESTABLISHED"
       },
       {
-        "eventId": "evt-4",
+        "eventId": "evt-5",
         "dedupeKey": "iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "eventPublishedAt": "26-09-25  14:02",
-        "eventTimeKnown": false,
-        "windows": [
-          {
-            "window": "T0",
-            "label": "事件当日",
-            "offsetDays": 0,
-            "metrics": [],
-            "capturedAt": null,
-            "status": "MISSING"
-          },
-          {
-            "window": "T1D",
-            "label": "T+1天",
-            "offsetDays": 1,
-            "metrics": [],
-            "capturedAt": null,
-            "status": "MISSING"
-          },
-          {
-            "window": "T3D",
-            "label": "T+3天",
-            "offsetDays": 3,
-            "metrics": [],
-            "capturedAt": null,
-            "status": "MISSING"
-          },
-          {
-            "window": "T7D",
-            "label": "T+7天",
-            "offsetDays": 7,
-            "metrics": [],
-            "capturedAt": null,
-            "status": "MISSING"
-          },
-          {
-            "window": "T30D",
-            "label": "T+30天",
-            "offsetDays": 30,
-            "metrics": [],
-            "capturedAt": null,
-            "status": "MISSING"
-          }
-        ],
-        "method": "相对事件时间窗只读取实际保存的市场快照；没有对应历史快照就保持缺失，不用当前数据回填 T+1/T+3/T+7/T+30。",
-        "causalStatus": "NOT_ESTABLISHED"
-      },
-      {
-        "eventId": "evt-5",
-        "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-        "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-        "eventPublishedAt": "2026-11-28 13:30 UTC",
         "eventTimeKnown": false,
         "windows": [
           {
@@ -787811,9 +787725,9 @@
       },
       {
         "eventId": "evt-11",
-        "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
-        "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
-        "eventPublishedAt": "26-11-18  08:34",
+        "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+        "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "eventPublishedAt": "2026-11-28 21:14 UTC",
         "eventTimeKnown": false,
         "windows": [
           {
@@ -787862,9 +787776,9 @@
       },
       {
         "eventId": "evt-12",
-        "dedupeKey": "iaeaatcop31:nuclearforenergysecurity|global",
-        "title": "IAEA at COP31: Nuclear for Energy Security",
-        "eventPublishedAt": "26-11-10  09:00",
+        "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+        "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+        "eventPublishedAt": "2026-11-28 21:14 UTC",
         "eventTimeKnown": false,
         "windows": [
           {
@@ -787915,8 +787829,8 @@
     "historicalMarketWindows": [
       {
         "id": "evt-1",
-        "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "summary": "特朗普总统是对的：美国控制霍尔木兹海峡",
+        "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+        "summary": "President Trump Was Right: America Controls the Strait of Hormuz",
         "category": "SECURITY",
         "importance": "CRITICAL",
         "actor": {
@@ -787930,8 +787844,8 @@
         "source": {
           "provider": "White House",
           "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-was-right-america-controls-the-strait-of-hormuz/",
-          "publishedAt": "2026-11-28 13:30 UTC",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "publishedAt": "2026-11-28 21:14 UTC",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -787963,15 +787877,15 @@
           "us",
           "SECURITY"
         ],
-        "dedupeKey": "us",
+        "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
         "sourceIdentity": "white house",
         "canonicalIntelligence": {
-          "eventId": "evt-29ebbf5116d29b93",
+          "eventId": "evt-e19269fdd95ae5e7",
           "status": "SINGLE_SOURCE",
           "independentSourceCount": 1,
           "mentionCount": 1,
           "claimIds": [
-            "clm-1ab65e17430c1317"
+            "clm-0ccbd850c507a462"
           ],
           "spineMatched": true
         },
@@ -787991,6 +787905,82 @@
       },
       {
         "id": "evt-2",
+        "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "summary": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "category": "FINANCE",
+        "importance": "CRITICAL",
+        "actor": {
+          "type": "COUNTRY",
+          "country": "US",
+          "name": "us"
+        },
+        "affectedCountries": [
+          "US"
+        ],
+        "source": {
+          "provider": "US Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0613/",
+          "publishedAt": "2026-11-28 21:14 UTC",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+          "credibility": 0.95,
+          "tier": "PRIMARY",
+          "ageDays": null,
+          "freshness": "UNKNOWN",
+          "lifecycle": "UNVERIFIED_TIME",
+          "evidenceWeight": 0.95,
+          "corroborationBonus": 0.0
+        },
+        "status": "CONFIRMED",
+        "triggerRole": "BACKGROUND",
+        "impact": {
+          "china": 0,
+          "us": 0,
+          "globalTrade": 0,
+          "logistics": 0,
+          "finance": 0,
+          "energy": 0,
+          "technology": 0
+        },
+        "channels": [
+          {
+            "id": "https://home.treasury.gov/news/press-releases/sb0613/-supply",
+            "name": "SUPPLY_CHAIN",
+            "intensity": 0.45,
+            "description": "供应链与产业传导"
+          }
+        ],
+        "tags": [
+          "us",
+          "FINANCE"
+        ],
+        "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+        "sourceIdentity": "us treasury",
+        "canonicalIntelligence": {
+          "eventId": "evt-1af02610faf9f05a",
+          "status": "SINGLE_SOURCE",
+          "independentSourceCount": 1,
+          "mentionCount": 1,
+          "claimIds": [
+            "clm-f9b7516ad0cb0aa6"
+          ],
+          "spineMatched": true
+        },
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        },
+        "windows": [],
+        "anomalyAnalysis": {
+          "status": "EVENT_TIME_UNKNOWN",
+          "metrics": []
+        }
+      },
+      {
+        "id": "evt-3",
         "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "summary": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "category": "ENERGY",
@@ -788008,7 +787998,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
           "publishedAt": "26-10-27  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788065,9 +788055,9 @@
         }
       },
       {
-        "id": "evt-3",
-        "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
-        "summary": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+        "id": "evt-4",
+        "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
+        "summary": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
         "category": "ENERGY",
         "importance": "HIGH",
         "actor": {
@@ -788082,7 +788072,7 @@
           "provider": "US Energy",
           "url": "https://www.energy.gov/articles/energy-department-closes-19-billion-loan-restart-duane-arnold-nuclear-plant",
           "publishedAt": "20260908T1",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788114,7 +788104,7 @@
           "us",
           "ENERGY"
         ],
-        "dedupeKey": "190|us",
+        "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
         "sourceIdentity": "us energy",
         "canonicalIntelligence": {
           "eventId": null,
@@ -788139,7 +788129,7 @@
         }
       },
       {
-        "id": "evt-4",
+        "id": "evt-5",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "summary": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "category": "FINANCE",
@@ -788157,7 +788147,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
           "publishedAt": "26-09-25  14:02",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788214,83 +788204,6 @@
         }
       },
       {
-        "id": "evt-5",
-        "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-        "summary": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-        "category": "GEOPOLITICS",
-        "importance": "HIGH",
-        "actor": {
-          "type": "REGION",
-          "country": "OTHER",
-          "name": "global"
-        },
-        "affectedCountries": [
-          "CN",
-          "US"
-        ],
-        "source": {
-          "provider": "UN News",
-          "url": "https://news.un.org/en/story/2026/09/1168386",
-          "publishedAt": "2026-11-28 13:30 UTC",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-          "credibility": 0.75,
-          "tier": "KNOWN_MEDIA",
-          "ageDays": null,
-          "freshness": "UNKNOWN",
-          "lifecycle": "UNVERIFIED_TIME",
-          "evidenceWeight": 0.75,
-          "corroborationBonus": 0.0
-        },
-        "status": "CONFIRMED",
-        "triggerRole": "CATALYST",
-        "impact": {
-          "china": 0,
-          "us": 0,
-          "globalTrade": 0,
-          "logistics": 0,
-          "finance": 0,
-          "energy": 0,
-          "technology": 0
-        },
-        "channels": [
-          {
-            "id": "https://news.un.org/en/story/2026/09/1168386-supply",
-            "name": "SUPPLY_CHAIN",
-            "intensity": 0.45,
-            "description": "供应链与产业传导"
-          }
-        ],
-        "tags": [
-          "global",
-          "GEOPOLITICS"
-        ],
-        "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
-        "sourceIdentity": "un news",
-        "canonicalIntelligence": {
-          "eventId": "evt-2c6979b07ef53299",
-          "status": "SINGLE_SOURCE",
-          "independentSourceCount": 1,
-          "mentionCount": 1,
-          "claimIds": [
-            "clm-a5cb3394a668ebef"
-          ],
-          "spineMatched": true
-        },
-        "corroboration": {
-          "independentSourceCount": 1,
-          "reportCount": 1,
-          "tierCount": 1,
-          "sources": [
-            "UN News"
-          ]
-        },
-        "windows": [],
-        "anomalyAnalysis": {
-          "status": "EVENT_TIME_UNKNOWN",
-          "metrics": []
-        }
-      },
-      {
         "id": "evt-6",
         "title": "Supporting Children's Health Using Nuclear Techniques",
         "summary": "Supporting Children's Health Using Nuclear Techniques",
@@ -788309,7 +788222,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/supporting-childrens-health-using-nuclear-techniques",
           "publishedAt": "26-11-23  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788384,7 +788297,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/how-nuclear-technology-is-helping-cities-become-more-sustainable",
           "publishedAt": "26-10-30  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788459,7 +788372,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-led-team-samples-alps-treated-water-at-fukushima-daiichi-nuclear-power-station-under-additional-measures",
           "publishedAt": "26-10-07  07:57",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788534,7 +788447,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/turkiye-protects-its-citrus-harvests-with-nuclear-science",
           "publishedAt": "26-09-25  08:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788609,7 +788522,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/adequate-uranium-resources-available-but-sustained-investment-essential-to-support-global-nuclear-capacity-growth",
           "publishedAt": "26-09-14  08:34",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -788667,34 +788580,33 @@
       },
       {
         "id": "evt-11",
-        "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
-        "summary": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
-        "category": "国家安全",
+        "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "summary": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "category": "FINANCE",
         "importance": "HIGH",
         "actor": {
-          "type": "REGION",
-          "country": "OTHER",
-          "name": "global"
+          "type": "COUNTRY",
+          "country": "US",
+          "name": "us"
         },
         "affectedCountries": [
-          "CN",
           "US"
         ],
         "source": {
-          "provider": "IAEA",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-united-republic-of-tanzania-finds-commitment-to-strengthening-nuclear-security",
-          "publishedAt": "26-11-18  08:34",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-          "credibility": 0.75,
-          "tier": "KNOWN_MEDIA",
+          "provider": "US Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0617/",
+          "publishedAt": "2026-11-28 21:14 UTC",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+          "credibility": 0.95,
+          "tier": "PRIMARY",
           "ageDays": null,
           "freshness": "UNKNOWN",
           "lifecycle": "UNVERIFIED_TIME",
-          "evidenceWeight": 0.75,
+          "evidenceWeight": 0.95,
           "corroborationBonus": 0.0
         },
         "status": "CONFIRMED",
-        "triggerRole": "CATALYST",
+        "triggerRole": "BACKGROUND",
         "impact": {
           "china": 0,
           "us": 0,
@@ -788706,32 +788618,34 @@
         },
         "channels": [
           {
-            "id": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-united-republic-of-tanzania-finds-commitment-to-strengthening-nuclear-security-supply",
+            "id": "https://home.treasury.gov/news/press-releases/sb0617/-supply",
             "name": "SUPPLY_CHAIN",
             "intensity": 0.45,
             "description": "供应链与产业传导"
           }
         ],
         "tags": [
-          "global",
-          "国家安全"
+          "us",
+          "FINANCE"
         ],
-        "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
-        "sourceIdentity": "iaea",
+        "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+        "sourceIdentity": "us treasury",
         "canonicalIntelligence": {
-          "eventId": null,
-          "status": "UNREGISTERED",
-          "independentSourceCount": 0,
-          "mentionCount": 0,
-          "claimIds": [],
-          "spineMatched": false
+          "eventId": "evt-f521446fa40d52a7",
+          "status": "SINGLE_SOURCE",
+          "independentSourceCount": 1,
+          "mentionCount": 1,
+          "claimIds": [
+            "clm-bfeaf410d59dcf0f"
+          ],
+          "spineMatched": true
         },
         "corroboration": {
           "independentSourceCount": 1,
           "reportCount": 1,
           "tierCount": 1,
           "sources": [
-            "IAEA"
+            "US Treasury"
           ]
         },
         "windows": [],
@@ -788742,34 +788656,33 @@
       },
       {
         "id": "evt-12",
-        "title": "IAEA at COP31: Nuclear for Energy Security",
-        "summary": "IAEA at COP31: Nuclear for Energy Security",
+        "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+        "summary": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
         "category": "国家安全",
         "importance": "HIGH",
         "actor": {
-          "type": "REGION",
-          "country": "OTHER",
-          "name": "global"
+          "type": "COUNTRY",
+          "country": "US",
+          "name": "us"
         },
         "affectedCountries": [
-          "CN",
           "US"
         ],
         "source": {
-          "provider": "IAEA",
-          "url": "http://www.iaea.org/newscenter/news/iaea-at-cop31-nuclear-for-energy-security",
-          "publishedAt": "26-11-10  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-          "credibility": 0.75,
-          "tier": "KNOWN_MEDIA",
+          "provider": "US Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0611/",
+          "publishedAt": "2026-11-28 21:14 UTC",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+          "credibility": 0.95,
+          "tier": "PRIMARY",
           "ageDays": null,
           "freshness": "UNKNOWN",
           "lifecycle": "UNVERIFIED_TIME",
-          "evidenceWeight": 0.75,
+          "evidenceWeight": 0.95,
           "corroborationBonus": 0.0
         },
         "status": "CONFIRMED",
-        "triggerRole": "CATALYST",
+        "triggerRole": "BACKGROUND",
         "impact": {
           "china": 0,
           "us": 0,
@@ -788781,32 +788694,34 @@
         },
         "channels": [
           {
-            "id": "http://www.iaea.org/newscenter/news/iaea-at-cop31-nuclear-for-energy-security-supply",
+            "id": "https://home.treasury.gov/news/press-releases/sb0611/-supply",
             "name": "SUPPLY_CHAIN",
             "intensity": 0.45,
             "description": "供应链与产业传导"
           }
         ],
         "tags": [
-          "global",
+          "us",
           "国家安全"
         ],
-        "dedupeKey": "iaeaatcop31:nuclearforenergysecurity|global",
-        "sourceIdentity": "iaea",
+        "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+        "sourceIdentity": "us treasury",
         "canonicalIntelligence": {
-          "eventId": null,
-          "status": "UNREGISTERED",
-          "independentSourceCount": 0,
-          "mentionCount": 0,
-          "claimIds": [],
-          "spineMatched": false
+          "eventId": "evt-0866c2c95d476da8",
+          "status": "SINGLE_SOURCE",
+          "independentSourceCount": 1,
+          "mentionCount": 1,
+          "claimIds": [
+            "clm-88ef9b12044073ee"
+          ],
+          "spineMatched": true
         },
         "corroboration": {
           "independentSourceCount": 1,
           "reportCount": 1,
           "tierCount": 1,
           "sources": [
-            "IAEA"
+            "US Treasury"
           ]
         },
         "windows": [],
@@ -788981,7 +788896,7 @@
     "calibrationAudit": [],
     "transmissionValidation": {
       "marketObservationCount": 15,
-      "eventObservationCount": 13,
+      "eventObservationCount": 16,
       "status": "OBSERVATIONAL",
       "rule": "市场指标与事件同期变化只能作为伴随验证信号；缺少连续、可识别的实体数据时不做因果归因。",
       "observations": [
@@ -788990,7 +788905,7 @@
           "marketSignals": [
             {
               "name": "USD/CNY",
-              "change_pct": -0.15,
+              "change_pct": -0.29,
               "observationStatus": "DATA_PRESENT"
             },
             {
@@ -789020,7 +788935,7 @@
           "marketSignals": [
             {
               "name": "USD/CNY",
-              "change_pct": -0.15,
+              "change_pct": -0.29,
               "observationStatus": "DATA_PRESENT"
             },
             {
@@ -789050,7 +788965,7 @@
           "marketSignals": [
             {
               "name": "USD/CNY",
-              "change_pct": -0.15,
+              "change_pct": -0.29,
               "observationStatus": "DATA_PRESENT"
             },
             {
@@ -789080,7 +788995,7 @@
   },
   "scenarioHistory": {
     "baseline": "COMPARISON",
-    "previousGeneratedAt": "2026-11-28T14:08:32.214352+00:00",
+    "previousGeneratedAt": "2026-11-28T19:08:16.849549+00:00",
     "changes": [
       {
         "id": "scenario-a",
@@ -789092,7 +789007,16 @@
         "delta": 0.0,
         "explanation": {
           "scoreDelta": 0.0,
-          "components": [],
+          "components": [
+            {
+              "type": "TRIGGER_EVIDENCE_CHANGE",
+              "direction": "MIXED",
+              "magnitude": 1,
+              "items": [
+                "确认事件数量=12.6"
+              ]
+            }
+          ],
           "interpretation": "变化解释基于相邻运行的可观察证据差异，不表示因果关系或发生概率。"
         }
       },
@@ -789106,7 +789030,25 @@
         "delta": 0.0,
         "explanation": {
           "scoreDelta": 0.0,
-          "components": [],
+          "components": [
+            {
+              "type": "EVIDENCE_REMOVED",
+              "direction": "DOWN",
+              "magnitude": 1,
+              "items": [
+                "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders"
+              ]
+            },
+            {
+              "type": "TRIGGER_EVIDENCE_CHANGE",
+              "direction": "MIXED",
+              "magnitude": 1,
+              "items": [
+                "已有确认事件=12.6",
+                "需要额外的官方缓和/豁免证据"
+              ]
+            }
+          ],
           "interpretation": "变化解释基于相邻运行的可观察证据差异，不表示因果关系或发生概率。"
         }
       },
@@ -789120,13 +789062,213 @@
         "delta": 0.0,
         "explanation": {
           "scoreDelta": 0.0,
-          "components": [],
+          "components": [
+            {
+              "type": "NEW_EVIDENCE",
+              "direction": "UP",
+              "magnitude": 1,
+              "items": [
+                "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens"
+              ]
+            },
+            {
+              "type": "EVIDENCE_REMOVED",
+              "direction": "DOWN",
+              "magnitude": 2,
+              "items": [
+                "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
+                "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development"
+              ]
+            },
+            {
+              "type": "TRIGGER_EVIDENCE_CHANGE",
+              "direction": "MIXED",
+              "magnitude": 1,
+              "items": [
+                "第三方事件=0",
+                "物流/能源/地缘信号=5.25"
+              ]
+            }
+          ],
           "interpretation": "变化解释基于相邻运行的可观察证据差异，不表示因果关系或发生概率。"
         }
       }
     ],
-    "newEvidence": [],
-    "staleOrRemovedEvidence": [],
+    "newEvidence": [
+      {
+        "id": "evt-1",
+        "title": "President Trump Was Right: America Controls the Strait of Hormuz",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "presidenttrumpwasright:americacontrolsthestraitofhormuz|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "White House"
+          ]
+        }
+      },
+      {
+        "id": "evt-2",
+        "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "PRIMARY",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "treasurylaunchesunprecedentedcampaignagainstiranianregimeoneconomicdday|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        }
+      },
+      {
+        "id": "evt-4",
+        "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
+        "publishedAt": "20260908T1",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "energydepartmentcloses19billionloantorestartduanearnoldnuclearplant|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Energy"
+          ]
+        }
+      },
+      {
+        "id": "evt-11",
+        "title": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "PRIMARY",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "iransaccesstouaebankstargetedunderoperationeconomicoutcast|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        }
+      },
+      {
+        "id": "evt-12",
+        "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+        "publishedAt": "2026-11-28 21:14 UTC",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "PRIMARY",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "treasuryincreasessanctionsonhizballahandtargetsnetworksmugglingmillionsincashforhizballah|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.95,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Treasury"
+          ]
+        }
+      },
+      {
+        "id": "evt-16",
+        "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
+        "publishedAt": "26-10-13  23:00",
+        "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "IAEA"
+          ]
+        }
+      }
+    ],
+    "staleOrRemovedEvidence": [
+      {
+        "id": "evt-1",
+        "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
+        "publishedAt": "2026-11-28 13:30 UTC",
+        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "White House"
+          ]
+        }
+      },
+      {
+        "id": "evt-3",
+        "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+        "publishedAt": "20260908T1",
+        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "190|us",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "US Energy"
+          ]
+        }
+      },
+      {
+        "id": "evt-5",
+        "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
+        "publishedAt": "2026-11-28 13:30 UTC",
+        "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+        "tier": "KNOWN_MEDIA",
+        "freshness": "UNKNOWN",
+        "dedupeKey": "nowhereissafe:unexpertsdetailukrainewarstollandrussiasreachbeyonditsborders|global",
+        "lifecycle": "UNVERIFIED_TIME",
+        "evidenceWeight": 0.75,
+        "corroboration": {
+          "independentSourceCount": 1,
+          "reportCount": 1,
+          "tierCount": 1,
+          "sources": [
+            "UN News"
+          ]
+        }
+      }
+    ],
     "corroboratedEvidence": [],
     "lifecycleChanges": []
   },
@@ -789141,8 +789283,8 @@
         {
           "kind": "MARKET",
           "name": "USD/CNY",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "source": "dashboard",
           "observationStatus": "DATA_PRESENT",
           "observedAt": "2026-11-28",
@@ -789294,7 +789436,7 @@
       "activationState": "ELEVATED",
       "triggerScore": 1.0,
       "triggerEvidence": [
-        "确认事件数量=9.75"
+        "确认事件数量=12.6"
       ],
       "counterSignals": [
         "若出现明确豁免、延期或执行强度下降，应降低该路径权重"
@@ -790490,7 +790632,7 @@
       "dynamicResponseTree": {
         "version": "dynamic-response-v4",
         "rootScenarioId": "scenario-a",
-        "generatedAt": "2026-11-28T19:08:16.383472+00:00",
+        "generatedAt": "2026-11-28T22:21:51.842913+00:00",
         "rounds": [
           {
             "round": 1,
@@ -795600,7 +795742,7 @@
             ]
           }
         ],
-        "eventCount": 13,
+        "eventCount": 16,
         "previousTreeVersion": null,
         "stateModel": {
           "statuses": [
@@ -795626,22 +795768,6 @@
       "evidenceDrivers": [
         {
           "kind": "EVENT",
-          "id": "evt-5",
-          "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-          "source": "UN News",
-          "url": "https://news.un.org/en/story/2026/09/1168386",
-          "role": "CATALYST",
-          "category": "GEOPOLITICS",
-          "publishedAt": "2026-11-28 13:30 UTC",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-          "tier": "KNOWN_MEDIA",
-          "freshness": "UNKNOWN",
-          "credibility": 0.75,
-          "lifecycle": "UNVERIFIED_TIME",
-          "evidenceWeight": 0.75
-        },
-        {
-          "kind": "EVENT",
           "id": "evt-6",
           "title": "Supporting Children's Health Using Nuclear Techniques",
           "source": "IAEA",
@@ -795649,7 +795775,7 @@
           "role": "CATALYST",
           "category": "GEOPOLITICS",
           "publishedAt": "26-11-23  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -795659,8 +795785,8 @@
         {
           "kind": "MARKET",
           "name": "USD/CNY",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "source": "dashboard",
           "observationStatus": "DATA_PRESENT",
           "observedAt": "2026-11-28",
@@ -795812,7 +795938,7 @@
       "activationState": "ELEVATED",
       "triggerScore": 1.0,
       "triggerEvidence": [
-        "已有确认事件=9.75",
+        "已有确认事件=12.6",
         "需要额外的官方缓和/豁免证据"
       ],
       "counterSignals": [
@@ -797009,7 +797135,7 @@
       "dynamicResponseTree": {
         "version": "dynamic-response-v4",
         "rootScenarioId": "scenario-b",
-        "generatedAt": "2026-11-28T19:08:16.396596+00:00",
+        "generatedAt": "2026-11-28T22:21:51.853103+00:00",
         "rounds": [
           {
             "round": 1,
@@ -802119,7 +802245,7 @@
             ]
           }
         ],
-        "eventCount": 13,
+        "eventCount": 16,
         "previousTreeVersion": null,
         "stateModel": {
           "statuses": [
@@ -802145,30 +802271,14 @@
       "evidenceDrivers": [
         {
           "kind": "EVENT",
-          "id": "evt-2",
+          "id": "evt-3",
           "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
           "source": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
           "role": "CATALYST",
           "category": "ENERGY",
           "publishedAt": "26-10-27  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
-          "tier": "KNOWN_MEDIA",
-          "freshness": "UNKNOWN",
-          "credibility": 0.75,
-          "lifecycle": "UNVERIFIED_TIME",
-          "evidenceWeight": 0.75
-        },
-        {
-          "kind": "EVENT",
-          "id": "evt-4",
-          "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
-          "source": "IAEA",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
-          "role": "CATALYST",
-          "category": "FINANCE",
-          "publishedAt": "26-09-25  14:02",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -802178,13 +802288,13 @@
         {
           "kind": "EVENT",
           "id": "evt-5",
-          "title": "‘Nowhere is safe’: UN experts detail Ukraine war’s toll and Russia’s reach beyond its borders",
-          "source": "UN News",
-          "url": "https://news.un.org/en/story/2026/09/1168386",
+          "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
+          "source": "IAEA",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
           "role": "CATALYST",
-          "category": "GEOPOLITICS",
-          "publishedAt": "2026-11-28 13:30 UTC",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "category": "FINANCE",
+          "publishedAt": "26-09-25  14:02",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -802200,7 +802310,7 @@
           "role": "CATALYST",
           "category": "GEOPOLITICS",
           "publishedAt": "26-11-23  09:00",
-          "fetchedAt": "2026-11-28T19:08:16.342962+00:00",
+          "fetchedAt": "2026-11-28T22:21:51.815775+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -802210,8 +802320,8 @@
         {
           "kind": "MARKET",
           "name": "USD/CNY",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "source": "dashboard",
           "observationStatus": "DATA_PRESENT",
           "observedAt": "2026-11-28",
@@ -802364,7 +802474,7 @@
       "triggerScore": 1.0,
       "triggerEvidence": [
         "第三方事件=0",
-        "物流/能源/地缘信号=6.0"
+        "物流/能源/地缘信号=5.25"
       ],
       "counterSignals": [
         "若主要冲击完全停留在中美双边渠道，应降低该路径权重"
@@ -803560,7 +803670,7 @@
       "dynamicResponseTree": {
         "version": "dynamic-response-v4",
         "rootScenarioId": "scenario-c",
-        "generatedAt": "2026-11-28T19:08:16.409712+00:00",
+        "generatedAt": "2026-11-28T22:21:51.863145+00:00",
         "rounds": [
           {
             "round": 1,
@@ -808670,7 +808780,7 @@
             ]
           }
         ],
-        "eventCount": 13,
+        "eventCount": 16,
         "previousTreeVersion": null,
         "stateModel": {
           "statuses": [
