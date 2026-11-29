@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 03:31 UTC",
+  "updated": "2026-11-29 11:59 UTC",
   "market": [
     {
       "symbol": "CNY=X",
@@ -66,15 +66,15 @@
     },
     {
       "symbol": "BZ=F",
-      "value": 95.44,
-      "change_pct": 0.88,
+      "value": 90.84,
+      "change_pct": -3.98,
       "time": "2026-11-27",
       "name": "布伦特原油"
     },
     {
       "symbol": "GC=F",
-      "value": 3639.6001,
-      "change_pct": 2.94,
+      "value": 3668.5,
+      "change_pct": 3.75,
       "time": "2026-11-27",
       "name": "黄金"
     },
@@ -588,7 +588,7 @@
         "weekly_rank": 3
       }
     ],
-    "asof": "2026-11-29 03:31 UTC"
+    "asof": "2026-11-29 11:59 UTC"
   },
   "globalization_temperature": {
     "score": 100,
@@ -599,15 +599,15 @@
     "china": [
       [
         "全球政策",
-        405
+        401
       ],
       [
         "中美博弈",
-        299
+        311
       ],
       [
         "科技 / AI",
-        75
+        76
       ],
       [
         "外交",
@@ -615,59 +615,59 @@
       ],
       [
         "国家安全",
-        37
+        40
       ],
       [
         "贸易 / 供应链",
-        28
+        30
       ]
     ],
     "us": [
       [
         "全球政策",
-        592
+        576
       ],
       [
         "中美博弈",
-        388
+        377
       ],
       [
         "科技 / AI",
-        134
+        133
       ],
       [
         "金融",
-        66
+        63
       ],
       [
         "贸易 / 供应链",
-        60
+        58
       ],
       [
         "能源 / 资源",
-        46
+        45
       ]
     ],
     "global": [
       [
         "全球政策",
-        4086
+        4080
       ],
       [
         "中美博弈",
-        2540
+        2550
       ],
       [
         "科技 / AI",
-        1154
+        1159
       ],
       [
         "贸易 / 供应链",
-        474
+        478
       ],
       [
         "政治",
-        372
+        376
       ],
       [
         "内政",
@@ -686,7 +686,7 @@
     },
     {
       "keyword": "人工智能",
-      "count": 3002
+      "count": 3009
     },
     {
       "keyword": "产业升级",
@@ -694,7 +694,7 @@
     },
     {
       "keyword": "开放",
-      "count": 238
+      "count": 240
     },
     {
       "keyword": "安全",
@@ -702,7 +702,7 @@
     },
     {
       "keyword": "贸易",
-      "count": 722
+      "count": 725
     }
   ],
   "policy_source_matrix": [
@@ -781,19 +781,19 @@
   "policy_comparison": [
     {
       "side": "中国",
-      "total": 988,
+      "total": 1007,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 405
+          "count": 401
         },
         {
           "name": "中美博弈",
-          "count": 299
+          "count": 311
         },
         {
           "name": "科技 / AI",
-          "count": 75
+          "count": 76
         },
         {
           "name": "外交",
@@ -801,42 +801,42 @@
         },
         {
           "name": "国家安全",
-          "count": 37
+          "count": 40
         },
         {
           "name": "贸易 / 供应链",
-          "count": 28
+          "count": 30
         }
       ],
-      "risk_high": 69
+      "risk_high": 70
     },
     {
       "side": "美国",
-      "total": 1396,
+      "total": 1359,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 592
+          "count": 576
         },
         {
           "name": "中美博弈",
-          "count": 388
+          "count": 377
         },
         {
           "name": "科技 / AI",
-          "count": 134
+          "count": 133
         },
         {
           "name": "金融",
-          "count": 66
+          "count": 63
         },
         {
           "name": "贸易 / 供应链",
-          "count": 60
+          "count": 58
         },
         {
           "name": "能源 / 资源",
-          "count": 46
+          "count": 45
         }
       ],
       "risk_high": 113
@@ -978,8 +978,8 @@
   "focus_method": "重要度排序：风险 + 战略领域 + 政策行动 + 潜在产业/市场影响 + 来源层级/交叉验证；不是简单按最新时间排序。",
   "importance_method": "系统启发式重要度，不替代人工分析；S/A/B/C分别代表高优先级、重要、值得跟踪、常规。",
   "collection_status": "success",
-  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 247 条；13类覆盖=13/13；中国/美国/全球=988/1396/9616；历史库按月归档，支持7/30/180日分析。",
-  "collection_time_utc": "2026-11-29 03:31 UTC",
+  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 285 条；13类覆盖=13/13；中国/美国/全球=1007/1359/9634；历史库按月归档，支持7/30/180日分析。",
+  "collection_time_utc": "2026-11-29 11:59 UTC",
   "source_health": {
     "OfficialPage:White House": {
       "method": "direct_first_party_html",
@@ -1129,7 +1129,7 @@
     "Search:china:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 33
+      "count": 60
     },
     "Search:us:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
@@ -1139,7 +1139,7 @@
     "Search:global:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 60
+      "count": 45
     },
     "Search:china:zh-CN": {
       "method": "GoogleNews/Bing RSS fallback",
@@ -1159,7 +1159,7 @@
     "MediaFeed:BBC World": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 26
+      "count": 21
     },
     "MediaFeed:DW World": {
       "method": "public_media_rss",
