@@ -15,8 +15,8 @@
       "market": [
         {
           "symbol": "CNY=X",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "time": "2026-11-29",
           "name": "USD/CNY"
         },
@@ -133,7 +133,7 @@
     {
       "id": "public",
       "name": "民众体感",
-      "signal": "公开讨论代理信号：就业/收入 2、住房 0、物价 2、消费 16",
+      "signal": "公开讨论代理信号：就业/收入 8、住房 0、物价 9、消费 18",
       "evidence": "social_signals",
       "caveat": "仅代表公开讨论发现，不代表总体民意或民调"
     },
@@ -204,7 +204,7 @@
       "risk": "极高",
       "source": "White House",
       "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-was-right-america-controls-the-strait-of-hormuz/",
-      "time": "2026-11-29 10:55 UTC"
+      "time": "2026-11-29 19:07 UTC"
     },
     {
       "title": "财政部在经济诺曼底登陆日发起针对伊朗政权的史无前例的行动",
@@ -213,7 +213,7 @@
       "risk": "极高",
       "source": "US Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0613/",
-      "time": "2026-11-29 10:55 UTC"
+      "time": "2026-11-29 19:07 UTC"
     },
     {
       "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
@@ -321,7 +321,7 @@
       "risk": "高",
       "source": "US Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0617/",
-      "time": "2026-11-29 10:55 UTC"
+      "time": "2026-11-29 19:07 UTC"
     },
     {
       "title": "财政部加大对真主党的制裁力度，并打击为真主党走私数百万现金的网络",
@@ -330,7 +330,7 @@
       "risk": "高",
       "source": "US Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0611/",
-      "time": "2026-11-29 10:55 UTC"
+      "time": "2026-11-29 19:07 UTC"
     }
   ],
   "governance": {
@@ -579,7 +579,7 @@
     "unknown": "尚无足够公开证据验证的部分"
   },
   "social": {
-    "updated": "2026-11-29T11:59:24.395009+00:00",
+    "updated": "2026-11-29T20:11:57.694266+00:00",
     "method": "public discussion discovery proxy via indexed public RSS; not representative survey data",
     "items": [
       {
@@ -602,13 +602,6 @@
         "source": "Google News discussion proxy",
         "region": "china",
         "time": "Mon, 02 Feb 2026 08:00:00 GMT"
-      },
-      {
-        "title": "温天：中国民间为何执意送别高善文——一个经济学家的哀荣照出良知价值 - 早晨报",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IcTNTeTVzUzE5TzVBNzUzTmhSNEU0MjFuSnM0UEx1bXpLQ3YxaEV0S3VNc2tWbFZIeHpyRTZMMGFRTWEzbklUZ2ZEeVFNb01WbEtzNG9OYjBWaE01VnNVeTN6UXhUZUcxNGNB?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Sat, 11 Jul 2026 07:00:00 GMT"
       },
       {
         "title": "从假期消费看内需潜力（每周经济评论） - 人民网观点",
@@ -639,13 +632,6 @@
         "time": "Fri, 19 Dec 2025 08:00:00 GMT"
       },
       {
-        "title": "投资低迷加剧，中国经济进入更保守时代 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5emZjWklvZHJhVTJ5dTVWTm45RjRRM3NJRnBmRnJGOTd2dG5RSXpfVkZYejNjX1pDQldlN0c3UTVDNGF4aXZiRkdFQlo5YnNjRTZ2ZTFqSU1WREE5bFdIOW04UWdIaW44elpXaFRfX0JSSzZy?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Mon, 15 Dec 2025 08:00:00 GMT"
-      },
-      {
         "title": "国家统计局新闻发言人就2025年8月份国民经济运行情况答记者问 - 国家统计局",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhcDlsamFVeU8zaWVtNjFfOUxEdjR6ajhYTlJ1cm1rcm9zajVpQ1E0N3h1bWNtMk9lMk9NRjMzSi1lUmFrOWFSNjg0NjlTaWFnTFBHQnZrU2VaaFJ5M0JaS2YwTGFOb0dybXpQY2phZw?oc=5",
         "source": "Google News discussion proxy",
@@ -653,11 +639,11 @@
         "time": "Mon, 15 Sep 2025 07:00:00 GMT"
       },
       {
-        "title": "卖水，在中国为何是一门致富的好生意 - RFI",
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSDlHbHNPN0s2cVliM0dwbDVlZ291R011cG40a2xpb1Rsb0JibnJNdEtMRFVHdmNxRlg2eHFkbWttdXpEQkVDRGZ5Zi1xenRKR1c2enROMmNFT01xRW9uWXZpRGhsekZTOWgtaUp3ODRUcENYUG9rckdsMzBRa3UzS0RRclhKb1ZwTHRRZ05GSnNCejZJbVZuMUdESUhHQ2dxUW5pdXIxcmszd0NVdV95bjE4LUhKN1dlVjljVUlfNWVsLWFfYlE4cmdsbWdCTXB6MlhlQlF3SXpGT1R2RUZBeUgwdzdUOG9hcy12cjdaYl9rSzM5dVFXQkVvTGdVRkJxLTZuQ21lRXduakVvbVJaenItY0U0dGpIbHRyNjlGdw?oc=5",
+        "title": "投资低迷加剧，中国经济进入更保守时代 - 纽约时报中文网",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5emZjWklvZHJhVTJ5dTVWTm45RjRRM3NJRnBmRnJGOTd2dG5RSXpfVkZYejNjX1pDQldlN0c3UTVDNGF4aXZiRkdFQlo5YnNjRTZ2ZTFqSU1WREE5bFdIOW04UWdIaW44elpXaFRfX0JSSzZy?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Sun, 15 Mar 2026 07:00:00 GMT"
+        "time": "Mon, 15 Dec 2025 08:00:00 GMT"
       },
       {
         "title": "德语媒体：中国迟迟不愿向消费主导型经济转型 - DW.com",
@@ -744,13 +730,6 @@
         "time": "Wed, 11 Dec 2024 08:00:00 GMT"
       },
       {
-        "title": "恐惧、焦虑与羞耻：那些深陷借贷泥潭的中国人 - 纽约时报中文网",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kYTdFdGc1eWNHNzJpSm5GeDZSbTM0Sk1MLW5NOGxiOHVaSmNGVTA2alFrbUtxWnZscFVwUzdfU1ZHeExOcTdHQk5BaWxHZmpyZFQ4RWpjQUZCWFlBQTdacWtEMUJIaUo4SXZsekV3?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "china",
-        "time": "Wed, 06 Aug 2025 07:00:00 GMT"
-      },
-      {
         "title": "中日外交风波：“台湾有事，就是日本有事” 高市早苗发言为何触碰北京敏感神经 - BBC",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UdF9OVDNqNEdwakI3SzZ1YTVVUndEcjlNRHhUOEhEbldJampXcElDb3hlSmJDMTB4YUNjRzBOclB0XzU0dzJPY3EzcVEtMUJvME9hb1NpS3o4NFJ4ejFja0w5RHhVd9IBa0FVX3lxTE9kUDB0TF81SU5ELVFvMk5kdVBtUVZFMjdiRWdJMXAxczFDU0hxX2VZV2UtSF90NzNDVEFPT3ZvS01WUXdoNENLcTBhMFF3NUc5ci1HZERNX0JBUGRzSWFyLXJNcmNhOVZJbWlZ?oc=5",
         "source": "Google News discussion proxy",
@@ -772,11 +751,25 @@
         "time": "Fri, 14 Nov 2025 08:00:00 GMT"
       },
       {
+        "title": "“八年贸易战”后特朗普再访华：打破旧平衡，还是重构新底线？ - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82V0gteHNHS24tQTJidXBlZWZtcEhuc1QxYXRqa3kyU2pONmw2SlNrQkViZEhNeXdLcUhWaVN6R2EtODN5WGpfSUpDc1hLZGMtOFRka1dQbnRCemV0M0hJTnNBQ0hTQdIBa0FVX3lxTFBBVUR4UlZYMlVQSGtSbEFqMGZ4QlAxVTNGTzBKOERfbTVDeHdnTFNPeks5SDY3U2R2ZXRBbmxzdGdqaFhLVGJJZExlYUdLX1hnM01wRmJCakg0dDRoZDl6aFg1VFcwclNwdnM4?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Tue, 12 May 2026 07:00:00 GMT"
+      },
+      {
         "title": "中国暂停公布青年失业率 - 纽约时报中文网",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtbzh5SlREcVJBbllHQTFNVUtXR0p4ZkhGSFdWd0J4RThTZFFEOFhXVWVKRXZxRktuVVNTWkZuUEQ5LTF3NjhTem81T0NPYTRRVE9Ob1c2bzc2OU9uQnJDb3cyME5KbWNtclFUMXgyYUpDcHBr?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
         "time": "Tue, 15 Aug 2023 07:00:00 GMT"
+      },
+      {
+        "title": "特朗普关税：不断变化的政策让美国购物者无所适从 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lZVVRU1lPNGgxX3ZJak1wTldoYjQ0NUxUaDM1OHZsOUVCX1ZlTkdrRU42ZkVseXlWbExrMy1JWEEtV2l3TTBMbVltZk04Q0NXOGRDOTg2ZWRvYXdIZmVlbWx5QkJiUdIBa0FVX3lxTE1aSWdaTlZWZE9vRWJpU1YwX2JvMGkxbTVuUGpldkl2YWFWQk80dmt0cDZvZEpBcGpocWZFRno0NFhwQWNEZHRVRTdzMXY4dHJXTE9ZOXhoZXkyUnZwaXY4MWU2WVZHX0R4dko4?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Sun, 13 Apr 2025 07:00:00 GMT"
       },
       {
         "title": "中央纪委国家监委驻司法部纪检监察组 - 中华人民共和国司法部",
@@ -800,6 +793,13 @@
         "time": "Wed, 12 Jul 2023 07:00:00 GMT"
       },
       {
+        "title": "中美开启贸易谈判，对比七年前的三大不同：地点、人选、经济压力 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZeE85WTdkaWo3RW5UMk5oQkNvd2VrTWxCakNDbFRxR28yaHhKamJjOERYYWo3MnRHcmlsRmgwZzR3aUdDYzQzckpqUm9rU0JFMjAtWERDWF9qeXZ6UzloQXZvX0wzUdIBa0FVX3lxTE1HZ2lmRnBpVEVrZlotOG9WUkVkYjZ4VlJHTDdUQnFWcEcxbUFVcDBDUEFrNjc2eS1OdGhqc01Ca2ZaN2NNVGkzOF9KMG1fSFlCNUxQTUJremxnZmdTRXdHYkF0ZjBqQ3dNaExB?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Wed, 07 May 2025 07:00:00 GMT"
+      },
+      {
         "title": "中国为何没有批评特朗普的“大而美”法案 - 纽约时报中文网",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zVVVYSGdkRzRNRXF6WkFZUF9DMG40THpRV2NGQWU0U2U0VnBjTmhoQmNxTUlsU1FtLTctbjNVQjRVdnJOTGNpbGJaWmJUUU9wRWY3UDRmdWs3clpPXzZIVnBHTWlabXhnWnBtMQ?oc=5",
         "source": "Google News discussion proxy",
@@ -807,11 +807,11 @@
         "time": "Mon, 07 Jul 2025 07:00:00 GMT"
       },
       {
-        "title": "小红书被罚：社交媒体热搜榜成为“清朗”对象 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ma21pNGxoY1VGc3ZUVFN2RmZVS3JHLUZUYm1PVnRvN1lHY2lhd3ZvLS1VSXJ4Vk15dFVtZzZhYmNJZ3ZkRnlxaWEzUlI5SWxxUl8xTk4wZlF0ckhveFZHTXNGZENaZ9IBa0FVX3lxTFBmOV83RnZYa2xGLVNESTJ0YUg3aVlwVlppUGpsaVBSdk9oUFNPSWE3S2ItVzBhczlSOVJISWVoVzFjWjNmLXJ2S2FHWFEtTzNZdEJBUjZUYVpqaVEteUdMak5XQ0dJLXIyVnlz?oc=5",
+        "title": "美中贸易战：中国手握哪五张牌? - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFOURCaGJ0Wkk2XzlUSFpjUXhLY21YQ3NHVkJZLVdBRVN2NzZYcmJxUFV5WXJ3VTc1NHB2TS1VV1UxMWlDZ3lxR3J3Wk00eFNsNGtNQmhIcnQ4RHNtcGhBbWM4ZU44d9IBa0FVX3lxTFBPN0JJN0otZVBoa3E3UGNqZldxX0pZV3RpT09ZTnJydE13V2FySVJ1emJRZlpHaDFqM2ZaRTZmX1N5MXhLYml2azE1Q3lhSjdZeFVqNHMtTTA0UXB4RTVnQ280S0RlcGdsZFBR?oc=5",
         "source": "Google News discussion proxy",
         "region": "china",
-        "time": "Fri, 12 Sep 2025 07:00:00 GMT"
+        "time": "Thu, 24 Apr 2025 07:00:00 GMT"
       },
       {
         "title": "专访张杰：2025年中国金融系统面临的内外风险 - 美国之音",
@@ -819,6 +819,13 @@
         "source": "Google News discussion proxy",
         "region": "china",
         "time": "Sat, 15 Feb 2025 08:00:00 GMT"
+      },
+      {
+        "title": "小红书被罚：社交媒体热搜榜成为“清朗”对象 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ma21pNGxoY1VGc3ZUVFN2RmZVS3JHLUZUYm1PVnRvN1lHY2lhd3ZvLS1VSXJ4Vk15dFVtZzZhYmNJZ3ZkRnlxaWEzUlI5SWxxUl8xTk4wZlF0ckhveFZHTXNGZENaZ9IBa0FVX3lxTFBmOV83RnZYa2xGLVNESTJ0YUg3aVlwVlppUGpsaVBSdk9oUFNPSWE3S2ItVzBhczlSOVJISWVoVzFjWjNmLXJ2S2FHWFEtTzNZdEJBUjZUYVpqaVEteUdMak5XQ0dJLXIyVnlz?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Fri, 12 Sep 2025 07:00:00 GMT"
       },
       {
         "title": "禁止躺平：中国多地设立“蜗牛奖”羞辱不作为干部 - 纽约时报中文网",
@@ -833,6 +840,20 @@
         "source": "Google News discussion proxy",
         "region": "china",
         "time": "Thu, 10 Jul 2025 07:00:00 GMT"
+      },
+      {
+        "title": "中国4月百城二手房仍未止跌分析：关税贸易战将加剧房市恶化– 普通话主页 - Radio Free Asia",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFQzQ1R2aFZMUkRxVVdXcWdWeUFHbXEtcGN4WGpXNFVZMmRvazJpTDVneXdBSEJGbTh3b3BpMnM4QlMtT1JCRUFrQ1FyZ0VRR0N2SkpYQVp6cU1icF9OcllVckFHUGxqLVFsUkcwejFqa2FjNFNNdThvMmxTRi00Z3RQMldqQUViZnV1SWRUSmJzSWdzWXUxMUhTWQ?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Fri, 02 May 2025 07:00:00 GMT"
+      },
+      {
+        "title": "卖水，在中国为何是一门致富的好生意 - RFI",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSDlHbHNPN0s2cVliM0dwbDVlZ291R011cG40a2xpb1Rsb0JibnJNdEtMRFVHdmNxRlg2eHFkbWttdXpEQkVDRGZ5Zi1xenRKR1c2enROMmNFT01xRW9uWXZpRGhsekZTOWgtaUp3ODRUcENYUG9rckdsMzBRa3UzS0RRclhKb1ZwTHRRZ05GSnNCejZJbVZuMUdESUhHQ2dxUW5pdXIxcmszd0NVdV95bjE4LUhKN1dlVjljVUlfNWVsLWFfYlE4cmdsbWdCTXB6MlhlQlF3SXpGT1R2RUZBeUgwdzdUOG9hcy12cjdaYl9rSzM5dVFXQkVvTGdVRkJxLTZuQ21lRXduakVvbVJaenItY0U0dGpIbHRyNjlGdw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "china",
+        "time": "Sun, 15 Mar 2026 07:00:00 GMT"
       },
       {
         "title": "中国奢侈品消费预计2026年将下降4% - RFI",
@@ -863,11 +884,11 @@
         "time": "Tue, 24 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "US consumer confidence jumps to highest level in nearly two years - The Korea Times",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTgyN3g1NlFqZE5WUXhDODdoc1gtb0hZZHRKRlNLZE5GYmRNQVlRc2s5cW1fU21kU195Nk92TzlGNEtXbDZzTkgySUgxdVJHdlRUdkNVU056VGlUa2lDRVZnTUd5OHdNdmxUTjk5QzJ3R1lKQlNGcExrOHJVYnpPUjlJMUJuZm5IV0lyVFdGaXg2V2xUd19HSnZSY3l0NjhIOHBsekVrN2NQcWhtNVHSAbMBQVVfeXFMUHNsbUQwQ1lFY2cyMjRqZW5CMF9wTEVfWFQtRnhCVHJ3MGROOUdUQkJVR0h1OWxIUmhRZDhIbDJ2cHFCWjdUNTh3RTVjSnkweC1Ic3BCdC1JX3FWN0E2QVRFUWI3UkZScUdQMkEwaTZxTHQ4NGsycGFrZmR0cnBVaTFoTnczZlhZcEpTbl80dW1CUDE0VDBpakRiOGhpUUtHWUVoQnpsaGx3R3NjU2dQRThPaHM?oc=5",
+        "title": "US consumer confidence jumps to highest level in nearly two years - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlNZMXlsT1hncHloZ0owYU5ZTlZmbFVsTlFtSFRNdGNhTVFia0RMVGVEeE4wbHVYalhxWkl1WkdJNzRGajN4cVN2N2N6YU1Kc3N0dWo3RGVRQXBpel9sSUNFNDVRMDYyeHhHczQ0RkVNbnF5d3pBMTAzTVQ3WjZ1cVFvSWZEcnpSSWR1cDl5MElSNm54ek9UbER6ZE51Q1BTT28tR25Ya3A?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Tue, 24 Nov 2026 17:40:00 GMT"
+        "time": "Tue, 24 Nov 2026 17:25:47 GMT"
       },
       {
         "title": "What’s happening this week in economics? - Deloitte",
@@ -877,13 +898,6 @@
         "time": "Tue, 10 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "US consumer confidence near 12-1/2-year low amid labor market fears - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmRyUTNQbW1FZWNZblJOdF9HaXliVFpXZnhsa2l4X2hISWpxQ3FTeGpyN0M1MWRmNHUwNlVZWTRvaDBabUZ4NU9SSzNiTzdfclhQdUxQOXFWcW00YktzaDNjeUM1RC1yMXlEaVN5RFhIU0tYWkZhVThkTlY4MjRIUXI5dmZXX3YxZnRFS3lnak1uNkdOdjV6Ujd4NHM3SUZkd3YzZXdYbVg?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 29 Sep 2026 07:00:00 GMT"
-      },
-      {
         "title": "Trump’s Numbers, July 2026 Update - FactCheck.org",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CQjlSQVhkLThRNnY4V0Jvd0NnbUZReXlfZG5pQmJ1QUY0bk90bXZUYjJiTkNaVjUxd0tWQ0h4Z1lNNkxhMm16OTJUalZ5alhLWlFndlBud2I3amhJcWdKcWZicUtyNTI0eUVfNVNRVlBqUGpM?oc=5",
         "source": "Google News discussion proxy",
@@ -891,18 +905,39 @@
         "time": "Tue, 28 Jul 2026 07:00:00 GMT"
       },
       {
-        "title": "People Say the Economy Is Horrible, So Why Are They Spending at Record Levels? - Investopedia",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFJaNnFFRWZqcHZNdzF0WHFLRVdsRjk4YW1UMXFmUXRMVVJVZUR3Um1VMXBOR0dPaEJZZG9kZXRSTDQwb2V2ZVhOUDdfckc3VHZvSEJuSWhKa3VVaWxPN3ZVa3dYNnRGckcyMkE4REhYNnNNZUZQcmFab0o4YVZGQl9MWkVNNUd5bTFHdFhlVm1wMmlmaDZ1QXhTWGllN1prbUtVOHRaTlFwZldwVHNEcEZDUk5iYndaSWNnSWxQX0pERTlnRmNiR0lFRGxoQQ?oc=5",
+        "title": "Opinion | The April jobs report looks good -- but there's rot underneath - MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNUltZ0xBZFRxNjJkekc3ZFRoRWIwTVVVZC1DU0pjRjNZa25ieDViNGNKdVhkdllRUDBQQUE0WVNwZnRrMV85MkZmSXJqVmI1WmprcDNTUXNfYzg?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Thu, 07 May 2026 07:00:00 GMT"
+        "time": "Fri, 03 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "Trump's portrayal of 'golden age' is out of sync with how Americans see economy - PBS",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGJTQnVxZVc3NW9wVUZtdmRQRTUyeF9lLVhjMmsxRXJYNkl6RUd3SVhjNFlJTjhlWjg3emk4UHNDOUJMekNEanY0Z05CdW9SbGFaa1ljRU5LUndBeDFJNGtfRHRHMDBLb2ViamM4aHR6VS1SRDVaQjM0X2ZyR1JfekZETGRzSlluanBabVI2VEtBNXlVUFRNdExCT0tRNTk2M0NVaGpuMmtkc1ZDVXJiTTVHamjSAboBQVVfeXFMT3dzTk5YdmFiSXlUR2JXMTNSMTJPTnlhM1Utdl9GYzRkV2tCZzNIYXllN1RiajY3REFXaVNvX2R0SjRRN0I3Ql9SRmRZb0NKLTFmR3AzRkJyVEtNcG5NaGhnNGFzckxOS2NzN1VqVllVYllMRW12RWVMb09VM3RrSjE0aW5jYUwtb0VhNkxBR2VnMzFaOTI3ZWs0Z1Y4VmpWVlh1NjJNRmk5UnJONEFheko0M2VGNTh3bEFR?oc=5",
+        "title": "Trump Adviser Dismisses ‘Silly’ Economic Polls, Points to Cheaper Burger - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjRUbHZDZTNmaUhlVUtONW8tT1MtVGZqTFN6czEzQ0I3dmpRdXNMZG14TEhGaURfN1MzQ1hUd1U1VC1GTXkzYU4tbjhUeUczUlh0ZXVTdUZTNDZKZW5UUG1BRnd0UGtoUFFvcDJ1VE8ydXFOUFVjamVRcGxTeF9WTWlBem0yOWF1T2R6YkNsR2pOZmxrNDVvS1RLTFRud01DTUE?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Wed, 25 Feb 2026 08:00:00 GMT"
+        "time": "Mon, 21 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Trump Says ‘I Love the Inflation’ as Rate Reaches Three-Year High - Time Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZll6U0ZpSm9NU0lPVEtrSVExbWg0NkxlSllianZhMFJxel9XMU5id3hXU0pmY0plaTU4UFdYUDNUYmtqNGF4RVprM3lmZzNFWDllbWJaWmxGMW1HRzVOd2JSNF9nSng1NW56ekhsYmw5amZQWXQxVTJQX1ZYVDFabWF3UG1sNzl1UnE3M2xCdUI?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 11 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "title": "I wrote that Boomers were choking America’s economy. Their responses to me were revealing - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdllLX2pCZS1pOVZtdG0zdE12SktFS2poeEp2QzdZZTljRVdWNGRaMnRpZ21FZkluSU01WDRyX29NOWFtN1dUZkVvU1RydU9jVm8yVDAwNGs2VEtFWjM5NTliaEhBQ3JMS0s1MzV2TmNOdHUtUmRndHJLSXAzUHVNMHdrNnlmaWl0ZXllLWlpR3UzWHJXTVZJN0dn?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Sun, 31 May 2026 07:00:00 GMT"
+      },
+      {
+        "title": "U.S. Employers Cut Jobs in Sign of a Shakier Economy - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NRFoxLUJQbk8yeUUxT1ZBZ20yWGsxd2RLRDRDZ00zOWxDMU10amsyTjJUSnpkWTFrZjV1cTRTRFJINlZrVXZzcWNQSXNVbTRFZ3JWQVhteG85aUI3bVM5RlYtUmp6RUlXSVZOZW9Zb3VwbUdUSmlR?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Mon, 16 Mar 2026 07:00:00 GMT"
       },
       {
         "title": "US consumer confidence improves in February; cloud over labor market remains - Reuters",
@@ -919,53 +954,11 @@
         "time": "Fri, 09 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "Navigating Uncertainty: Inflation, Labor Markets, and the Stance of Monetary Policy - Philadelphia Federal Reserve Bank",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSk52V3A5Y0FhS05YQ3Vlemw1Ym1ITWw4ZXdnZnlWMGI2M3VmTzRXWmhXOTBIekQ4M3daY2puWV8zNzJTLW9JRVd2aGdjeWNpYkJWbEE3em5PM3lUY0VHV1RnNDMtUTlTUzNIMkRUeXNmdVlJclZGMk5uckZiTTU5dml5YWRNOEJZUVlvTndsYmtObzdfY0JXRkxGS3NMVUtlcmc?oc=5",
+        "title": "Fed Chair's Plan Could Reshape Interest Rates This Year - Investopedia",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2FTcy1WRXRLWTlWN0NqazNZVFhmNDlOdXYwZmhfQ1hzdlFLbGNJand0TEdBUHBzaEd1ekFoa0pWSENqY1ptWk1oN09tQlNVV0I5SlllYkRYRm92clFrNzFnMjdSZTdwdGl0RENFTUNhVmt2NlJiVkhYRFRvWEdRaXd6bzZGa21sMHhsemd6WlRQel9NR0ZqMUdVRUQ?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Tue, 19 May 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Inflation worries weigh on US consumer confidence in May - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUi1Na1U1ZzhDQ3pKc2VxQWFNd0dEVFNEZzhRNVJibExrYVJ0YS14QnJHVXRHckczdTdOaHBJcDdUcFBfYlozRkRVeTNQeHdfaXRpcGN1TkJCNVgyTElEQUU4YUI4X2Rpb0RtTklYQTZXWFktR2NBRmgtWmR6YnZQNWduUzFJYTJMaTdYUEtFTktKdnE1V1pUd1l5ZGxtaDRKNmc?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 26 May 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Conference Board: Consumer Confidence Spikes Post-Election - NerdWallet",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjQxbHNVZ1h4V1hHalVHX2NKajBrRE1zUkc2dHBMbFU2M1RMOVJ1Q2NDQVVBOXp5c3gzczBrTkVQSzdqX2hZbTd5UVhqZ0ltYmJWOHJLUlhZT21WTWFkblpVdWoxYW1xS2Q2MG1HZ2JKT0lERGF6STB6LXBnd3pCSE1FX25QZ0JOVDVWaDhlUFV5N2pwSXF6cA?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 24 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "The paradox between the macroeconomy and household sentiment - Brookings",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDlJRFFCMl9rVE9NVDl5T0RfZ3VfcVZqLWpENy1oX1RKV05vdl9IWmJKY0d6TlplTW01dDFRM3B0X3ZHVVlCSzZ4b0prVHRuajRZRDU3Vlp5cFN1ZkpVR1VmZGk1YzMwMHZhQTBaUDhrTjRsRGdORXJzZ1dBdGZHVHlCU0E5UFZYOUZwZGVPQlluUWxjLTRIUllBMkY?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Thu, 24 Oct 2024 07:00:00 GMT"
-      },
-      {
-        "title": "Recent Economic and Financial Developments - Federal Reserve (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03UGNRZnBGUnJOYWw5emJOWlN3Y0JxV0J1SEpwbW5kUXN1VGN5Q2tHZERoRnZRMjRyRERlbEhrWi1pZGxHWkowNHBrMVcyUE8xREVITGtaajRuTV81LTNrUEVzclNiTlJIUE5iV0lLaVpOdHZzMFE?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Mon, 23 Jun 2025 19:52:27 GMT"
-      },
-      {
-        "title": "Global Economics Intelligence executive summary (October 2026) - McKinsey & Company",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmgzTkdja3YzVE1LaEtHbGFYak1oUU9Pei1CR1AwOW4wak5uY3hRQk0wb1o1SWhObGhxTUZDaEZqSUZ0TjdqUS1Ed3hwclZJRi1YV0RLQzZIY3paTzR3R2l0dkp5TkhLYVdXbm5NREhjc0lSazNjRmhJNlc4Y0Z5c2d0MWZ0WWNqNVhWRjFIRUdnWHJvaEYzdmp6NnV3cXd3bjdybm9EVTN4TEgwdUJsVA?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Tue, 24 Nov 2026 00:00:00 GMT"
-      },
-      {
-        "title": "I wrote that Boomers were choking America’s economy. Their responses to me were revealing - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdllLX2pCZS1pOVZtdG0zdE12SktFS2poeEp2QzdZZTljRVdWNGRaMnRpZ21FZkluSU01WDRyX29NOWFtN1dUZkVvU1RydU9jVm8yVDAwNGs2VEtFWjM5NTliaEhBQ3JMS0s1MzV2TmNOdHUtUmRndHJLSXAzUHVNMHdrNnlmaWl0ZXllLWlpR3UzWHJXTVZJN0dn?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "us",
-        "time": "Sun, 31 May 2026 07:00:00 GMT"
+        "time": "Mon, 29 Jun 2026 07:00:00 GMT"
       },
       {
         "title": "Consumer confidence slips as Americans grow wary of high costs and labor market - PBS",
@@ -975,18 +968,186 @@
         "time": "Tue, 25 Nov 2025 08:00:00 GMT"
       },
       {
-        "title": "AI investments keep US economic growth in gear, for now - Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+        "title": "The American consumer is souring: What to watch this week - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYlktTFB6VFVvTGpPZ3YwMkJiZWVaZ19odE9jV2ZJODJ4WlNrc1ZNY3Z5dlhpdWQwR1JBei05Y0FLRmlrYlRPWE13SkNUeWRreHQyc0FsSnJ6a05jaENLUVZBWVhpdjJOZk9yTExDVzNBeDFQMm5NOU5iamppOUs2N1ZaSmJ2THlEcm9walZydEtnbF9adW96MDJvSWJlVzB6aWdrWkY0eXJXZjBuYXlYTDBOZw?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Wed, 30 Sep 2026 07:00:00 GMT"
+        "time": "Mon, 05 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "How Is the Economy Doing Right Now? - NerdWallet",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nRU1VZTZjeXA1TTdRU1g5d1Zha0RvU1phVU1LaGIwVmN6Wk5wTk5WRG5fTHMxZUZCZkdrb0oyVk1DU1VhM05Felp2WXNmbHktdzEwSTNYOTlTWmNtMmYyMjV6RkFTYUYwSVEtRWZn?oc=5",
+        "title": "Inflation worries weigh on US consumer confidence in May - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUi1Na1U1ZzhDQ3pKc2VxQWFNd0dEVFNEZzhRNVJibExrYVJ0YS14QnJHVXRHckczdTdOaHBJcDdUcFBfYlozRkRVeTNQeHdfaXRpcGN1TkJCNVgyTElEQUU4YUI4X2Rpb0RtTklYQTZXWFktR2NBRmgtWmR6YnZQNWduUzFJYTJMaTdYUEtFTktKdnE1V1pUd1l5ZGxtaDRKNmc?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Thu, 23 Oct 2025 20:13:22 GMT"
+        "time": "Tue, 26 May 2026 07:00:00 GMT"
+      },
+      {
+        "title": "‘This Is Something That Traditional Economics Isn’t Prepared to Deal With’ - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG53RWVLeElWcDVOektxODJQcktxNElPcEdEZWp1LUxhSTM2Zi1kckFrcE16Q05rbFFiSmNuNzUtZ3hWU3dXRlhYT0JpNnhlYlVPVVJFb2Z4R0lfZDNBQklZV3FjcUhMU2dfd0JxRmdqbU9kOGJJVVdaUHE4Mk5wV0habzRmZGQxakR6SWd3?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 23 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "After Trump used prime-time speech to deny economic reality, his aides reassured him he did great - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHAzU3Znckl6ZktTUDFidllZSEJuOWJsWklkLWRTYXQ3U3F4Y09xdlVuRk13ckljVS14Xy10VW8yNWtteXRiLUc3OUtVRnlfX0R1U29yYmEwWTNOQzBWTlMzdGlRNWRsZGp1dkkwbl9kejVpbURNQ0dKclJyVXNYRUhiZ2YxOXVlMVV5eXZONS1Dck5Xdjlhbg?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 18 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "Donald Trump Reacts to GDP Report as US Economy Grows Rapidly - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JWE5pRmlsQzdqblFuTldhSHcxU2lCM2tkRnMyUEQ1N2UwUmZTREE0SVdwODc4RHd2WjlBcVU2anlVSF9mSkFIWGs5NmQ1a1AweEdBalItNHlMMThadWdxdzhSZmhlWUsxeHc2a04wUmVUZzJHa3dqMTBfYw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 23 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "Whiplash Economy - Stay-At-Home Macro",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jLUM4VkFzd1BFLUFrV0hlOU5JTF9nNzN5dTRZeHhUN1R0QTRoZ0p4c2d6NEFrVHlXS2lfRFlYR2lxd2pWMnliQXJnR0hKcDlsWTFRZ3U2QXd3R3JtalJyTTR5b1M1Zw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Fri, 17 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Comments on a Freaky Friday - Paul Krugman | Substack",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCU3hGbVNjRUVGOWdiaGFGR0g0aDVJNlRZdXM2V0J2Nm1YRzl3X0VfNkhEeGtwdnNBdW1GcEtjYlByejcxMVpTanFVWXRsUmItb3Q3UkMwc0FyUEpJd1JQNTd6UXdINHpyWGRQWUVLOA?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Sat, 06 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Consumer confidence ticks higher as better vibes on job market take hold - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQmQ4NGliY2dnRFF4V3FYYTR2OHRzdnZpeFBzV0JQUE1kSFBaRHNHQVN4UUZQVHItVkVyQzdLOWVFcm9iOTVMOUJmNUpTYm5mc1dEUDhIQVR2MDVhZlczNzM1TVJSVnV6a2MyUmczQXhWQzBneFpDZ2R1bTVUTzM2RmJNTmVFYTFrM21BaEthUGlXTGpTU2UxajhiakZsOVZLVG9oSFRheUdIb3F1WU9ONUhmWlF4RjQyWWZmOXJKd2tBSjFURl9fcVFkSFhxbmdGcWc?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 28 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Consumer optimism slides to lowest since 2014 as fears escalate over rising prices and jobs - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUVWUUs1WlNQdnZ5RVFXRUpESVZqVDZZSkcxNmRSVTJtZ3ZVZEtPal90OFFhTjZISmJva3FvMTE0NmZVUHRMOEZ0OV93aWNiY3d5SHdBcE44cS1kMnJKOU5TdU9tNGZsU0oxVVRGU3ZzTGZLZ2FlNHVlck1ZQWwyTk9Xd09LWk53X3ROVGFrLWRnMWpGOXcyVGJQcVVmdnhhaEtIUklaWnVxZW0tUEZ3b1ZrVk43QdIBuwFBVV95cUxNRnVxRTM0U0JCVVIxd0xBTW4xb3F6MW4wYXI4ejhiSFdrX1AwblBFak5tNFBKY282Q2dsQmpGOFNfRENsaVhEdWlWMzFMS0hBcktjeDZWdnZTbloyWjNBQ3ZDemVtbVBVbGYtejZXQjlHUnlNeFFOWnlkc0NuNEljdENZWnQwdGZLX25GaF9uRWdmQnd2YWtUNThpb3hlRU40YnhhZzgybWxGSU5IWXdWM2s4SkdnNmd5TG0w?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 29 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "U.S. Hiring Slumps, a Worrying Sign for the Economy - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1COG5QdEZTcXNmcTNybFJiVWVoNHJlS0Rrd1dsM282THhNNnVCVHhnVXNncm90UHRRNENoQjQtRm9KNWZvaTZlRFA0dFRoRWstRXdYeU8tV1BRMFk5RVEwTmxua2t0S1ptT1dRdzR3MXpxQ0k5OHFZ?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 25 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Global Economics Intelligence executive summary (October 2026) - McKinsey & Company",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmgzTkdja3YzVE1LaEtHbGFYak1oUU9Pei1CR1AwOW4wak5uY3hRQk0wb1o1SWhObGhxTUZDaEZqSUZ0TjdqUS1Ed3hwclZJRi1YV0RLQzZIY3paTzR3R2l0dkp5TkhLYVdXbm5NREhjc0lSazNjRmhJNlc4Y0Z5c2d0MWZ0WWNqNVhWRjFIRUdnWHJvaEYzdmp6NnV3cXd3bjdybm9EVTN4TEgwdUJsVA?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 24 Nov 2026 00:00:00 GMT"
+      },
+      {
+        "title": "United States Economic Forecast Q2 2025 - Deloitte",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTU9fWTJEMTExMzlqMUZPc2tTWU15UktCREhJdlFpTDRjLV80SzBxM0xrWk5iUTVzS1RZaEhZaG5Rc211NjZnRWRoY3NYQUZ6TUN0cEIxRzlYN01NNHdQMEIyUTFsZTVIMUVwQ1FYQldGUzJHalAtSjBuUmdkX093c25qVS1fQ1hvV2wyZ0I0T0duZw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Wed, 25 Jun 2025 07:00:00 GMT"
+      },
+      {
+        "title": "Economic Worries Are Rising for Most Americans, But Big Stock Holders Stay Positive - Investopedia",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmVSb2U5NWRvMFh0dkQxZUZYVjRTMDg4ZUpFT3prdFZsbnZxSWMtR2FQWGtjNWlxU1dpeHl0bFhFTmtrVmlQUGNlZjBBM1NJa3JNbi1zU0tySERTY2MxNER6NmRtQlFXa2V1VmhMei1WZ1JuczdiX2ljSnI2MnJsTTNJbVo4OGYxd1Fxd3VWUkdZb1BoeXlJV2d3dGg5c0M2LXg1YWl6TXluSWZ4YmR3V0VSSlA5LVlOaTlUTA?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Fri, 26 Sep 2025 07:00:00 GMT"
+      },
+      {
+        "title": "US inflation may slow, but the affordability debate is likely to keep raging - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1BDSnctSXdiQlVFUm93b3FrN0diVDIxVWs4UTBhejhzbHZxV1FXU25LdjA1OTRkRDNhcGhrSElmLXdSM2Q5UE9KcUg1ZU9iYXYxck82eHhUd0E0eGJMWF84Z3NyajhZblJwaVF6ZmJrWEcwN25mM0cwQktWc1JvOU9PQXY5bDRvUS1Rb0liNmVyNHhRRDN3UlV4endyRGhOYWpLUE1KMmEtYzdON1E?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Fri, 12 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "U.S. consumer confidence soars with elections in the rearview mirror and gas prices in retreat - Pittsburgh Post-Gazette",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazdnX0xkU0hieXRobnNNTmN1d3dFSE91QkdaYWZZTW1udkRLTkE4dDZOR09rdE1aME50M1pwWjJ1TTgtUXFoZmF0Rm95X3ZQeGpGbUJaNXdza2VUdHktcE5taHFxbHJTbEQ2Mk1FdTVLdkFReklETW4tNS1SZW5ZV1U1ZHlvc3JlUC05X1NaQzFzRGVGQmZtNVlSRFV1MUpYZU9yZXV5RXhTNHJCVUo0MVkyTQ?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 24 Nov 2026 18:27:00 GMT"
+      },
+      {
+        "title": "Who is Kevin Hassett? The rumored Fed pick says inflation is ‘way down,’ sees ‘political bias’ in data - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd19LSVE5VndrQmdwNjNpTTB2UVk5WUdNRUpEbmFtenp1dWJQOUpXY093SkM1ZXNFRXhQTHRfRUdFQ3dGdFBmeG9XcWY4WW1vNUxseDJ0WXRLQllod3lNSEYtTHMtZzFtLTlOODlMOHpPZDdhUFFnajhLZGtvTnpJUmtyUVFVTjBScHp5bnhQbEVpdkNnRXFXb1NTUjY3bTR6QmMzczkzYw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Mon, 01 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "Home loans, gas, groceries: How the Iran war could upend Trump's touted economic gains - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlFyWXdHa3hJbERPRjIxdHBnMGplWm5rdmRDamJUYlBoUTE2YmN6UHJHM3JvU3pKNG9tMGFsb0xmVkMxeUoyUXBRYlJjR0dyREpJUXl2WXdyLXJUUlUwdXJXcnlNYU9IMVUzODc0Y2pHaUZfaHpnOXZ2UEw2ak1MNzRxakNuUFNiaXlTeXZCWjFWTGdvY1BoS1hFX0dlMU9DTGphdEk5amJ2cUtWMTFB?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Fri, 06 Mar 2026 08:00:00 GMT"
+      },
+      {
+        "title": "The Affordability Squeeze - LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZ0xvS0h5NldMTFNwODJlNmUta0F2bjBsNURGRXFRZ294WFdZaE8wbEN3T2NTUmw2MGpQMFhVM1dORTlrLVRKd3hxM1ZUTGc5X0hOWFBvRkRJaURpRWZJbUdYaDRfNDBGbmJqR3JvLUJuRUtKeUt0dg?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 09 Dec 2025 08:00:00 GMT"
+      },
+      {
+        "title": "Conference Board survey: Gen Z and millennials are the only ones optimistic about the economy - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2xOT2h3c2txbDJuc2l5SnV2bTk3NUptVS1BVXhyQ2tUenQ2dVFlVWxaUlhLSXY5RTBuS1JaYXJQSmRwU25EUlVaQjQ2TEx1UVl3VE1SWHZSSjFrZUVuRnVyOE13STdsY0VZeFZqVzBjNnMtSjVWd2pYV25IRVhQQnp5Ym5sX243eHNEdWpMSjlJR1RfRnAzSUxDZGZwTkVrZkI4?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Wed, 25 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "The U.S. Economy Is Insulated From High Oil Prices. Americans Aren’t. - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGNDc2h5S09vV2J3N3BZUkJRNDlEbDFudnMxZHF6QVhqaWdWaG85OGsxRUZOTk1WdGxSSVZTNzVEWEpxRkN5V29BOW94YlRuZURGZ0w4Z1F1Vk1QRzNhOFZrRFRiVHN4bXp2S3F4UEFPd0pEbVUxNjFzdTBIVjFRdm5tbGpRZGUwWi1iTXRickpLZXhPMXFuSWdTbklNcG5h?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Fri, 20 Mar 2026 07:00:00 GMT"
+      },
+      {
+        "title": "US economy notches remarkable new record, sparking cheers: ‘Good job everyone’ - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGdzRjdVcjdaWDlnTUhlMThiNFNHTWVjd0gtM0JBUTV3MjhxY2VzVW9EaHBXcHoxZ3ZYazR0aWs0SHVRcUttQkNoWU5aVjluaTlURlNjYWdyUDhlQk1MZ1k5d3ZubXBkTlJLaEVIOGtHaXRBODluZWtwQnVLa2RPalRWNFlSTlc0ZVRDWEhrdHRWLTZldWU0MndVYkZVX0ZZVjJ0TEdlcXVVMzTSAbABQVVfeXFMTnd4ZVo4elNyUFlEVC16ZW5zbFd3aHZnZTZJVERlNnROQU0wcVpKNXRiXzAzZzNxRE9vM25JN00zc2s3VW1IOGlweE1VRGFPMG1ZZXM2RUVnYTF5bzBQVlZFdEtiSVlCVFQwQ1hwMDdzRG9iUXZENzJ1bFFNWnAwb21DSTVaM3hVeUh3aVJxdkRod0FYa2U4cTVYZnpWUDN1dzdiYm1ZVkx3a0x0eVdGRW4?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 17 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Inflation climbed in August as Trump's tariffs intensified - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUZOOTQtTVU4c0hDOFdoV2hvendDd2VQWjJhcndlZ2x2d1AzekduVWItUU55eW1aWkpVT2RZTE9oeVA1b2lXYnVTSXFWTjhfbkJfYlNjTDVKRVM2TUpRVVVINHNQSU1jMjBHdmNHcDZqNGZPeWxKbHNwTFJTTXRfRC1sQndyOFlJWjZUaEF1eFZ4RF9tYWhKSnhMYlhJbUF4MHB5d2NQSmtkQdIBrwFBVV95cUxQVUlHS1RQQW9LWnk2WHZwVnRYVGdQTnRJQ2xjUng3V2dFTEVFdWpLMXUwZXVCWkQwU2Y5LXNhbmYwYUozZGtydEhKNzZuUEMwRFpRZnc5X3BfUkJsdGFjY3VIUFVTcHU4RG14NjdTRHN5ajhOUXNBOUY3NVVHMC1LWkU0S0dMTHQ3cldacDMwZ05fUFZqU09lOW04UWNKWVg5WEdjOVE0T0E5V1ByS2JB?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 11 Sep 2025 07:00:00 GMT"
+      },
+      {
+        "title": "Fact checking Trump's recent claims about the economy - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcndiNkh3eWxiRWdvLWZtaW5oWUx1ZXlPdXRoajdSMXpxWV9yWDA0ampSTzZSSFZYc0tVX3g1NEoydGVMa1FlZzUyZHczX2JodW92SGZyZ1pXUHI4enZabjVndlhKU2piOUZNaUxBd25RODdLWVF6c1RnNjBTcXdOVVRYeWVVcHVldkE?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Sat, 27 Sep 2025 07:00:00 GMT"
+      },
+      {
+        "title": "Stock Market Under the Trump Administration: What is Driving Markets in 2026? - U.S. Bank",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Wed, 11 Dec 2024 22:47:39 GMT"
+      },
+      {
+        "title": "Jerome Powell says economy has 'clearly improved' since December as he defends rate pause - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1RRQzlzZE9xSWVudEV6VVBXc2lmcVc1OHYtMlNSOGlscklQUnZfM2J6a2JveDVNMzdkLXoxNW16QnY0OFplVG0zb2JKeXV4dHlUQU9NanRKREtlVGJvWUp5N0lmcFRtaHI1RTBMSENjeFgzcnFYTW5ZN1RSOURDT1NybDBBUEd2NEhFX0toeWlXVGZkUW1HOE83Y2NxY3dtRnhPWW1xWk9MeEQ4RDhwRW9PLURoTEV0UjI4?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 29 Jan 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Poll: Trump's own voters begin blaming him for affordability crisis - Politico",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU44c3NYOFN1VldkOVduVWVLODhSU0pyZk9jTkpLOUh4SDJaMjlQTDg4NjdSMVVneVNkV1VGZWVvTi11Umd4a3c0U0N1SkljeFhmTXVhdXVNRUpCc0hiUlFNV1h3NXVfTFVOeTR4SlUtYndSLVFQbmJFSzFLMzdXcDBFWTR1YXpxQ0NIUk9BRkhtaXlrQUVnSlNYY01yYlk?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 04 Dec 2025 08:00:00 GMT"
       },
       {
         "title": "Statement on Monetary Policy – August 2025 2. Economic Conditions - www.rba.gov.au",
@@ -996,11 +1157,32 @@
         "time": "Tue, 12 Aug 2025 07:46:38 GMT"
       },
       {
-        "title": "Trump’s Final Numbers - FactCheck.org",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xQk51ajJuV0VIZGs0dFJMbThKMnc1cXo0STFSS1VMXzVPSkVCV3JQUVIyR1lfZ0lTNHU1WTlLQi1kQVRSOEJQdXpxQnlkenRhRkxRQmpLR2xaaE5TRmFsWjJSUE9iZw?oc=5",
+        "title": "Inflation slows down for fourth straight month at 6.1% in August - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTkliWDM3eFFPZ0poRE9fRkhwMVlOMllUb2VPM0hQWHI1NkhRcTVqWkxnRXJyNnp1S2pBcF90N2FQdWVaM0stdnB2a2VidHhtSXZPV0RQbnpLZmFMRTJJU09UR000RXMtaDNKQ3VURWxCc3U2N2g1Vmt4cnBIeXIwQmpYemRZMm93WXFlekt6LUQ4Wkw0S3NGWnNveGFRd0pyUE9NT01ackJvV2ZMYkw1VHVoTXRaekpsR3ZN?oc=5",
         "source": "Google News discussion proxy",
         "region": "us",
-        "time": "Fri, 08 Oct 2021 07:00:00 GMT"
+        "time": "Thu, 03 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Economic and taxation policy: Impact on growth, jobs and prosperity - House of Lords Library",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSzhaWmxucWpIS0dJS1V0MWFmZTNvclNhRUE0czJXdEZFYlZBYTZfUjlOR3FjMmxEa0dtdjlLSTZGZi0zeXFLM1MzZTlkOFJmM3ZKbFBrSDAwZTgtUGJyTXZfQkZ2dS1iX0QzcDk4SWFmemRZU2FZY0RNaVJCc09icFFnUGtqSzNCaVMzY043QXY5RUFldlpZQTQ5dnJ5ZTJVZkNN?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Tue, 11 Nov 2025 08:00:00 GMT"
+      },
+      {
+        "title": "How do changing interest rates affect the stock market in 2026 - U.S. Bank",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVVJpa2pCR3B0TmxRZGlpSmRZaFctZ21ybGtrVUVBMFozZ0xiSGFRY0ZZdGNWaV80dnhHUTR2TTVoSnZEU190aGtMamY2MDAxT0hYYzRXcUl5OUEyOGRGYWlBbm54T3ppaEZWRWtyV01EOEJGcVRaM2xROWlCX2FxSFYxX1NXeUQwZmJLS3pqcGhCWjR5RVJrNlhmbUtRcy1EUGJLaFI4UTNkUHg4emNPUE95cTc0bnlDcklaaG5EcWhBeVU?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Thu, 17 Feb 2022 00:26:25 GMT"
+      },
+      {
+        "title": "Quarterly Economic Digest Q4 2025 – Insight - PwC",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmFteGUwZ3RRYnFwQnVpaWxmbTloRHhWSU1UTjB6WDNmd0pMbzl6VkJUdlhmMDNkQ2Y4bnlYd2trYlpBbHFHVFE5NkdXQmtsMXREaWFhUnJvTlk2cXRlQkNrWFZxNGR5RUNaLURRUmJLSDhuVGotcXloX3d3SG5nQXpmY2o5QXFfamN1TkdzczVkZlcxZW1XWjBZdmVIdw?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Mon, 17 Nov 2025 08:00:00 GMT"
       },
       {
         "title": "Michigan Consumer Sentiment Index (MCSI): Key Economic Indicator - Investopedia",
@@ -1008,6 +1190,13 @@
         "source": "Google News discussion proxy",
         "region": "us",
         "time": "Sat, 25 Mar 2017 19:38:39 GMT"
+      },
+      {
+        "title": "Economic Factors Influencing Demand for Consumer Goods - Investopedia",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmplZks3bHpZa1hyN0p3eGhlX282aC1TaVR0MFlUclpOTkxtREU0QkVCdUNRMWRveGZMbGZnZFR4NllSN1JPM3NtcXZxLTBPV1JFV3dpU1h4Qm1iTFhuam9jVC02UFZ2RHF1YkFXMFNqZTBtMkktVFdrT1NydjRrVFQ1OU1INGlMbThzb1Iza0ljam5xbXVnMmtWMVp0d2ZTTDlaeWNKYm44M3Bt?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "us",
+        "time": "Sat, 25 Mar 2017 07:47:41 GMT"
       },
       {
         "title": "New Stanford Grants Tackle AI's Impact on Global Security and Geopolitics - Stanford HAI",
@@ -1101,11 +1290,11 @@
         "time": "Tue, 25 Mar 2025 15:31:23 GMT"
       },
       {
-        "title": "Japan’s Response to Trump 2.0: Sustaining U.S. Ties, Strengthening International Partnerships - CSIS | Center for Strategic and International Studies",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3B2RU84WlZtcXltSDZFZzE0OVlFRndXUl9UeFZsOF9UOEppMkl2d2xBQTBxZHpLQmQxTEp2UUJNN09sRFB1eC1YUGdhTS05ZENtQV9GbjZJVE5mbm1SN0tFRVdSbVpCcGo1YWd5a24zVkVVc25ZckpMLVV0eDAtZTdPcUJhWWhVVDNEd1ZZbVNuTjlGaFpnT1JBRVVvYWJLXzl3Z04teVdLdzlXUFJpMHdGSW8?oc=5",
+        "title": "How dangerous is the current China-Japan rift? - Brookings",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNEeEtyOGlQSXBfSWxsZmxlYVp2M3BYVFFsc3I3YUpxRXVXUXJqS1BLUWJTUWo1d3h5ZDlJY1U4Q2FmQXM0Y2dHMUpKQmdwN2ZzSTBwTFVFX19yOEFSUlRVdE4wVGFaX01HRE1DYnQ2b0h2SF9tNzBOelNLUGpRemoyNlpZb2hk?oc=5",
         "source": "Google News discussion proxy",
         "region": "global",
-        "time": "Mon, 06 Oct 2025 07:00:00 GMT"
+        "time": "Tue, 05 May 2026 07:00:00 GMT"
       },
       {
         "title": "Italy’s policy on China: The Belt and Road gamble and its aftermath - Atlantic Council",
@@ -1122,13 +1311,6 @@
         "time": "Thu, 02 Oct 2025 07:00:00 GMT"
       },
       {
-        "title": "How will South Korea navigate US-China competition in 2025? - Brookings",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMEdNdGNNQlRLdjZqQzdOZ2UwVDRXTkV1cWFCUXRBOWZWeGpYMnNYUGVGcHhGZ3h0a2plNlQwM09RNEQxek1RQ1p5UVBPU0trQVJ2YTBuTkxUcGx1U2QzNFRFZE80VkxzSVU2ZnhHSVczOWJidUFtaUJ2bGM4Yk9jdkkxNFowU1BhWDJxcnpmbnBzczdKeENtOWt3?oc=5",
-        "source": "Google News discussion proxy",
-        "region": "global",
-        "time": "Wed, 22 Jan 2025 08:00:00 GMT"
-      },
-      {
         "title": "Geopolitics and Economic Statecraft in the European Union - Carnegie Endowment for International Peace",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPelBfb29iWHQ2ejNWam16NENPbkplaVEtaVZRUlNzdTRlUjR2OVJCV1JBUGstdXQyVzBfanBLODJNTFVCLTUxbEs2QUtCMzNsNmtpMkYtRjdQdWpVbHdZSkJJVDVURDhZbkVsNmNuVTBhTUNrbmtmUHFYQU1UZTdlWDdnbXQ0anJVYTlOaXNrbGdyRGJ3UDd2ZmRoWlNrYWlfY1lscWJmYw?oc=5",
         "source": "Google News discussion proxy",
@@ -1143,6 +1325,13 @@
         "time": "Sun, 10 May 2026 07:00:00 GMT"
       },
       {
+        "title": "How will South Korea navigate US-China competition in 2025? - Brookings",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMEdNdGNNQlRLdjZqQzdOZ2UwVDRXTkV1cWFCUXRBOWZWeGpYMnNYUGVGcHhGZ3h0a2plNlQwM09RNEQxek1RQ1p5UVBPU0trQVJ2YTBuTkxUcGx1U2QzNFRFZE80VkxzSVU2ZnhHSVczOWJidUFtaUJ2bGM4Yk9jdkkxNFowU1BhWDJxcnpmbnBzczdKeENtOWt3?oc=5",
+        "source": "Google News discussion proxy",
+        "region": "global",
+        "time": "Wed, 22 Jan 2025 08:00:00 GMT"
+      },
+      {
         "title": "Experts react: Democrats just swept the US midterms. Here’s what it means for the world. - Atlantic Council",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeE15WFg4U1VydFliejA2dzJLR1pkT0tlNE1hWHpORHVUelN1ZXRoeUNwNTNUSTNwa0JabXhEYjZpcUQ4YU5RaUk2d3JtMWZNa0tobHpPNGxBdWI0eHlDLXFTM0dKaC1mSUVINEdEU1lRam1DOHhZQlFGWWJYenVhTGhDcnJqdkdRQmNRV1VWUnAxMjVRQlY4YU5Lay1jSk5JUkx1bVdHM3A3U0J0MVNKLWFuZENtaHhvbTRlVDY3RE9nV01Ndi1v?oc=5",
         "source": "Google News discussion proxy",
@@ -1150,11 +1339,11 @@
         "time": "Wed, 04 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "How dangerous is the current China-Japan rift? - Brookings",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlNEeEtyOGlQSXBfSWxsZmxlYVp2M3BYVFFsc3I3YUpxRXVXUXJqS1BLUWJTUWo1d3h5ZDlJY1U4Q2FmQXM0Y2dHMUpKQmdwN2ZzSTBwTFVFX19yOEFSUlRVdE4wVGFaX01HRE1DYnQ2b0h2SF9tNzBOelNLUGpRemoyNlpZb2hk?oc=5",
+        "title": "Japan’s Response to Trump 2.0: Sustaining U.S. Ties, Strengthening International Partnerships - CSIS | Center for Strategic and International Studies",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3B2RU84WlZtcXltSDZFZzE0OVlFRndXUl9UeFZsOF9UOEppMkl2d2xBQTBxZHpLQmQxTEp2UUJNN09sRFB1eC1YUGdhTS05ZENtQV9GbjZJVE5mbm1SN0tFRVdSbVpCcGo1YWd5a24zVkVVc25ZckpMLVV0eDAtZTdPcUJhWWhVVDNEd1ZZbVNuTjlGaFpnT1JBRVVvYWJLXzl3Z04teVdLdzlXUFJpMHdGSW8?oc=5",
         "source": "Google News discussion proxy",
         "region": "global",
-        "time": "Tue, 05 May 2026 07:00:00 GMT"
+        "time": "Mon, 06 Oct 2025 07:00:00 GMT"
       },
       {
         "title": "Legacy or Liability? Auditing U.S. Alliances to Compete with China - Carnegie Endowment for International Peace",
@@ -1235,21 +1424,21 @@
       }
     ],
     "theme_counts": {
-      "就业/收入": 2,
+      "就业/收入": 8,
       "住房/房价": 0,
-      "物价/生活成本": 2,
-      "消费": 16,
-      "贸易/关税": 9,
-      "地缘安全": 8
+      "物价/生活成本": 9,
+      "消费": 18,
+      "贸易/关税": 14,
+      "地缘安全": 9
     },
     "health": {
       "china": {
         "status": "ok",
-        "count": 36
+        "count": 40
       },
       "us": {
         "status": "ok",
-        "count": 22
+        "count": 46
       },
       "global": {
         "status": "ok",
@@ -1267,14 +1456,14 @@
   "data_health": {
     "news_count": 12000,
     "ai_available": true,
-    "dashboard_updated": "2026-11-29 11:59 UTC",
-    "policy_updated": "2026-11-29 11:59 UTC"
+    "dashboard_updated": "2026-11-29 20:11 UTC",
+    "policy_updated": "2026-11-29 20:11 UTC"
   },
-  "generated_at": "2026-11-29T16:54:24.144419+00:00",
+  "generated_at": "2026-11-29T20:11:57.912497+00:00",
   "engine": "scenario-engine-v3-layered",
   "pipeline": {
     "status": "LIVE_PIPELINE",
-    "updatedAt": "2026-11-29T16:54:24.144419+00:00",
+    "updatedAt": "2026-11-29T20:11:57.912497+00:00",
     "stages": [
       {
         "id": "radar",
@@ -1358,7 +1547,7 @@
   },
   "scenarioTasks": [],
   "schema_version": "2.0",
-  "generatedAt": "2026-11-29T16:54:24.144419+00:00",
+  "generatedAt": "2026-11-29T20:11:57.912497+00:00",
   "globalEvents": [
     {
       "id": "evt-1",
@@ -1377,8 +1566,8 @@
       "source": {
         "provider": "White House",
         "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-was-right-america-controls-the-strait-of-hormuz/",
-        "publishedAt": "2026-11-29 10:55 UTC",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "publishedAt": "2026-11-29 19:07 UTC",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1413,12 +1602,12 @@
       "dedupeKey": "us",
       "sourceIdentity": "white house",
       "canonicalIntelligence": {
-        "eventId": "evt-f8dfe1926c933698",
+        "eventId": "evt-48b8d72eb6f48393",
         "status": "SINGLE_SOURCE",
         "independentSourceCount": 1,
         "mentionCount": 1,
         "claimIds": [
-          "clm-e27239ac0a4186bf"
+          "clm-162d91643c8e169a"
         ],
         "spineMatched": true
       },
@@ -1450,7 +1639,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
         "publishedAt": "26-10-27  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1519,7 +1708,7 @@
         "provider": "US Energy",
         "url": "https://www.energy.gov/articles/energy-department-closes-19-billion-loan-restart-duane-arnold-nuclear-plant",
         "publishedAt": "20260908T1",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1589,7 +1778,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
         "publishedAt": "26-09-25  14:02",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1659,7 +1848,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/supporting-childrens-health-using-nuclear-techniques",
         "publishedAt": "26-11-23  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1729,7 +1918,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/how-nuclear-technology-is-helping-cities-become-more-sustainable",
         "publishedAt": "26-10-30  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1799,7 +1988,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/iaea-led-team-samples-alps-treated-water-at-fukushima-daiichi-nuclear-power-station-under-additional-measures",
         "publishedAt": "26-10-07  07:57",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1869,7 +2058,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/turkiye-protects-its-citrus-harvests-with-nuclear-science",
         "publishedAt": "26-09-25  08:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -1939,7 +2128,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/adequate-uranium-resources-available-but-sustained-investment-essential-to-support-global-nuclear-capacity-growth",
         "publishedAt": "26-09-14  08:34",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2009,7 +2198,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-united-republic-of-tanzania-finds-commitment-to-strengthening-nuclear-security",
         "publishedAt": "26-11-18  08:34",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2079,7 +2268,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/iaea-at-cop31-nuclear-for-energy-security",
         "publishedAt": "26-11-10  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2149,7 +2338,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/newscenter/news/nuclear-safeguards-in-a-changing-world-15th-symposium-on-international-safeguards-opens-in-vienna",
         "publishedAt": "26-11-09  16:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2219,7 +2408,7 @@
         "provider": "IAEA",
         "url": "http://www.iaea.org/news/photoessay/iaea-training-centre-builds-practical-skills-for-nuclear-security",
         "publishedAt": "26-10-13  23:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "credibility": 0.75,
         "tier": "KNOWN_MEDIA",
         "ageDays": null,
@@ -2842,8 +3031,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-29",
@@ -4191,7 +4380,7 @@
         "dynamicResponseTree": {
           "version": "dynamic-response-v4",
           "rootScenarioId": "scenario-a",
-          "generatedAt": "2026-11-29T16:54:24.518680+00:00",
+          "generatedAt": "2026-11-29T20:11:58.221304+00:00",
           "rounds": [
             {
               "round": 1,
@@ -9334,7 +9523,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -9350,7 +9539,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-10-30  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -9360,8 +9549,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-29",
@@ -10710,7 +10899,7 @@
         "dynamicResponseTree": {
           "version": "dynamic-response-v4",
           "rootScenarioId": "scenario-b",
-          "generatedAt": "2026-11-29T16:54:24.528345+00:00",
+          "generatedAt": "2026-11-29T20:11:58.228666+00:00",
           "rounds": [
             {
               "round": 1,
@@ -15853,7 +16042,7 @@
             "role": "CATALYST",
             "category": "ENERGY",
             "publishedAt": "26-10-27  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -15869,7 +16058,7 @@
             "role": "CATALYST",
             "category": "FINANCE",
             "publishedAt": "26-09-25  14:02",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -15885,7 +16074,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -15901,7 +16090,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-10-30  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -15911,8 +16100,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-29",
@@ -17261,7 +17450,7 @@
         "dynamicResponseTree": {
           "version": "dynamic-response-v4",
           "rootScenarioId": "scenario-c",
-          "generatedAt": "2026-11-29T16:54:24.537881+00:00",
+          "generatedAt": "2026-11-29T20:11:58.236117+00:00",
           "rounds": [
             {
               "round": 1,
@@ -22389,18 +22578,18 @@
         }
       }
     ],
-    "generatedAt": "2026-11-29T16:54:25.557473+00:00",
+    "generatedAt": "2026-11-29T20:11:59.070199+00:00",
     "modelVersion": "dynamic-scenario-v3-response-modes"
   },
   "scenarioSnapshot": {
-    "generatedAt": "2026-11-29T16:54:24.880952+00:00",
+    "generatedAt": "2026-11-29T20:11:58.515567+00:00",
     "evidenceRegistry": [
       {
         "dedupeKey": "us",
         "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
         "firstSeenAt": "2026-11-29 02:34 UTC",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 5,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 6,
         "sourceIds": [
           "white house"
         ],
@@ -22417,8 +22606,8 @@
         "dedupeKey": "iaeasgrossicallsforprogressindeployingnuclearpowerasministerialconferenceopens|global",
         "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "firstSeenAt": "26-10-27  09:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 277,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 278,
         "sourceIds": [
           "iaea"
         ],
@@ -22435,8 +22624,8 @@
         "dedupeKey": "190|us",
         "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
         "firstSeenAt": "20260908T1",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 5,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 6,
         "sourceIds": [
           "us energy"
         ],
@@ -22453,8 +22642,8 @@
         "dedupeKey": "iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "firstSeenAt": "26-09-25  14:02",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 277,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 278,
         "sourceIds": [
           "iaea"
         ],
@@ -22471,8 +22660,8 @@
         "dedupeKey": "supportingchildrenshealthusingnucleartechniques|global",
         "title": "Supporting Children's Health Using Nuclear Techniques",
         "firstSeenAt": "26-11-23  09:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 33,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 34,
         "sourceIds": [
           "iaea"
         ],
@@ -22489,8 +22678,8 @@
         "dedupeKey": "hownucleartechnologyishelpingcitiesbecomemoresustainable|global",
         "title": "How Nuclear Technology Is Helping Cities Become More Sustainable",
         "firstSeenAt": "26-10-30  09:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 31,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 32,
         "sourceIds": [
           "iaea"
         ],
@@ -22507,8 +22696,8 @@
         "dedupeKey": "iaealedteamsamplesalpstreatedwateratfukushimadaiichinuclearpowerstationunderadditionalmeasures|global",
         "title": "IAEA-led Team Samples ALPS-Treated Water at Fukushima Daiichi Nuclear Power Station under Additional Measures",
         "firstSeenAt": "26-10-07  07:57",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 14,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 15,
         "sourceIds": [
           "iaea"
         ],
@@ -22525,8 +22714,8 @@
         "dedupeKey": "trkiyeprotectsitscitrusharvestswithnuclearscience|global",
         "title": "Türkiye Protects its Citrus Harvests with Nuclear Science",
         "firstSeenAt": "26-09-25  08:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 26,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 27,
         "sourceIds": [
           "iaea"
         ],
@@ -22543,8 +22732,8 @@
         "dedupeKey": "adequateuraniumresourcesavailablebutsustainedinvestmentessentialtosupportglobalnuclearcapacitygrowth|global",
         "title": "Adequate uranium resources available, but sustained investment essential to support global nuclear capacity growth",
         "firstSeenAt": "26-09-14  08:34",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 24,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 25,
         "sourceIds": [
           "iaea"
         ],
@@ -22561,8 +22750,8 @@
         "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
         "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
         "firstSeenAt": "26-11-18  08:34",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 12,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 13,
         "sourceIds": [
           "iaea"
         ],
@@ -22579,8 +22768,8 @@
         "dedupeKey": "iaeaatcop31:nuclearforenergysecurity|global",
         "title": "IAEA at COP31: Nuclear for Energy Security",
         "firstSeenAt": "26-11-10  09:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 12,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 13,
         "sourceIds": [
           "iaea"
         ],
@@ -22597,8 +22786,8 @@
         "dedupeKey": "nuclearsafeguardsinachangingworld15thsymposiumoninternationalsafeguardsopensinvienna|global",
         "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
         "firstSeenAt": "26-11-09  16:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 9,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 10,
         "sourceIds": [
           "iaea"
         ],
@@ -22615,8 +22804,8 @@
         "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
         "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
         "firstSeenAt": "26-10-13  23:00",
-        "lastSeenAt": "2026-11-29T16:54:24.880843+00:00",
-        "observationCount": 7,
+        "lastSeenAt": "2026-11-29T20:11:58.515468+00:00",
+        "observationCount": 8,
         "sourceIds": [
           "iaea"
         ],
@@ -22634,7 +22823,7 @@
       {
         "dedupeKey": "us",
         "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "publishedAt": "2026-11-29 10:55 UTC",
+        "publishedAt": "2026-11-29 19:07 UTC",
         "ageDays": null,
         "lifecycle": "UNVERIFIED_TIME",
         "baseEvidenceWeight": 0.75,
@@ -22802,14 +22991,14 @@
       }
     ],
     "evidenceGraph": {
-      "generatedAt": "2026-11-29T16:54:24.880936+00:00",
+      "generatedAt": "2026-11-29T20:11:58.515553+00:00",
       "nodes": [
         {
           "id": "event:us",
           "kind": "EVENT",
           "label": "特朗普总统是对的：美国控制霍尔木兹海峡",
           "meta": {
-            "publishedAt": "2026-11-29 10:55 UTC",
+            "publishedAt": "2026-11-29 19:07 UTC",
             "provider": "White House",
             "tier": "KNOWN_MEDIA"
           }
@@ -23280,8 +23469,8 @@
       {
         "id": "evt-1",
         "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "publishedAt": "2026-11-29 10:55 UTC",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "publishedAt": "2026-11-29 19:07 UTC",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "us",
@@ -23300,7 +23489,7 @@
         "id": "evt-2",
         "title": "IAEA’s Grossi Calls for Progress in Deploying Nuclear Power as Ministerial Conference Opens",
         "publishedAt": "26-10-27  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeasgrossicallsforprogressindeployingnuclearpowerasministerialconferenceopens|global",
@@ -23319,7 +23508,7 @@
         "id": "evt-3",
         "title": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
         "publishedAt": "20260908T1",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "190|us",
@@ -23338,7 +23527,7 @@
         "id": "evt-4",
         "title": "IAEA and Inter-American Development Bank Sign Partnership Agreement on Nuclear Energy for Development",
         "publishedAt": "26-09-25  14:02",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeaandinteramericandevelopmentbanksignpartnershipagreementonnuclearenergyfordevelopment|global",
@@ -23357,7 +23546,7 @@
         "id": "evt-5",
         "title": "Supporting Children's Health Using Nuclear Techniques",
         "publishedAt": "26-11-23  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "supportingchildrenshealthusingnucleartechniques|global",
@@ -23376,7 +23565,7 @@
         "id": "evt-6",
         "title": "How Nuclear Technology Is Helping Cities Become More Sustainable",
         "publishedAt": "26-10-30  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "hownucleartechnologyishelpingcitiesbecomemoresustainable|global",
@@ -23395,7 +23584,7 @@
         "id": "evt-7",
         "title": "IAEA-led Team Samples ALPS-Treated Water at Fukushima Daiichi Nuclear Power Station under Additional Measures",
         "publishedAt": "26-10-07  07:57",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaealedteamsamplesalpstreatedwateratfukushimadaiichinuclearpowerstationunderadditionalmeasures|global",
@@ -23414,7 +23603,7 @@
         "id": "evt-8",
         "title": "Türkiye Protects its Citrus Harvests with Nuclear Science",
         "publishedAt": "26-09-25  08:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "trkiyeprotectsitscitrusharvestswithnuclearscience|global",
@@ -23433,7 +23622,7 @@
         "id": "evt-9",
         "title": "Adequate uranium resources available, but sustained investment essential to support global nuclear capacity growth",
         "publishedAt": "26-09-14  08:34",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "adequateuraniumresourcesavailablebutsustainedinvestmentessentialtosupportglobalnuclearcapacitygrowth|global",
@@ -23452,7 +23641,7 @@
         "id": "evt-10",
         "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
         "publishedAt": "26-11-18  08:34",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeamissiontounitedrepublicoftanzaniafindscommitmenttostrengtheningnuclearsecurity|global",
@@ -23471,7 +23660,7 @@
         "id": "evt-11",
         "title": "IAEA at COP31: Nuclear for Energy Security",
         "publishedAt": "26-11-10  09:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeaatcop31:nuclearforenergysecurity|global",
@@ -23490,7 +23679,7 @@
         "id": "evt-12",
         "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
         "publishedAt": "26-11-09  16:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "nuclearsafeguardsinachangingworld15thsymposiumoninternationalsafeguardsopensinvienna|global",
@@ -23509,7 +23698,7 @@
         "id": "evt-13",
         "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
         "publishedAt": "26-10-13  23:00",
-        "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+        "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
         "tier": "KNOWN_MEDIA",
         "freshness": "UNKNOWN",
         "dedupeKey": "iaeatrainingcentrebuildspracticalskillsfornuclearsecurity|global",
@@ -23541,8 +23730,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-29",
@@ -23612,7 +23801,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23628,7 +23817,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-10-30  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23638,8 +23827,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-29",
@@ -23709,7 +23898,7 @@
             "role": "CATALYST",
             "category": "ENERGY",
             "publishedAt": "26-10-27  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23725,7 +23914,7 @@
             "role": "CATALYST",
             "category": "FINANCE",
             "publishedAt": "26-09-25  14:02",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23741,7 +23930,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-11-23  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23757,7 +23946,7 @@
             "role": "CATALYST",
             "category": "GEOPOLITICS",
             "publishedAt": "26-10-30  09:00",
-            "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+            "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
             "tier": "KNOWN_MEDIA",
             "freshness": "UNKNOWN",
             "credibility": 0.75,
@@ -23767,8 +23956,8 @@
           {
             "kind": "MARKET",
             "name": "USD/CNY",
-            "value": 6.6541,
-            "change_pct": -0.15,
+            "value": 6.6449,
+            "change_pct": -0.29,
             "source": "dashboard",
             "observationStatus": "DATA_PRESENT",
             "observedAt": "2026-11-29",
@@ -399522,13 +399711,13 @@
         }
       },
       {
-        "updatedAt": "2026-11-29T11:51:42.454019+00:00",
+        "updatedAt": "2026-11-29T20:07:30.092540+00:00",
         "china": {
           "source": "国家统计局",
           "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
           "releaseTitle": "10月份国民经济运行总体平稳、向新向优",
           "publishedAt": "2026-11-16",
-          "fetchedAt": "2026-11-29T11:45:24.394611+00:00",
+          "fetchedAt": "2026-11-29T20:01:11.279060+00:00",
           "values": {
             "industrial_yoy_pct": 4.8,
             "industrial_mom_pct": 0.21,
@@ -399546,7 +399735,7 @@
         },
         "chinaStructured": {
           "status": "OK",
-          "fetchedAt": "2026-11-29T11:45:18.453012+00:00",
+          "fetchedAt": "2026-11-29T20:01:04.994299+00:00",
           "records": [
             {
               "indicatorId": "962228822a9c4001bea4f3254d442dca",
@@ -409103,7 +409292,7 @@
         },
         "pbc": {
           "source": "中国人民银行",
-          "fetchedAt": "2026-11-29T11:08:59.760402+00:00",
+          "fetchedAt": "2026-11-29T19:32:48.006732+00:00",
           "records": [
             {
               "indicator": "M2_balance_trillion",
@@ -410621,7 +410810,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -421412,7 +421601,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -422791,7 +422980,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -424170,7 +424359,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -434954,7 +435143,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -436333,7 +436522,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -447124,7 +447313,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -457915,7 +458104,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -468706,7 +468895,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -470085,7 +470274,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -480876,7 +481065,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -487080,7 +487269,7 @@
           ]
         },
         "trade": {
-          "updatedAt": "2026-11-29T11:56:09.608581+00:00",
+          "updatedAt": "2026-11-29T20:08:57.289342+00:00",
           "period": "2026-09",
           "source": "U.S. Census Bureau",
           "rows": [
@@ -797414,13 +797603,13 @@
       {
         "date": "2026-11-29",
         "macro": {
-          "updatedAt": "2026-11-29T11:51:42.454019+00:00",
+          "updatedAt": "2026-11-29T20:07:30.092540+00:00",
           "china": {
             "source": "国家统计局",
             "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
             "releaseTitle": "10月份国民经济运行总体平稳、向新向优",
             "publishedAt": "2026-11-16",
-            "fetchedAt": "2026-11-29T11:45:24.394611+00:00",
+            "fetchedAt": "2026-11-29T20:01:11.279060+00:00",
             "values": {
               "industrial_yoy_pct": 4.8,
               "industrial_mom_pct": 0.21,
@@ -797438,7 +797627,7 @@
           },
           "chinaStructured": {
             "status": "OK",
-            "fetchedAt": "2026-11-29T11:45:18.453012+00:00",
+            "fetchedAt": "2026-11-29T20:01:04.994299+00:00",
             "records": [
               {
                 "indicatorId": "962228822a9c4001bea4f3254d442dca",
@@ -806995,7 +807184,7 @@
           },
           "pbc": {
             "source": "中国人民银行",
-            "fetchedAt": "2026-11-29T11:08:59.760402+00:00",
+            "fetchedAt": "2026-11-29T19:32:48.006732+00:00",
             "records": [
               {
                 "indicator": "M2_balance_trillion",
@@ -807718,12 +807907,12 @@
           }
         },
         "market": {
-          "capturedAt": "2026-11-29T16:54:24.900227+00:00",
+          "capturedAt": "2026-11-29T20:11:58.532734+00:00",
           "markets": [
             {
               "name": "USD/CNY",
-              "value": 6.6541,
-              "change_pct": -0.15,
+              "value": 6.6449,
+              "change_pct": -0.29,
               "observedAt": "2026-11-29"
             },
             {
@@ -807786,7 +807975,7 @@
         "eventId": "evt-1",
         "dedupeKey": "us",
         "title": "特朗普总统是对的：美国控制霍尔木兹海峡",
-        "eventPublishedAt": "2026-11-29 10:55 UTC",
+        "eventPublishedAt": "2026-11-29 19:07 UTC",
         "eventTimeKnown": false,
         "windows": [
           {
@@ -808413,8 +808602,8 @@
         "source": {
           "provider": "White House",
           "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-was-right-america-controls-the-strait-of-hormuz/",
-          "publishedAt": "2026-11-29 10:55 UTC",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "publishedAt": "2026-11-29 19:07 UTC",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808449,12 +808638,12 @@
         "dedupeKey": "us",
         "sourceIdentity": "white house",
         "canonicalIntelligence": {
-          "eventId": "evt-f8dfe1926c933698",
+          "eventId": "evt-48b8d72eb6f48393",
           "status": "SINGLE_SOURCE",
           "independentSourceCount": 1,
           "mentionCount": 1,
           "claimIds": [
-            "clm-e27239ac0a4186bf"
+            "clm-162d91643c8e169a"
           ],
           "spineMatched": true
         },
@@ -808491,7 +808680,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/iaeas-grossi-calls-for-progress-in-deploying-nuclear-power-as-ministerial-conference-opens",
           "publishedAt": "26-10-27  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808565,7 +808754,7 @@
           "provider": "US Energy",
           "url": "https://www.energy.gov/articles/energy-department-closes-19-billion-loan-restart-duane-arnold-nuclear-plant",
           "publishedAt": "20260908T1",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808640,7 +808829,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-inter-american-development-bank-sign-partnership-agreement-on-nuclear-energy-for-development",
           "publishedAt": "26-09-25  14:02",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808715,7 +808904,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/supporting-childrens-health-using-nuclear-techniques",
           "publishedAt": "26-11-23  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808790,7 +808979,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/how-nuclear-technology-is-helping-cities-become-more-sustainable",
           "publishedAt": "26-10-30  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808865,7 +809054,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-led-team-samples-alps-treated-water-at-fukushima-daiichi-nuclear-power-station-under-additional-measures",
           "publishedAt": "26-10-07  07:57",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -808940,7 +809129,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/turkiye-protects-its-citrus-harvests-with-nuclear-science",
           "publishedAt": "26-09-25  08:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -809015,7 +809204,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/adequate-uranium-resources-available-but-sustained-investment-essential-to-support-global-nuclear-capacity-growth",
           "publishedAt": "26-09-14  08:34",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -809090,7 +809279,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-united-republic-of-tanzania-finds-commitment-to-strengthening-nuclear-security",
           "publishedAt": "26-11-18  08:34",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -809165,7 +809354,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/iaea-at-cop31-nuclear-for-energy-security",
           "publishedAt": "26-11-10  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -809240,7 +809429,7 @@
           "provider": "IAEA",
           "url": "http://www.iaea.org/newscenter/news/nuclear-safeguards-in-a-changing-world-15th-symposium-on-international-safeguards-opens-in-vienna",
           "publishedAt": "26-11-09  16:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "credibility": 0.75,
           "tier": "KNOWN_MEDIA",
           "ageDays": null,
@@ -809471,7 +809660,7 @@
           "marketSignals": [
             {
               "name": "USD/CNY",
-              "change_pct": -0.15,
+              "change_pct": -0.29,
               "observationStatus": "DATA_PRESENT"
             },
             {
@@ -809501,7 +809690,7 @@
           "marketSignals": [
             {
               "name": "USD/CNY",
-              "change_pct": -0.15,
+              "change_pct": -0.29,
               "observationStatus": "DATA_PRESENT"
             },
             {
@@ -809531,7 +809720,7 @@
           "marketSignals": [
             {
               "name": "USD/CNY",
-              "change_pct": -0.15,
+              "change_pct": -0.29,
               "observationStatus": "DATA_PRESENT"
             },
             {
@@ -809561,7 +809750,7 @@
   },
   "scenarioHistory": {
     "baseline": "COMPARISON",
-    "previousGeneratedAt": "2026-11-29T13:30:51.008207+00:00",
+    "previousGeneratedAt": "2026-11-29T16:54:24.880952+00:00",
     "changes": [
       {
         "id": "scenario-a",
@@ -809622,8 +809811,8 @@
         {
           "kind": "MARKET",
           "name": "USD/CNY",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "source": "dashboard",
           "observationStatus": "DATA_PRESENT",
           "observedAt": "2026-11-29",
@@ -810971,7 +811160,7 @@
       "dynamicResponseTree": {
         "version": "dynamic-response-v4",
         "rootScenarioId": "scenario-a",
-        "generatedAt": "2026-11-29T16:54:24.518680+00:00",
+        "generatedAt": "2026-11-29T20:11:58.221304+00:00",
         "rounds": [
           {
             "round": 1,
@@ -816114,7 +816303,7 @@
           "role": "CATALYST",
           "category": "GEOPOLITICS",
           "publishedAt": "26-11-23  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -816130,7 +816319,7 @@
           "role": "CATALYST",
           "category": "GEOPOLITICS",
           "publishedAt": "26-10-30  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -816140,8 +816329,8 @@
         {
           "kind": "MARKET",
           "name": "USD/CNY",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "source": "dashboard",
           "observationStatus": "DATA_PRESENT",
           "observedAt": "2026-11-29",
@@ -817490,7 +817679,7 @@
       "dynamicResponseTree": {
         "version": "dynamic-response-v4",
         "rootScenarioId": "scenario-b",
-        "generatedAt": "2026-11-29T16:54:24.528345+00:00",
+        "generatedAt": "2026-11-29T20:11:58.228666+00:00",
         "rounds": [
           {
             "round": 1,
@@ -822633,7 +822822,7 @@
           "role": "CATALYST",
           "category": "ENERGY",
           "publishedAt": "26-10-27  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -822649,7 +822838,7 @@
           "role": "CATALYST",
           "category": "FINANCE",
           "publishedAt": "26-09-25  14:02",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -822665,7 +822854,7 @@
           "role": "CATALYST",
           "category": "GEOPOLITICS",
           "publishedAt": "26-11-23  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -822681,7 +822870,7 @@
           "role": "CATALYST",
           "category": "GEOPOLITICS",
           "publishedAt": "26-10-30  09:00",
-          "fetchedAt": "2026-11-29T16:54:24.487338+00:00",
+          "fetchedAt": "2026-11-29T20:11:58.195115+00:00",
           "tier": "KNOWN_MEDIA",
           "freshness": "UNKNOWN",
           "credibility": 0.75,
@@ -822691,8 +822880,8 @@
         {
           "kind": "MARKET",
           "name": "USD/CNY",
-          "value": 6.6541,
-          "change_pct": -0.15,
+          "value": 6.6449,
+          "change_pct": -0.29,
           "source": "dashboard",
           "observationStatus": "DATA_PRESENT",
           "observedAt": "2026-11-29",
@@ -824041,7 +824230,7 @@
       "dynamicResponseTree": {
         "version": "dynamic-response-v4",
         "rootScenarioId": "scenario-c",
-        "generatedAt": "2026-11-29T16:54:24.537881+00:00",
+        "generatedAt": "2026-11-29T20:11:58.236117+00:00",
         "rounds": [
           {
             "round": 1,

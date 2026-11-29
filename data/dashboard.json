@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29 11:59 UTC",
+  "updated": "2026-11-29 20:12 UTC",
   "market": [
     {
       "symbol": "CNY=X",
-      "value": 6.6541,
-      "change_pct": -0.15,
+      "value": 6.6449,
+      "change_pct": -0.29,
       "time": "2026-11-29",
       "name": "USD/CNY"
     },
@@ -588,7 +588,7 @@
         "weekly_rank": 3
       }
     ],
-    "asof": "2026-11-29 11:59 UTC"
+    "asof": "2026-11-29 20:11 UTC"
   },
   "globalization_temperature": {
     "score": 100,
@@ -599,11 +599,11 @@
     "china": [
       [
         "全球政策",
-        401
+        398
       ],
       [
         "中美博弈",
-        311
+        313
       ],
       [
         "科技 / AI",
@@ -611,11 +611,11 @@
       ],
       [
         "外交",
-        46
+        47
       ],
       [
         "国家安全",
-        40
+        41
       ],
       [
         "贸易 / 供应链",
@@ -625,11 +625,11 @@
     "us": [
       [
         "全球政策",
-        576
+        552
       ],
       [
         "中美博弈",
-        377
+        374
       ],
       [
         "科技 / AI",
@@ -637,15 +637,15 @@
       ],
       [
         "金融",
-        63
+        62
       ],
       [
         "贸易 / 供应链",
-        58
+        60
       ],
       [
         "能源 / 资源",
-        45
+        46
       ]
     ],
     "global": [
@@ -655,15 +655,15 @@
       ],
       [
         "中美博弈",
-        2550
+        2557
       ],
       [
         "科技 / AI",
-        1159
+        1165
       ],
       [
         "贸易 / 供应链",
-        478
+        481
       ],
       [
         "政治",
@@ -686,23 +686,23 @@
     },
     {
       "keyword": "人工智能",
-      "count": 3009
+      "count": 3014
     },
     {
       "keyword": "产业升级",
-      "count": 8
+      "count": 6
     },
     {
       "keyword": "开放",
-      "count": 240
+      "count": 238
     },
     {
       "keyword": "安全",
-      "count": 343
+      "count": 342
     },
     {
       "keyword": "贸易",
-      "count": 725
+      "count": 727
     }
   ],
   "policy_source_matrix": [
@@ -781,15 +781,15 @@
   "policy_comparison": [
     {
       "side": "中国",
-      "total": 1007,
+      "total": 1009,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 401
+          "count": 398
         },
         {
           "name": "中美博弈",
-          "count": 311
+          "count": 313
         },
         {
           "name": "科技 / AI",
@@ -797,11 +797,11 @@
         },
         {
           "name": "外交",
-          "count": 46
+          "count": 47
         },
         {
           "name": "国家安全",
-          "count": 40
+          "count": 41
         },
         {
           "name": "贸易 / 供应链",
@@ -812,15 +812,15 @@
     },
     {
       "side": "美国",
-      "total": 1359,
+      "total": 1332,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 576
+          "count": 552
         },
         {
           "name": "中美博弈",
-          "count": 377
+          "count": 374
         },
         {
           "name": "科技 / AI",
@@ -828,18 +828,18 @@
         },
         {
           "name": "金融",
-          "count": 63
+          "count": 62
         },
         {
           "name": "贸易 / 供应链",
-          "count": 58
+          "count": 60
         },
         {
           "name": "能源 / 资源",
-          "count": 45
+          "count": 46
         }
       ],
-      "risk_high": 113
+      "risk_high": 111
     }
   ],
   "today_focus": [
@@ -978,8 +978,8 @@
   "focus_method": "重要度排序：风险 + 战略领域 + 政策行动 + 潜在产业/市场影响 + 来源层级/交叉验证；不是简单按最新时间排序。",
   "importance_method": "系统启发式重要度，不替代人工分析；S/A/B/C分别代表高优先级、重要、值得跟踪、常规。",
   "collection_status": "success",
-  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 285 条；13类覆盖=13/13；中国/美国/全球=1007/1359/9634；历史库按月归档，支持7/30/180日分析。",
-  "collection_time_utc": "2026-11-29 11:59 UTC",
+  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 156 条；13类覆盖=13/13；中国/美国/全球=1009/1332/9659；历史库按月归档，支持7/30/180日分析。",
+  "collection_time_utc": "2026-11-29 20:12 UTC",
   "source_health": {
     "OfficialPage:White House": {
       "method": "direct_first_party_html",
@@ -1129,22 +1129,22 @@
     "Search:china:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 60
+      "count": 34
     },
     "Search:us:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 60
+      "count": 32
     },
     "Search:global:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 45
+      "count": 53
     },
     "Search:china:zh-CN": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 60
+      "count": 3
     },
     "MediaFeed:BBC Asia": {
       "method": "public_media_rss",
@@ -1159,7 +1159,7 @@
     "MediaFeed:BBC World": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 21
+      "count": 25
     },
     "MediaFeed:DW World": {
       "method": "public_media_rss",
