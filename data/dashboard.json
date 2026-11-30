@@ -1,51 +1,51 @@
 {
-  "updated": "2026-11-30 01:57 UTC",
+  "updated": "2026-11-30 11:25 UTC",
   "market": [
     {
       "symbol": "CNY=X",
-      "value": 6.6527,
-      "change_pct": -0.17,
+      "value": 6.6409,
+      "change_pct": -0.35,
       "time": "2026-11-30",
       "name": "USD/CNY"
     },
     {
       "symbol": "000001.SS",
-      "value": 3609.0764,
-      "change_pct": 0.07,
+      "value": 3674.4922,
+      "change_pct": 1.89,
       "time": "2026-11-30",
       "name": "上证指数"
     },
     {
       "symbol": "399001.SZ",
-      "value": 10781.2178,
-      "change_pct": -0.3,
+      "value": 11153.7363,
+      "change_pct": 3.14,
       "time": "2026-11-30",
       "name": "深证成指"
     },
     {
       "symbol": "000300.SS",
-      "value": 4045.084,
+      "value": 4114.3164,
       "change_pct": 0.0,
       "time": "2026-11-30",
       "name": "沪深300"
     },
     {
       "symbol": "000905.SS",
-      "value": 6342.7461,
+      "value": 6572.7334,
       "change_pct": 0.0,
       "time": "2026-11-30",
       "name": "中证500"
     },
     {
       "symbol": "399006.SZ",
-      "value": 2416.6333,
+      "value": 2542.1816,
       "change_pct": 0.0,
       "time": "2026-11-30",
       "name": "创业板指"
     },
     {
       "symbol": "000688.SS",
-      "value": 1348.8616,
+      "value": 1422.0011,
       "change_pct": 0.0,
       "time": "2026-11-30",
       "name": "科创50"
@@ -66,23 +66,23 @@
     },
     {
       "symbol": "BZ=F",
-      "value": 90.94,
-      "change_pct": -4.72,
+      "value": 88.69,
+      "change_pct": -7.07,
       "time": "2026-11-30",
       "name": "布伦特原油"
     },
     {
       "symbol": "GC=F",
-      "value": 3700.3999,
-      "change_pct": 1.67,
+      "value": 3689.8,
+      "change_pct": 1.38,
       "time": "2026-11-30",
       "name": "黄金"
     },
     {
       "symbol": "^VIX",
-      "value": 23.81,
-      "change_pct": -11.16,
-      "time": "2026-11-27",
+      "value": 23.43,
+      "change_pct": -1.6,
+      "time": "2026-11-30",
       "name": "VIX"
     }
   ],
@@ -223,32 +223,32 @@
   "a_share_market": {
     "上证指数": {
       "ticker": "000001.SS",
-      "latest": 3609.0764,
-      "daily_pct": 0.07,
-      "weekly_pct": 1.98,
-      "monthly_pct": 0.28,
-      "quarterly_pct": -7.21,
-      "six_month_pct": -11.94,
+      "latest": 3674.4922,
+      "daily_pct": 1.89,
+      "weekly_pct": 3.83,
+      "monthly_pct": 2.1,
+      "quarterly_pct": -5.53,
+      "six_month_pct": -10.35,
       "asof": "2026-11-30",
       "provider": "Yahoo Finance",
       "weekly_rank": 2
     },
     "深证成指": {
       "ticker": "399001.SZ",
-      "latest": 10779.5215,
-      "daily_pct": -0.32,
-      "weekly_pct": 3.11,
-      "monthly_pct": -0.5,
-      "quarterly_pct": -21.58,
-      "six_month_pct": -32.04,
+      "latest": 11153.7363,
+      "daily_pct": 3.14,
+      "weekly_pct": 6.69,
+      "monthly_pct": 2.95,
+      "quarterly_pct": -18.86,
+      "six_month_pct": -29.68,
       "asof": "2026-11-30",
       "provider": "Yahoo Finance",
       "weekly_rank": 1
     },
     "沪深300": {
       "ticker": "000300.SS",
-      "latest": 4055.87,
-      "daily_pct": -0.18,
+      "latest": 4114.32,
+      "daily_pct": 1.26,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
@@ -260,8 +260,8 @@
     },
     "中证500": {
       "ticker": "000905.SS",
-      "latest": 6405.62,
-      "daily_pct": 1.46,
+      "latest": 6572.73,
+      "daily_pct": 4.1,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
@@ -273,8 +273,8 @@
     },
     "中证1000": {
       "ticker": "000852.SS",
-      "latest": 6102.51,
-      "daily_pct": 2.0,
+      "latest": 6265.01,
+      "daily_pct": 4.72,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
@@ -286,8 +286,8 @@
     },
     "创业板指": {
       "ticker": "399006.SZ",
-      "latest": 2457.09,
-      "daily_pct": 0.54,
+      "latest": 2542.18,
+      "daily_pct": 4.02,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
@@ -299,8 +299,8 @@
     },
     "科创50": {
       "ticker": "000688.SS",
-      "latest": 1375.88,
-      "daily_pct": 2.2,
+      "latest": 1422.0,
+      "daily_pct": 5.63,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
@@ -450,12 +450,12 @@
       {
         "name": "深证成指",
         "ticker": "399001.SZ",
-        "latest": 10779.5215,
-        "daily_pct": -0.32,
-        "weekly_pct": 3.11,
-        "monthly_pct": -0.5,
-        "quarterly_pct": -21.58,
-        "six_month_pct": -32.04,
+        "latest": 11153.7363,
+        "daily_pct": 3.14,
+        "weekly_pct": 6.69,
+        "monthly_pct": 2.95,
+        "quarterly_pct": -18.86,
+        "six_month_pct": -29.68,
         "asof": "2026-11-30",
         "provider": "Yahoo Finance",
         "weekly_rank": 1
@@ -463,12 +463,12 @@
       {
         "name": "上证指数",
         "ticker": "000001.SS",
-        "latest": 3609.0764,
-        "daily_pct": 0.07,
-        "weekly_pct": 1.98,
-        "monthly_pct": 0.28,
-        "quarterly_pct": -7.21,
-        "six_month_pct": -11.94,
+        "latest": 3674.4922,
+        "daily_pct": 1.89,
+        "weekly_pct": 3.83,
+        "monthly_pct": 2.1,
+        "quarterly_pct": -5.53,
+        "six_month_pct": -10.35,
         "asof": "2026-11-30",
         "provider": "Yahoo Finance",
         "weekly_rank": 2
@@ -476,8 +476,8 @@
       {
         "name": "沪深300",
         "ticker": "000300.SS",
-        "latest": 4055.87,
-        "daily_pct": -0.18,
+        "latest": 4114.32,
+        "daily_pct": 1.26,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -490,8 +490,8 @@
       {
         "name": "中证500",
         "ticker": "000905.SS",
-        "latest": 6405.62,
-        "daily_pct": 1.46,
+        "latest": 6572.73,
+        "daily_pct": 4.1,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -504,8 +504,8 @@
       {
         "name": "中证1000",
         "ticker": "000852.SS",
-        "latest": 6102.51,
-        "daily_pct": 2.0,
+        "latest": 6265.01,
+        "daily_pct": 4.72,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -520,8 +520,8 @@
       {
         "name": "科创50",
         "ticker": "000688.SS",
-        "latest": 1375.88,
-        "daily_pct": 2.2,
+        "latest": 1422.0,
+        "daily_pct": 5.63,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -534,8 +534,8 @@
       {
         "name": "创业板指",
         "ticker": "399006.SZ",
-        "latest": 2457.09,
-        "daily_pct": 0.54,
+        "latest": 2542.18,
+        "daily_pct": 4.02,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -548,8 +548,8 @@
       {
         "name": "中证1000",
         "ticker": "000852.SS",
-        "latest": 6102.51,
-        "daily_pct": 2.0,
+        "latest": 6265.01,
+        "daily_pct": 4.72,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -562,8 +562,8 @@
       {
         "name": "中证500",
         "ticker": "000905.SS",
-        "latest": 6405.62,
-        "daily_pct": 1.46,
+        "latest": 6572.73,
+        "daily_pct": 4.1,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -576,8 +576,8 @@
       {
         "name": "沪深300",
         "ticker": "000300.SS",
-        "latest": 4055.87,
-        "daily_pct": -0.18,
+        "latest": 4114.32,
+        "daily_pct": 1.26,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
@@ -588,7 +588,7 @@
         "weekly_rank": 3
       }
     ],
-    "asof": "2026-11-30 01:57 UTC"
+    "asof": "2026-11-30 11:25 UTC"
   },
   "globalization_temperature": {
     "score": 100,
@@ -599,15 +599,15 @@
     "china": [
       [
         "全球政策",
-        384
+        376
       ],
       [
         "中美博弈",
-        313
+        316
       ],
       [
         "科技 / AI",
-        76
+        77
       ],
       [
         "外交",
@@ -619,55 +619,55 @@
       ],
       [
         "贸易 / 供应链",
-        31
+        30
       ]
     ],
     "us": [
       [
         "全球政策",
-        545
+        527
       ],
       [
         "中美博弈",
-        374
+        377
       ],
       [
         "科技 / AI",
-        133
+        132
       ],
       [
         "金融",
-        62
+        63
       ],
       [
         "贸易 / 供应链",
-        60
+        59
       ],
       [
         "能源 / 资源",
-        46
+        47
       ]
     ],
     "global": [
       [
         "全球政策",
-        4071
+        4064
       ],
       [
         "中美博弈",
-        2566
+        2574
       ],
       [
         "科技 / AI",
-        1173
+        1187
       ],
       [
         "贸易 / 供应链",
-        484
+        485
       ],
       [
         "政治",
-        379
+        380
       ],
       [
         "内政",
@@ -682,27 +682,27 @@
     },
     {
       "keyword": "扩大内需",
-      "count": 3
+      "count": 2
     },
     {
       "keyword": "人工智能",
-      "count": 3016
+      "count": 3027
     },
     {
       "keyword": "产业升级",
-      "count": 6
+      "count": 5
     },
     {
       "keyword": "开放",
-      "count": 238
+      "count": 239
     },
     {
       "keyword": "安全",
-      "count": 341
+      "count": 343
     },
     {
       "keyword": "贸易",
-      "count": 731
+      "count": 727
     }
   ],
   "policy_source_matrix": [
@@ -781,19 +781,19 @@
   "policy_comparison": [
     {
       "side": "中国",
-      "total": 997,
+      "total": 991,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 384
+          "count": 376
         },
         {
           "name": "中美博弈",
-          "count": 313
+          "count": 316
         },
         {
           "name": "科技 / AI",
-          "count": 76
+          "count": 77
         },
         {
           "name": "外交",
@@ -805,41 +805,41 @@
         },
         {
           "name": "贸易 / 供应链",
-          "count": 31
+          "count": 30
         }
       ],
       "risk_high": 72
     },
     {
       "side": "美国",
-      "total": 1326,
+      "total": 1314,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 545
+          "count": 527
         },
         {
           "name": "中美博弈",
-          "count": 374
+          "count": 377
         },
         {
           "name": "科技 / AI",
-          "count": 133
+          "count": 132
         },
         {
           "name": "金融",
-          "count": 62
+          "count": 63
         },
         {
           "name": "贸易 / 供应链",
-          "count": 60
+          "count": 59
         },
         {
           "name": "能源 / 资源",
-          "count": 46
+          "count": 47
         }
       ],
-      "risk_high": 110
+      "risk_high": 112
     }
   ],
   "today_focus": [
@@ -878,7 +878,7 @@
     },
     {
       "title": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
-      "titleZh": "能源部收盘 1 美元。 90亿贷款用于重启杜安阿诺德核电站",
+      "titleZh": "Energy Department Closes $1 . 9 Billion Loan to Restart Duane Arnold Nuclear Plant",
       "url": "https://www.energy.gov/articles/energy-department-closes-19-billion-loan-restart-duane-arnold-nuclear-plant",
       "risk": "高",
       "category": "能源 / 资源",
@@ -978,8 +978,8 @@
   "focus_method": "重要度排序：风险 + 战略领域 + 政策行动 + 潜在产业/市场影响 + 来源层级/交叉验证；不是简单按最新时间排序。",
   "importance_method": "系统启发式重要度，不替代人工分析；S/A/B/C分别代表高优先级、重要、值得跟踪、常规。",
   "collection_status": "success",
-  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 187 条；13类覆盖=13/13；中国/美国/全球=997/1326/9677；历史库按月归档，支持7/30/180日分析。",
-  "collection_time_utc": "2026-11-30 01:57 UTC",
+  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 272 条；13类覆盖=13/13；中国/美国/全球=991/1314/9695；历史库按月归档，支持7/30/180日分析。",
+  "collection_time_utc": "2026-11-30 11:25 UTC",
   "source_health": {
     "OfficialPage:White House": {
       "method": "direct_first_party_html",
@@ -1129,37 +1129,37 @@
     "Search:china:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 34
+      "count": 60
     },
     "Search:us:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 32
+      "count": 60
     },
     "Search:global:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 57
+      "count": 59
     },
     "Search:china:zh-CN": {
       "method": "GoogleNews/Bing RSS fallback",
-      "status": "ok:BingNews",
-      "count": 4
+      "status": "ok:GoogleNews",
+      "count": 59
     },
     "MediaFeed:BBC Asia": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     "MediaFeed:BBC US": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 28
+      "count": 29
     },
     "MediaFeed:BBC World": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 27
+      "count": 23
     },
     "MediaFeed:DW World": {
       "method": "public_media_rss",
