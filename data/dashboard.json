@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-29 20:12 UTC",
+  "updated": "2026-11-30 01:57 UTC",
   "market": [
     {
       "symbol": "CNY=X",
-      "value": 6.6449,
-      "change_pct": -0.29,
-      "time": "2026-11-29",
+      "value": 6.6527,
+      "change_pct": -0.17,
+      "time": "2026-11-30",
       "name": "USD/CNY"
     },
     {
       "symbol": "000001.SS",
-      "value": 3606.4871,
-      "change_pct": 3.73,
-      "time": "2026-11-27",
+      "value": 3609.0764,
+      "change_pct": 0.07,
+      "time": "2026-11-30",
       "name": "上证指数"
     },
     {
       "symbol": "399001.SZ",
-      "value": 10814.0195,
-      "change_pct": 7.24,
-      "time": "2026-11-27",
+      "value": 10781.2178,
+      "change_pct": -0.3,
+      "time": "2026-11-30",
       "name": "深证成指"
     },
     {
       "symbol": "000300.SS",
-      "value": 4063.064,
+      "value": 4045.084,
       "change_pct": 0.0,
-      "time": "2026-11-27",
+      "time": "2026-11-30",
       "name": "沪深300"
     },
     {
       "symbol": "000905.SS",
-      "value": 6313.6299,
+      "value": 6342.7461,
       "change_pct": 0.0,
-      "time": "2026-11-27",
+      "time": "2026-11-30",
       "name": "中证500"
     },
     {
       "symbol": "399006.SZ",
-      "value": 2443.9644,
+      "value": 2416.6333,
       "change_pct": 0.0,
-      "time": "2026-11-27",
+      "time": "2026-11-30",
       "name": "创业板指"
     },
     {
       "symbol": "000688.SS",
-      "value": 1346.2544,
+      "value": 1348.8616,
       "change_pct": 0.0,
-      "time": "2026-11-27",
+      "time": "2026-11-30",
       "name": "科创50"
     },
     {
@@ -66,16 +66,16 @@
     },
     {
       "symbol": "BZ=F",
-      "value": 90.84,
-      "change_pct": -3.98,
-      "time": "2026-11-27",
+      "value": 90.94,
+      "change_pct": -4.72,
+      "time": "2026-11-30",
       "name": "布伦特原油"
     },
     {
       "symbol": "GC=F",
-      "value": 3668.5,
-      "change_pct": 3.75,
-      "time": "2026-11-27",
+      "value": 3700.3999,
+      "change_pct": 1.67,
+      "time": "2026-11-30",
       "name": "黄金"
     },
     {
@@ -223,89 +223,89 @@
   "a_share_market": {
     "上证指数": {
       "ticker": "000001.SS",
-      "latest": 3606.4871,
-      "daily_pct": 3.73,
-      "weekly_pct": 2.06,
-      "monthly_pct": -1.23,
-      "quarterly_pct": -7.1,
-      "six_month_pct": -11.9,
-      "asof": "2026-11-27",
+      "latest": 3609.0764,
+      "daily_pct": 0.07,
+      "weekly_pct": 1.98,
+      "monthly_pct": 0.28,
+      "quarterly_pct": -7.21,
+      "six_month_pct": -11.94,
+      "asof": "2026-11-30",
       "provider": "Yahoo Finance",
       "weekly_rank": 2
     },
     "深证成指": {
       "ticker": "399001.SZ",
-      "latest": 10814.0195,
-      "daily_pct": 7.24,
-      "weekly_pct": 5.44,
-      "monthly_pct": -2.91,
-      "quarterly_pct": -21.61,
-      "six_month_pct": -31.28,
-      "asof": "2026-11-27",
+      "latest": 10779.5215,
+      "daily_pct": -0.32,
+      "weekly_pct": 3.11,
+      "monthly_pct": -0.5,
+      "quarterly_pct": -21.58,
+      "six_month_pct": -32.04,
+      "asof": "2026-11-30",
       "provider": "Yahoo Finance",
       "weekly_rank": 1
     },
     "沪深300": {
       "ticker": "000300.SS",
-      "latest": 4063.06,
-      "daily_pct": 4.17,
+      "latest": 4055.87,
+      "daily_pct": -0.18,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
       "six_month_pct": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "provider": "Tencent quote fallback",
       "fallback": true,
       "weekly_rank": 3
     },
     "中证500": {
       "ticker": "000905.SS",
-      "latest": 6313.63,
-      "daily_pct": 7.68,
+      "latest": 6405.62,
+      "daily_pct": 1.46,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
       "six_month_pct": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "provider": "Tencent quote fallback",
       "fallback": true,
       "weekly_rank": 4
     },
     "中证1000": {
       "ticker": "000852.SS",
-      "latest": 5982.91,
-      "daily_pct": 8.15,
+      "latest": 6102.51,
+      "daily_pct": 2.0,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
       "six_month_pct": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "provider": "Tencent quote fallback",
       "fallback": true,
       "weekly_rank": 5
     },
     "创业板指": {
       "ticker": "399006.SZ",
-      "latest": 2443.96,
-      "daily_pct": 11.61,
+      "latest": 2457.09,
+      "daily_pct": 0.54,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
       "six_month_pct": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "provider": "Tencent quote fallback",
       "fallback": true,
       "weekly_rank": 6
     },
     "科创50": {
       "ticker": "000688.SS",
-      "latest": 1346.25,
-      "daily_pct": 15.07,
+      "latest": 1375.88,
+      "daily_pct": 2.2,
       "weekly_pct": null,
       "monthly_pct": null,
       "quarterly_pct": null,
       "six_month_pct": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "provider": "Tencent quote fallback",
       "fallback": true,
       "weekly_rank": 7
@@ -450,39 +450,39 @@
       {
         "name": "深证成指",
         "ticker": "399001.SZ",
-        "latest": 10814.0195,
-        "daily_pct": 7.24,
-        "weekly_pct": 5.44,
-        "monthly_pct": -2.91,
-        "quarterly_pct": -21.61,
-        "six_month_pct": -31.28,
-        "asof": "2026-11-27",
+        "latest": 10779.5215,
+        "daily_pct": -0.32,
+        "weekly_pct": 3.11,
+        "monthly_pct": -0.5,
+        "quarterly_pct": -21.58,
+        "six_month_pct": -32.04,
+        "asof": "2026-11-30",
         "provider": "Yahoo Finance",
         "weekly_rank": 1
       },
       {
         "name": "上证指数",
         "ticker": "000001.SS",
-        "latest": 3606.4871,
-        "daily_pct": 3.73,
-        "weekly_pct": 2.06,
-        "monthly_pct": -1.23,
-        "quarterly_pct": -7.1,
-        "six_month_pct": -11.9,
-        "asof": "2026-11-27",
+        "latest": 3609.0764,
+        "daily_pct": 0.07,
+        "weekly_pct": 1.98,
+        "monthly_pct": 0.28,
+        "quarterly_pct": -7.21,
+        "six_month_pct": -11.94,
+        "asof": "2026-11-30",
         "provider": "Yahoo Finance",
         "weekly_rank": 2
       },
       {
         "name": "沪深300",
         "ticker": "000300.SS",
-        "latest": 4063.06,
-        "daily_pct": 4.17,
+        "latest": 4055.87,
+        "daily_pct": -0.18,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 3
@@ -490,13 +490,13 @@
       {
         "name": "中证500",
         "ticker": "000905.SS",
-        "latest": 6313.63,
-        "daily_pct": 7.68,
+        "latest": 6405.62,
+        "daily_pct": 1.46,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 4
@@ -504,13 +504,13 @@
       {
         "name": "中证1000",
         "ticker": "000852.SS",
-        "latest": 5982.91,
-        "daily_pct": 8.15,
+        "latest": 6102.51,
+        "daily_pct": 2.0,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 5
@@ -520,13 +520,13 @@
       {
         "name": "科创50",
         "ticker": "000688.SS",
-        "latest": 1346.25,
-        "daily_pct": 15.07,
+        "latest": 1375.88,
+        "daily_pct": 2.2,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 7
@@ -534,13 +534,13 @@
       {
         "name": "创业板指",
         "ticker": "399006.SZ",
-        "latest": 2443.96,
-        "daily_pct": 11.61,
+        "latest": 2457.09,
+        "daily_pct": 0.54,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 6
@@ -548,13 +548,13 @@
       {
         "name": "中证1000",
         "ticker": "000852.SS",
-        "latest": 5982.91,
-        "daily_pct": 8.15,
+        "latest": 6102.51,
+        "daily_pct": 2.0,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 5
@@ -562,13 +562,13 @@
       {
         "name": "中证500",
         "ticker": "000905.SS",
-        "latest": 6313.63,
-        "daily_pct": 7.68,
+        "latest": 6405.62,
+        "daily_pct": 1.46,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 4
@@ -576,19 +576,19 @@
       {
         "name": "沪深300",
         "ticker": "000300.SS",
-        "latest": 4063.06,
-        "daily_pct": 4.17,
+        "latest": 4055.87,
+        "daily_pct": -0.18,
         "weekly_pct": null,
         "monthly_pct": null,
         "quarterly_pct": null,
         "six_month_pct": null,
-        "asof": "2026-11-29",
+        "asof": "2026-11-30",
         "provider": "Tencent quote fallback",
         "fallback": true,
         "weekly_rank": 3
       }
     ],
-    "asof": "2026-11-29 20:11 UTC"
+    "asof": "2026-11-30 01:57 UTC"
   },
   "globalization_temperature": {
     "score": 100,
@@ -599,7 +599,7 @@
     "china": [
       [
         "全球政策",
-        398
+        384
       ],
       [
         "中美博弈",
@@ -611,7 +611,7 @@
       ],
       [
         "外交",
-        47
+        48
       ],
       [
         "国家安全",
@@ -619,13 +619,13 @@
       ],
       [
         "贸易 / 供应链",
-        30
+        31
       ]
     ],
     "us": [
       [
         "全球政策",
-        552
+        545
       ],
       [
         "中美博弈",
@@ -651,23 +651,23 @@
     "global": [
       [
         "全球政策",
-        4080
+        4071
       ],
       [
         "中美博弈",
-        2557
+        2566
       ],
       [
         "科技 / AI",
-        1165
+        1173
       ],
       [
         "贸易 / 供应链",
-        481
+        484
       ],
       [
         "政治",
-        376
+        379
       ],
       [
         "内政",
@@ -682,11 +682,11 @@
     },
     {
       "keyword": "扩大内需",
-      "count": 4
+      "count": 3
     },
     {
       "keyword": "人工智能",
-      "count": 3014
+      "count": 3016
     },
     {
       "keyword": "产业升级",
@@ -698,11 +698,11 @@
     },
     {
       "keyword": "安全",
-      "count": 342
+      "count": 341
     },
     {
       "keyword": "贸易",
-      "count": 727
+      "count": 731
     }
   ],
   "policy_source_matrix": [
@@ -781,11 +781,11 @@
   "policy_comparison": [
     {
       "side": "中国",
-      "total": 1009,
+      "total": 997,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 398
+          "count": 384
         },
         {
           "name": "中美博弈",
@@ -797,7 +797,7 @@
         },
         {
           "name": "外交",
-          "count": 47
+          "count": 48
         },
         {
           "name": "国家安全",
@@ -805,18 +805,18 @@
         },
         {
           "name": "贸易 / 供应链",
-          "count": 30
+          "count": 31
         }
       ],
-      "risk_high": 70
+      "risk_high": 72
     },
     {
       "side": "美国",
-      "total": 1332,
+      "total": 1326,
       "top_categories": [
         {
           "name": "全球政策",
-          "count": 552
+          "count": 545
         },
         {
           "name": "中美博弈",
@@ -839,7 +839,7 @@
           "count": 46
         }
       ],
-      "risk_high": 111
+      "risk_high": 110
     }
   ],
   "today_focus": [
@@ -978,8 +978,8 @@
   "focus_method": "重要度排序：风险 + 战略领域 + 政策行动 + 潜在产业/市场影响 + 来源层级/交叉验证；不是简单按最新时间排序。",
   "importance_method": "系统启发式重要度，不替代人工分析；S/A/B/C分别代表高优先级、重要、值得跟踪、常规。",
   "collection_status": "success",
-  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 156 条；13类覆盖=13/13；中国/美国/全球=1009/1332/9659；历史库按月归档，支持7/30/180日分析。",
-  "collection_time_utc": "2026-11-29 20:12 UTC",
+  "collection_message": "长期情报库：当前工作集 12000 条；本轮发现 187 条；13类覆盖=13/13；中国/美国/全球=997/1326/9677；历史库按月归档，支持7/30/180日分析。",
+  "collection_time_utc": "2026-11-30 01:57 UTC",
   "source_health": {
     "OfficialPage:White House": {
       "method": "direct_first_party_html",
@@ -1139,12 +1139,12 @@
     "Search:global:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 53
+      "count": 57
     },
     "Search:china:zh-CN": {
       "method": "GoogleNews/Bing RSS fallback",
-      "status": "ok:GoogleNews",
-      "count": 3
+      "status": "ok:BingNews",
+      "count": 4
     },
     "MediaFeed:BBC Asia": {
       "method": "public_media_rss",
@@ -1154,12 +1154,12 @@
     "MediaFeed:BBC US": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     "MediaFeed:BBC World": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 25
+      "count": 27
     },
     "MediaFeed:DW World": {
       "method": "public_media_rss",
