@@ -62,7 +62,7 @@
   "OfficialPage:China NDRC": {
     "method": "direct_first_party_html",
     "status": "ok",
-    "count": 28
+    "count": 29
   },
   "OfficialPage:China PBOC": {
     "method": "direct_first_party_html",
@@ -92,7 +92,7 @@
   "OfficialPage:UN News": {
     "method": "direct_first_party_html",
     "status": "ok",
-    "count": 35
+    "count": 33
   },
   "OfficialPage:WTO News": {
     "method": "direct_first_party_html",
@@ -137,7 +137,7 @@
   "OfficialFeed:EIA": {
     "method": "direct_first_party_rss",
     "status": "ok",
-    "count": 33
+    "count": 34
   },
   "OfficialFeed:IAEA": {
     "method": "direct_first_party_rss",
@@ -156,28 +156,28 @@
   },
   "Search:global:en-US": {
     "method": "GoogleNews/Bing RSS fallback",
-    "status": "ok:GoogleNews",
-    "count": 59
+    "status": "ok:BingNews",
+    "count": 6
   },
   "Search:china:zh-CN": {
     "method": "GoogleNews/Bing RSS fallback",
     "status": "ok:GoogleNews",
-    "count": 59
+    "count": 2
   },
   "MediaFeed:BBC Asia": {
     "method": "public_media_rss",
     "status": "ok",
-    "count": 16
+    "count": 17
   },
   "MediaFeed:BBC US": {
     "method": "public_media_rss",
     "status": "ok",
-    "count": 29
+    "count": 23
   },
   "MediaFeed:BBC World": {
     "method": "public_media_rss",
     "status": "ok",
-    "count": 23
+    "count": 31
   },
   "MediaFeed:DW World": {
     "method": "public_media_rss",
@@ -194,31 +194,31 @@
     "status": "ok",
     "count": 10
   },
-  "updated": "2026-11-30 10:30 UTC",
+  "updated": "2026-11-30 23:37 UTC",
   "method": "direct first-party HTML/RSS + Google/Bing RSS fallback + public media RSS + retained archive feed",
   "total_collected": 12000,
-  "new_discovery_count": 272,
+  "new_discovery_count": 162,
   "official_direct_count": 276,
-  "official_in_working_set": 323,
+  "official_in_working_set": 269,
   "category_counts": {
-    "政治": 427,
-    "金融": 247,
-    "经济": 42,
+    "政治": 432,
+    "金融": 237,
+    "经济": 35,
     "产业": 9,
-    "科技 / AI": 1396,
-    "国防": 221,
-    "内政": 244,
-    "国家安全": 193,
-    "外交": 173,
-    "贸易 / 供应链": 574,
+    "科技 / AI": 1404,
+    "国防": 223,
+    "内政": 242,
+    "国家安全": 190,
+    "外交": 170,
+    "贸易 / 供应链": 576,
     "能源 / 资源": 240,
-    "中美博弈": 3267,
-    "全球政策": 4967
+    "中美博弈": 3289,
+    "全球政策": 4953
   },
   "region_counts": {
-    "china": 991,
-    "us": 1314,
-    "global": 9695
+    "china": 974,
+    "us": 1296,
+    "global": 9730
   },
   "sources": {
     "OfficialPage:White House": {
@@ -284,7 +284,7 @@
     "OfficialPage:China NDRC": {
       "method": "direct_first_party_html",
       "status": "ok",
-      "count": 28
+      "count": 29
     },
     "OfficialPage:China PBOC": {
       "method": "direct_first_party_html",
@@ -314,7 +314,7 @@
     "OfficialPage:UN News": {
       "method": "direct_first_party_html",
       "status": "ok",
-      "count": 35
+      "count": 33
     },
     "OfficialPage:WTO News": {
       "method": "direct_first_party_html",
@@ -359,7 +359,7 @@
     "OfficialFeed:EIA": {
       "method": "direct_first_party_rss",
       "status": "ok",
-      "count": 33
+      "count": 34
     },
     "OfficialFeed:IAEA": {
       "method": "direct_first_party_rss",
@@ -378,28 +378,28 @@
     },
     "Search:global:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
-      "status": "ok:GoogleNews",
-      "count": 59
+      "status": "ok:BingNews",
+      "count": 6
     },
     "Search:china:zh-CN": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 59
+      "count": 2
     },
     "MediaFeed:BBC Asia": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     "MediaFeed:BBC US": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 29
+      "count": 23
     },
     "MediaFeed:BBC World": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 23
+      "count": 31
     },
     "MediaFeed:DW World": {
       "method": "public_media_rss",
