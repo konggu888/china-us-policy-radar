@@ -147,37 +147,37 @@
   "Search:china:en-US": {
     "method": "GoogleNews/Bing RSS fallback",
     "status": "ok:GoogleNews",
-    "count": 34
+    "count": 35
   },
   "Search:us:en-US": {
     "method": "GoogleNews/Bing RSS fallback",
     "status": "ok:GoogleNews",
-    "count": 34
+    "count": 31
   },
   "Search:global:en-US": {
     "method": "GoogleNews/Bing RSS fallback",
-    "status": "ok:GoogleNews",
-    "count": 60
+    "status": "error:HTTPError",
+    "count": 0
   },
   "Search:china:zh-CN": {
     "method": "GoogleNews/Bing RSS fallback",
     "status": "ok:GoogleNews",
-    "count": 60
+    "count": 4
   },
   "MediaFeed:BBC Asia": {
     "method": "public_media_rss",
     "status": "ok",
-    "count": 15
+    "count": 17
   },
   "MediaFeed:BBC US": {
     "method": "public_media_rss",
     "status": "ok",
-    "count": 23
+    "count": 20
   },
   "MediaFeed:BBC World": {
     "method": "public_media_rss",
     "status": "ok",
-    "count": 26
+    "count": 28
   },
   "MediaFeed:DW World": {
     "method": "public_media_rss",
@@ -194,31 +194,31 @@
     "status": "ok",
     "count": 10
   },
-  "updated": "2026-12-01 15:49 UTC",
+  "updated": "2026-12-02 13:46 UTC",
   "method": "direct first-party HTML/RSS + Google/Bing RSS fallback + public media RSS + retained archive feed",
   "total_collected": 12000,
-  "new_discovery_count": 248,
+  "new_discovery_count": 104,
   "official_direct_count": 256,
-  "official_in_working_set": 198,
+  "official_in_working_set": 139,
   "category_counts": {
-    "政治": 434,
-    "金融": 238,
+    "政治": 437,
+    "金融": 239,
     "经济": 36,
     "产业": 9,
-    "科技 / AI": 1408,
-    "国防": 224,
+    "科技 / AI": 1402,
+    "国防": 223,
     "内政": 242,
-    "国家安全": 190,
+    "国家安全": 182,
     "外交": 169,
-    "贸易 / 供应链": 579,
-    "能源 / 资源": 228,
-    "中美博弈": 3315,
-    "全球政策": 4928
+    "贸易 / 供应链": 588,
+    "能源 / 资源": 218,
+    "中美博弈": 3330,
+    "全球政策": 4925
   },
   "region_counts": {
-    "china": 987,
-    "us": 1271,
-    "global": 9742
+    "china": 992,
+    "us": 1289,
+    "global": 9719
   },
   "sources": {
     "OfficialPage:White House": {
@@ -369,37 +369,37 @@
     "Search:china:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 34
+      "count": 35
     },
     "Search:us:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 34
+      "count": 31
     },
     "Search:global:en-US": {
       "method": "GoogleNews/Bing RSS fallback",
-      "status": "ok:GoogleNews",
-      "count": 60
+      "status": "error:HTTPError",
+      "count": 0
     },
     "Search:china:zh-CN": {
       "method": "GoogleNews/Bing RSS fallback",
       "status": "ok:GoogleNews",
-      "count": 60
+      "count": 4
     },
     "MediaFeed:BBC Asia": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 15
+      "count": 17
     },
     "MediaFeed:BBC US": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 23
+      "count": 20
     },
     "MediaFeed:BBC World": {
       "method": "public_media_rss",
       "status": "ok",
-      "count": 26
+      "count": 28
     },
     "MediaFeed:DW World": {
       "method": "public_media_rss",
