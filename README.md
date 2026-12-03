@@ -27,11 +27,11 @@
 |---|---|
 | `TELEGRAM_BOT_TOKEN` | Telegram Bot Token |
 | `TELEGRAM_CHAT_ID` | 接收日报的 Chat ID |
-| `AI_API_KEY` | 兼容 OpenAI Chat Completions 接口的模型 API Key |
-| `AI_BASE_URL` | API 基础地址，例如服务商提供的兼容接口根地址 |
-| `AI_MODEL` | 模型 ID |
+| `DEEPSEEK_API_KEY` | 优先读取；兼容保留 `AI_API_KEY` 作为备用 |
+| `AI_BASE_URL` | 可选；默认 `https://api.deepseek.com/v1` |
+| `AI_MODEL` | 可选；默认 `deepseek-v4-flash` |
 
-密钥只放在 GitHub Secrets，禁止写入代码、配置文件或聊天消息。
+Telegram 沿用本仓库已有的 `TELEGRAM_BOT_TOKEN` 和 `TELEGRAM_CHAT_ID`。AI 优先读取旧项目使用过的 `DEEPSEEK_API_KEY`；若未配置，需在 Secrets 中补上该项。模型与接口地址可通过 `AI_MODEL`、`AI_BASE_URL` 覆盖默认值。所有密钥只放在 GitHub Secrets，禁止写入代码、配置文件或聊天消息。
 
 ## RSS 来源
 编辑 `config/sources.yml` 即可增删新闻源。当前包含 Reuters、AP、BBC、The Guardian、Al Jazeera、DW、France 24、CNBC、IMF、World Bank、UN News、Politico Europe 等来源。RSS 可用性会变化，运行日志会记录不可用源。
