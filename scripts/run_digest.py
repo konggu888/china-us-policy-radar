@@ -106,7 +106,11 @@ def relevance(title: str, summary: str, weight: int) -> int:
 
 def collect(hours_back: int, max_stories: int, state: dict) -> list[dict]:
     config = yaml.safe_load(SOURCES_FILE.read_text(encoding="utf-8")) or {}
-    rsshub_base = os.environ.get("RSSHUB_BASE_URL", config.get("rsshub_base_url", "https://rsshub.app")).rstrip("/")
+    rsshub_primary = os.environ.get("RSSHUB_BASE_URL", config.get("rsshub_base_url", "https://hub.slarker.me")).rstrip("/")
+    rsshub_instances = [rsshub_primary] + [
+        str(item).rstrip("/") for item in config.get("rsshub_fallback_instances", [])
+        if str(item).rstrip("/") != rsshub_primary
+    ]
     cutoff = datetime.now(UTC) - timedelta(hours=hours_back)
     seen = set(state.get("sent_ids", []))
     found: dict[str, dict] = {}
@@ -115,16 +119,32 @@ def collect(hours_back: int, max_stories: int, state: dict) -> list[dict]:
     for source in config.get("sources", []):
         name = source.get("name", "Unknown")
         try:
-            url = load_source_url(source, rsshub_base)
-            if not url:
-                log(f"[WARN] No feed URL for source: {name}")
-                stats["failed"] += 1
-                continue
-            response = SESSION.get(url, timeout=25)
-            response.raise_for_status()
-            feed = feedparser.parse(response.content)
-            if not feed.entries:
-                raise RuntimeError(f"feed returned no entries (bozo={getattr(feed, 'bozo', False)})")
+            if source.get("type") == "rsshub":
+                route = source.get("route", "")
+                if not route.startswith("/"):
+                    raise ValueError(f"RSSHub route must start with '/': {route}")
+                candidate_urls = [base + route for base in rsshub_instances]
+            else:
+                native_url = source.get("url", "")
+                candidate_urls = [native_url] if native_url else []
+            if not candidate_urls:
+                raise ValueError("source has no configured feed URL")
+            feed = None
+            url = ""
+            errors = []
+            for candidate_url in candidate_urls:
+                try:
+                    response = SESSION.get(candidate_url, timeout=25)
+                    response.raise_for_status()
+                    parsed_feed = feedparser.parse(response.content)
+                    if not parsed_feed.entries:
+                        raise RuntimeError(f"feed returned no entries (bozo={getattr(parsed_feed, 'bozo', False)})")
+                    feed, url = parsed_feed, candidate_url
+                    break
+                except Exception as source_error:
+                    errors.append(f"{candidate_url}: {type(source_error).__name__}: {source_error}")
+            if feed is None:
+                raise RuntimeError("all configured feed endpoints failed: " + " | ".join(errors))
             stats["ok"] += 1
             log(f"[RSS OK] {name}: {len(feed.entries)} entries | {url}")
             for entry in feed.entries:
