@@ -49,25 +49,32 @@ jobs:
           import feedparser, requests, yaml
           from pathlib import Path
           cfg = yaml.safe_load(Path("config/sources.yml").read_text(encoding="utf-8"))
-          base = cfg["rsshub_base_url"].rstrip("/")
+          bases = [cfg["rsshub_base_url"].rstrip("/")] + [x.rstrip("/") for x in cfg.get("rsshub_fallback_instances", [])]
           session = requests.Session()
           session.headers["User-Agent"] = "GlobalPoliticalEconomyDigest/1.0"
           ok = {"rsshub": 0, "rss": 0}
           failed = []
           for source in cfg["sources"]:
               kind = source["type"]
-              url = base + source["route"] if kind == "rsshub" else source["url"]
-              try:
-                  response = session.get(url, timeout=20)
-                  response.raise_for_status()
-                  feed = feedparser.parse(response.content)
-                  if not feed.entries:
-                      raise RuntimeError("no RSS entries")
-                  ok[kind] += 1
-                  print(f"OK [{kind}] {source['name']}: {len(feed.entries)} items")
-              except Exception as exc:
-                  failed.append((source["name"], str(exc)))
-                  print(f"FAIL [{kind}] {source['name']}: {exc}")
+              urls = [base + source["route"] for base in bases] if kind == "rsshub" else [source["url"]]
+              feed_ok = False
+              errors = []
+              for url in urls:
+                  try:
+                      response = session.get(url, timeout=20)
+                      response.raise_for_status()
+                      feed = feedparser.parse(response.content)
+                      if not feed.entries:
+                          raise RuntimeError("no RSS entries")
+                      ok[kind] += 1
+                      print(f"OK [{kind}] {source['name']}: {len(feed.entries)} items | {url}")
+                      feed_ok = True
+                      break
+                  except Exception as exc:
+                      errors.append(f"{url}: {exc}")
+              if not feed_ok:
+                  failed.append((source["name"], " | ".join(errors)))
+                  print(f"FAIL [{kind}] {source['name']}: {' | '.join(errors)}")
           print(f"Endpoint totals: RSSHub={ok['rsshub']}, native RSS={ok['rss']}, failed={len(failed)}")
           if ok["rsshub"] < 1 or ok["rss"] + ok["rsshub"] < 3:
               raise SystemExit("Insufficient working RSS feeds; pipeline validation failed.")
