@@ -19,14 +19,14 @@
 7. 对中国的影响：短期、中期、长期分别判断。
 
 ## RSSHub 与原生 RSS 的边界
-`config/sources.yml` 中标记为 `type: rsshub` 的源会通过 RSSHub 路由采集；标记为 `type: rss` 的源是媒体或机构自己提供的原生 RSS，不会冒充 RSSHub 路由。RSSHub 公共实例可能限流或暂时不可用，日志会逐源记录结果。
+`config/sources.yml` 中标记为 `type: rsshub` 的源会通过 RSSHub 路由采集；标记为 `type: rss` 的源是媒体或机构自己提供的原生 RSS，不会冒充 RSSHub 路由。RSSHub 公共实例可能限流或暂时不可用，程序会按配置的实例顺序自动切换，日志会记录实际成功实例及失败原因。
 
 RSSHub 路由依据 RSSHub 路由文档配置：
 - Reuters: `/reuters/world`、`/reuters/business`
 - AP: `/apnews/topics/world-news`
 - BBC: `/bbc/world`、`/bbc/business`
 
-可通过仓库 Variables 中的 `RSSHUB_BASE_URL` 替换 RSSHub 实例；不需要新增服务器。
+默认先使用 `hub.slarker.me`，失败后切换到 `rss.noleron.com`。可通过仓库 Variables 中的 `RSSHUB_BASE_URL` 替换首选实例；不需要新增服务器。
 
 ## 证据与分析边界
 - 程序尝试读取公开网页正文；若正文无法取得或页面受付费墙限制，只使用 RSS 摘要，并在报告中标记“全文未取得”。
