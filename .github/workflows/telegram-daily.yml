@@ -1,0 +1,26 @@
+name: Telegram Intelligence Daily
+
+on:
+  schedule:
+    # 08:15 Singapore time (00:15 UTC)
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-intelligence-daily
+  cancel-in-progress: false
+
+jobs:
+  send-daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send latest AI intelligence summary to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/send_telegram_digest.py
