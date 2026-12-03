@@ -79,3 +79,17 @@ jobs:
           if ok["rsshub"] < 1 or ok["rss"] + ok["rsshub"] < 3:
               raise SystemExit("Insufficient working RSS feeds; pipeline validation failed.")
           PY
+      - name: Exercise collector, date filtering and event grouping
+        run: |
+          python - <<'PY'
+          from scripts.run_digest import collect, retrieve_public_text, build_event_groups
+          stories = collect(72, 12, {"sent_ids": []})
+          if not stories:
+              raise SystemExit("Collector returned no recent stories in the 72-hour validation window.")
+          print(f"Collector returned {len(stories)} stories.")
+          for story in stories[:2]:
+              retrieve_public_text(story)
+              print(f"Article text: {story['source']} | {story['full_text_status']}")
+          groups = build_event_groups(stories)
+          print(f"Event grouping completed: {len(groups)} groups.")
+          PY
