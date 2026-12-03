@@ -23,7 +23,7 @@
 
 RSSHub 路由依据 RSSHub 路由文档配置：
 - Reuters: `/reuters/world`、`/reuters/business`
-- AP: `/apnews/topics/world-news`
+- AP 路由当前在已测公共实例上返回 503，暂不纳入采集源，待恢复后再添加。
 - BBC: `/bbc/world`、`/bbc/business`
 
 默认先使用 `hub.slarker.me`，失败后切换到 `rss.noleron.com`。可通过仓库 Variables 中的 `RSSHUB_BASE_URL` 替换首选实例；不需要新增服务器。
