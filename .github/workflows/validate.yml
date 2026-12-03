@@ -1,0 +1,74 @@
+name: Validate Digest Pipeline
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "config/**"
+      - "requirements.txt"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check Python syntax and source configuration
+        run: |
+          python -m compileall -q scripts
+          python - <<'PY'
+          import yaml
+          from pathlib import Path
+          cfg = yaml.safe_load(Path("config/sources.yml").read_text(encoding="utf-8"))
+          assert cfg.get("rsshub_base_url")
+          sources = cfg.get("sources", [])
+          assert sources
+          assert any(s.get("type") == "rsshub" for s in sources)
+          assert any(s.get("type") == "rss" for s in sources)
+          for source in sources:
+              if source.get("type") == "rsshub":
+                  assert source.get("route", "").startswith("/")
+              else:
+                  assert source.get("url", "").startswith("https://")
+          print(f"Config valid: {len(sources)} sources")
+          PY
+      - name: Smoke-test RSSHub and native RSS endpoints
+        run: |
+          python - <<'PY'
+          import feedparser, requests, yaml
+          from pathlib import Path
+          cfg = yaml.safe_load(Path("config/sources.yml").read_text(encoding="utf-8"))
+          base = cfg["rsshub_base_url"].rstrip("/")
+          session = requests.Session()
+          session.headers["User-Agent"] = "GlobalPoliticalEconomyDigest/1.0"
+          ok = {"rsshub": 0, "rss": 0}
+          failed = []
+          for source in cfg["sources"]:
+              kind = source["type"]
+              url = base + source["route"] if kind == "rsshub" else source["url"]
+              try:
+                  response = session.get(url, timeout=20)
+                  response.raise_for_status()
+                  feed = feedparser.parse(response.content)
+                  if not feed.entries:
+                      raise RuntimeError("no RSS entries")
+                  ok[kind] += 1
+                  print(f"OK [{kind}] {source['name']}: {len(feed.entries)} items")
+              except Exception as exc:
+                  failed.append((source["name"], str(exc)))
+                  print(f"FAIL [{kind}] {source['name']}: {exc}")
+          print(f"Endpoint totals: RSSHub={ok['rsshub']}, native RSS={ok['rss']}, failed={len(failed)}")
+          if ok["rsshub"] < 1 or ok["rss"] + ok["rsshub"] < 3:
+              raise SystemExit("Insufficient working RSS feeds; pipeline validation failed.")
+          PY
