@@ -249,10 +249,10 @@ def build_event_groups(stories: list[dict]) -> list[dict]:
 
 def call_ai(stories: list[dict], event_groups: list[dict]) -> dict:
     api_key = os.environ.get("AI_API_KEY", "")
-    base_url = os.environ.get("AI_BASE_URL", "https://api.deepseek.com/v1").rstrip("/")
-    model = os.environ.get("AI_MODEL", "deepseek-v4-flash")
+    base_url = os.environ.get("AI_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/")
+    model = os.environ.get("AI_MODEL", "google/gemini-3.8-flash")
     if not api_key:
-        raise RuntimeError("缺少 AI_API_KEY（或旧 Secret DEEPSEEK_API_KEY 映射）。")
+        raise RuntimeError("缺少 OPENROUTER_API_KEY；请在 GitHub Actions Secrets 中创建该密钥。")
     compact = [{
         "id": s["id"], "title": s["title"], "source": s["source"],
         "published_utc": s["published"], "rss_summary": s["summary"],
@@ -292,7 +292,8 @@ def call_ai(stories: list[dict], event_groups: list[dict]) -> dict:
     )
     payload = {
         "model": model, "temperature": 0.2,
-        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+        "provider": {"zdr": True, "data_collection": "deny"}
     }
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     response = SESSION.post(f"{base_url}/chat/completions", headers=headers,
