@@ -1,51 +1,88 @@
-# RSS feeds: broad international coverage, multiple editorial perspectives.
-# Add or remove feeds here without changing the Python code.
+# RSSHub routes are explicitly marked; native RSS feeds are used only where publishers provide feeds.
+# RSSHub public instance is configurable with RSSHUB_BASE_URL in GitHub Actions.
+rsshub_base_url: https://rsshub.app
 sources:
-  - name: Reuters World
-    url: https://feeds.reuters.com/Reuters/worldNews
+  - name: Reuters World (RSSHub)
+    type: rsshub
+    route: /reuters/world
+    section: international_politics
     region: global
     weight: 5
-  - name: AP World
-    url: https://rsshub.app/apnews/topics/world-news
+  - name: Reuters Business (RSSHub)
+    type: rsshub
+    route: /reuters/business
+    section: political_economy
     region: global
     weight: 5
-  - name: BBC World
-    url: https://feeds.bbci.co.uk/news/world/rss.xml
+  - name: AP World (RSSHub)
+    type: rsshub
+    route: /apnews/topics/world-news
+    section: geopolitics
+    region: global
+    weight: 5
+  - name: BBC World (RSSHub)
+    type: rsshub
+    route: /bbc/world
+    section: international_politics
+    region: europe
+    weight: 4
+  - name: BBC Business (RSSHub)
+    type: rsshub
+    route: /bbc/business
+    section: political_economy
     region: global
     weight: 4
-  - name: The Guardian World
+  - name: The Guardian World (native RSS)
+    type: rss
     url: https://www.theguardian.com/world/rss
-    region: global
+    section: international_politics
+    region: europe
     weight: 3
-  - name: Al Jazeera
+  - name: Al Jazeera (native RSS)
+    type: rss
     url: https://www.aljazeera.com/xml/rss/all.xml
+    section: geopolitics
     region: middle-east
     weight: 4
-  - name: Deutsche Welle
+  - name: Deutsche Welle World (native RSS)
+    type: rss
     url: https://rss.dw.com/rdf/rss-en-world
+    section: international_politics
     region: europe
     weight: 3
-  - name: France 24
+  - name: France 24 (native RSS)
+    type: rss
     url: https://www.france24.com/en/rss
+    section: international_politics
     region: europe
     weight: 3
-  - name: CNBC World
+  - name: CNBC World (native RSS)
+    type: rss
     url: https://www.cnbc.com/id/100727362/device/rss/rss.html
+    section: political_economy
     region: markets
     weight: 3
-  - name: IMF News
+  - name: IMF News (native RSS)
+    type: rss
     url: https://www.imf.org/en/News/rss
+    section: political_economy
     region: institutions
     weight: 4
-  - name: World Bank News
+  - name: World Bank News (native RSS)
+    type: rss
     url: https://www.worldbank.org/en/news/all?format=rss
+    section: political_economy
     region: institutions
     weight: 3
-  - name: UN News
+  - name: UN News (native RSS)
+    type: rss
     url: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+    section: geopolitics
     region: institutions
     weight: 3
-  - name: Politico Europe
+  - name: Politico Europe (native RSS)
+    type: rss
     url: https://www.politico.eu/feed/
+    section: international_politics
     region: europe
     weight: 3
