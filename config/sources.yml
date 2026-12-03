@@ -1,6 +1,8 @@
 # RSSHub routes are explicitly marked; native RSS feeds are used only where publishers provide feeds.
 # RSSHub public instance is configurable with RSSHUB_BASE_URL in GitHub Actions.
-rsshub_base_url: https://rsshub.app
+rsshub_base_url: https://hub.slarker.me
+rsshub_fallback_instances:
+  - https://rss.noleron.com
 sources:
   - name: Reuters World (RSSHub)
     type: rsshub
@@ -61,18 +63,6 @@ sources:
     url: https://www.cnbc.com/id/100727362/device/rss/rss.html
     section: political_economy
     region: markets
-    weight: 3
-  - name: IMF News (native RSS)
-    type: rss
-    url: https://www.imf.org/en/News/rss
-    section: political_economy
-    region: institutions
-    weight: 4
-  - name: World Bank News (native RSS)
-    type: rss
-    url: https://www.worldbank.org/en/news/all?format=rss
-    section: political_economy
-    region: institutions
     weight: 3
   - name: UN News (native RSS)
     type: rss
