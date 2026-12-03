@@ -39,19 +39,19 @@ RSSHub 路由依据 RSSHub 路由文档配置：
 沿用仓库现有配置：
 - `TELEGRAM_BOT_TOKEN`
 - `TELEGRAM_CHAT_ID`
-- `DEEPSEEK_API_KEY`（兼容 `AI_API_KEY`）
-- 可选：`AI_BASE_URL`、`AI_MODEL`
+- `OPENROUTER_API_KEY`（OpenRouter 控制台创建的 API Key）
+- 可选 Repository Variable：`AI_MODEL`（默认 `deepseek/deepseek-v3.2`）
 
-密钥只保存在 GitHub Secrets，不写入代码或配置文件。RSSHub 地址可选使用 Repository Variables：`RSSHUB_BASE_URL`。
+OpenRouter API Key 只保存在 GitHub Secrets，不写入代码或配置文件。AI 接口固定为 `https://openrouter.ai/api/v1`。请求会附带 `provider.zdr=true` 与 `provider.data_collection=deny`：只允许符合零数据保留要求、且不收集用户数据的上游端点；没有符合条件的端点时请求失败，不降级到不符合条件的端点。还应在 OpenRouter 账户 Privacy 设置中选择 **ZDR Only**；仅靠请求参数在部分账户配置下仍可能允许 Safety Retention。RSSHub 地址可选使用 Repository Variables：`RSSHUB_BASE_URL`。
 
 ## 本地依赖与运行
 ```bash
 pip install -r requirements.txt
 export TELEGRAM_BOT_TOKEN="..."
 export TELEGRAM_CHAT_ID="..."
-export AI_API_KEY="..."
-export AI_BASE_URL="https://api.deepseek.com/v1"
-export AI_MODEL="deepseek-v4-flash"
+export AI_API_KEY="$OPENROUTER_API_KEY"
+export AI_BASE_URL="https://openrouter.ai/api/v1"
+export AI_MODEL="deepseek/deepseek-v3.2"
 python scripts/run_digest.py
 ```
 
