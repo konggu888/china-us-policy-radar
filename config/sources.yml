@@ -1,0 +1,51 @@
+# RSS feeds: broad international coverage, multiple editorial perspectives.
+# Add or remove feeds here without changing the Python code.
+sources:
+  - name: Reuters World
+    url: https://feeds.reuters.com/Reuters/worldNews
+    region: global
+    weight: 5
+  - name: AP World
+    url: https://rsshub.app/apnews/topics/world-news
+    region: global
+    weight: 5
+  - name: BBC World
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+    region: global
+    weight: 4
+  - name: The Guardian World
+    url: https://www.theguardian.com/world/rss
+    region: global
+    weight: 3
+  - name: Al Jazeera
+    url: https://www.aljazeera.com/xml/rss/all.xml
+    region: middle-east
+    weight: 4
+  - name: Deutsche Welle
+    url: https://rss.dw.com/rdf/rss-en-world
+    region: europe
+    weight: 3
+  - name: France 24
+    url: https://www.france24.com/en/rss
+    region: europe
+    weight: 3
+  - name: CNBC World
+    url: https://www.cnbc.com/id/100727362/device/rss/rss.html
+    region: markets
+    weight: 3
+  - name: IMF News
+    url: https://www.imf.org/en/News/rss
+    region: institutions
+    weight: 4
+  - name: World Bank News
+    url: https://www.worldbank.org/en/news/all?format=rss
+    region: institutions
+    weight: 3
+  - name: UN News
+    url: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+    region: institutions
+    weight: 3
+  - name: Politico Europe
+    url: https://www.politico.eu/feed/
+    region: europe
+    weight: 3
