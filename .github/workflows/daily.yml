@@ -15,10 +15,12 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -26,23 +28,24 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Collect, analyze and send digest
+      - name: Collect, verify, analyze and send digest
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           AI_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ secrets.AI_BASE_URL || 'https://api.deepseek.com/v1' }}
           AI_MODEL: ${{ secrets.AI_MODEL || 'deepseek-v4-flash' }}
+          RSSHUB_BASE_URL: ${{ vars.RSSHUB_BASE_URL || 'https://rsshub.app' }}
           HOURS_BACK: "30"
           MAX_STORIES: "18"
         run: python scripts/run_digest.py
-      - name: Save deduplication state
+      - name: Save report and deduplication state
         if: always()
         run: |
-          if [ -n "$(git status --porcelain data/state.json)" ]; then
+          if [ -n "$(git status --porcelain data/state.json data/archive)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/state.json
-            git commit -m "Update news deduplication state"
+            git add data/state.json data/archive
+            git commit -m "Archive global intelligence daily report"
             git push
           fi
