@@ -1,5 +1,6 @@
 import json, os, sys, urllib.parse, urllib.request
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,6 +18,9 @@ def load_summary():
     if not daily:
         raise SystemExit("No daily AI summary exists yet")
     key = sorted(daily.keys())[-1]
+    today = datetime.now(ZoneInfo("Asia/Singapore")).date().isoformat()
+    if key != today:
+        raise SystemExit(f"Latest AI summary is {key}, but today is {today} (Asia/Singapore); refusing to send a stale digest. Run the AI daily summary first.")
     return key, daily[key]
 
 def esc(value):
