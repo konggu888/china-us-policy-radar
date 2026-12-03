@@ -250,7 +250,7 @@ def build_event_groups(stories: list[dict]) -> list[dict]:
 def call_ai(stories: list[dict], event_groups: list[dict]) -> dict:
     api_key = os.environ.get("AI_API_KEY", "")
     base_url = os.environ.get("AI_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/")
-    model = os.environ.get("AI_MODEL", "google/gemini-3.8-flash")
+    model = os.environ.get("AI_MODEL", "deepseek/deepseek-v3.2")
     if not api_key:
         raise RuntimeError("缺少 OPENROUTER_API_KEY；请在 GitHub Actions Secrets 中创建该密钥。")
     compact = [{
