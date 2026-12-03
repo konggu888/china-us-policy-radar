@@ -1,28 +1,23 @@
-# China-US Global Intelligence Radar
+# 全球政治经济情报日报
 
-一个面向个人研究使用的 OSINT 情报雷达仪表盘。
+本仓库已重置，现用于构建独立运行的全球政治经济新闻采集与 Telegram 中文日报系统。
 
-## 监测范围
-- 中国：金融经济、军事、内政、安全、政策
-- 美国：金融经济、军事、内政、安全、政策
-- 中美战略竞争：贸易、科技、投资、供应链、外交与军力
-- 全球：地缘政治风险、全球化、冲突、能源安全与关键航运
+## 项目目标
+- 每日自动采集国际政治、地缘战略与政治经济新闻
+- 保留每条新闻的原文链接与来源信息
+- 使用可配置的大模型进行中文翻译、摘要和结构化分析
+- 输出重点信号、利益关系、反向验证及对中国的影响
+- 通过 GitHub Actions 定时运行并推送到 Telegram
 
-## 架构
-静态网页 + `data/news.json` 数据层 + GitHub Actions 自动采集/更新。网页本身不需要服务器。
+## 安全配置
+在 GitHub 仓库 Settings → Secrets and variables → Actions 中配置：
+- TELEGRAM_BOT_TOKEN
+- TELEGRAM_CHAT_ID
+- AI_API_KEY
+- AI_BASE_URL
+- AI_MODEL
 
-> 当前提交包含 UI 与演示数据。下一步接入新闻/RSS/GDELT 等公开信息源，以及 GitHub Actions 的每日自动更新流程，并对来源、发布时间、重复新闻和风险评分进行规范化处理。
+密钥不得写入代码或提交到仓库。
 
-
-## Telegram 每日情报推送
-
-仓库已提供 `.github/workflows/telegram-daily.yml` 和 `scripts/send_telegram_digest.py`，用于把 `data/ai_summaries.json` 中最新的每日 AI 摘要发送到 Telegram。
-
-在 GitHub 仓库 Settings → Secrets and variables → Actions → New repository secret 中添加：
-
-- `TELEGRAM_BOT_TOKEN`：从 BotFather 获取的**新 Token**（不要写入代码或提交到仓库）
-- `TELEGRAM_CHAT_ID`：个人聊天 ID
-
-然后进入 Actions → Telegram Intelligence Daily → Run workflow 手动测试。首次测试前，先在 Telegram 打开机器人并发送 `/start`。每日定时推送按新加坡时间 13:15 运行（UTC 05:15）。
-
-注意：此推送流程依赖现有 AI 摘要工作流先生成 `data/ai_summaries.json`；如果当日摘要尚未生成，推送会明确失败，不会发送伪造日报。
+## 当前状态
+仓库内容已清理，项目正在从干净基线重新搭建。
