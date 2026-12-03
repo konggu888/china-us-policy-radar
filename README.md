@@ -23,6 +23,6 @@
 - `TELEGRAM_BOT_TOKEN`：从 BotFather 获取的**新 Token**（不要写入代码或提交到仓库）
 - `TELEGRAM_CHAT_ID`：个人聊天 ID
 
-然后进入 Actions → Telegram Intelligence Daily → Run workflow 手动测试。首次测试前，先在 Telegram 打开机器人并发送 `/start`。每日定时推送按新加坡时间 08:15 运行。
+然后进入 Actions → Telegram Intelligence Daily → Run workflow 手动测试。首次测试前，先在 Telegram 打开机器人并发送 `/start`。每日定时推送按新加坡时间 13:15 运行（UTC 05:15）。
 
 注意：此推送流程依赖现有 AI 摘要工作流先生成 `data/ai_summaries.json`；如果当日摘要尚未生成，推送会明确失败，不会发送伪造日报。
